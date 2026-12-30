@@ -1,4 +1,4 @@
-<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Saturday at Three · 5.9.4</title>
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Saturday at Three · 5.9.5</title>
 <style>
 *{box-sizing:border-box}body{background:#09152a;color:#f3f6ff;font:16px/1.5 Consolas,monospace;margin:0}main{margin:auto;max-width:970px;padding:4vw 3vw}header,footer,.line{display:flex;justify-content:space-between;align-items:center;gap:8px}header{border-bottom:5px solid #ffdb56;margin-bottom:22px}h1{font:italic 1000 clamp(26px,5vw,52px) Arial;letter-spacing:-.055em;margin:10px 0;text-transform:uppercase}em,b{color:#ffdb56}small,footer{color:#7de3e4;font-size:13px;letter-spacing:1px}section{background:#132950;border:2px solid #355080;padding:16px;margin:0 0 16px;box-shadow:4px 4px #030c21}h2{font:bold 15px monospace;text-transform:uppercase;letter-spacing:2px;color:#87f6d0;margin:0 0 14px}button,input{background:#25467b;color:white;font:bold 16px monospace;padding:12px;border:2px outset #5479ac;margin:4px 0;cursor:pointer;min-height:46px}button:hover,button.on{background:#ffdb56;color:#09152a}button:disabled{opacity:.48;cursor:default}.go{background:#76f0b6;color:#081c35;width:100%;border-color:#92ffe7}.grid{display:grid;grid-template-columns:1.2fr 1fr;gap:20px}input{width:135px;text-transform:uppercase}.score{text-align:center;background:#071830;padding:12px;font:bold clamp(20px,3vw,32px) monospace;border-bottom:3px solid #68e4b9}.line{padding:8px 0;border-bottom:1px solid #30497b}table{width:100%;text-align:right;border-collapse:collapse}td,th{padding:9px 2px;border-bottom:1px solid #355080}td:first-child,th:first-child{text-align:left}strong{color:#77f0b9}.hero{background:repeating-linear-gradient(90deg,#126252 0 10%,#105949 10% 20%);padding:24px;text-align:center;border:2px solid #82c9a6;margin-bottom:20px}.hero div{border:2px solid #ffffff88;padding:25px 0;font:bold 24px monospace}#err{color:#ff968d}a{color:inherit}@media(max-width:720px){.grid{display:block}body{font-size:14px}section{padding:12px}}
 main{max-width:1040px;padding:14px 2.5vw}header{margin-bottom:12px}h1{font-size:clamp(23px,4vw,38px);margin:0}section{margin-bottom:10px;padding:14px}h2{margin-bottom:8px}button{font-size:14px;padding:9px;min-height:42px}.deck{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:14px}.rail td,.rail th{padding:7px 1px}.rail{font-size:14px}.score{background:#103e82;font-size:clamp(19px,3vw,29px);margin-bottom:10px}.bar{display:flex;gap:5px}.bar button{flex:1}.clock{background:#c42c4f;color:white;padding:3px 9px;font-size:18px}.feed{min-height:318px}.news{display:flex;gap:10px;align-items:baseline;border-bottom:1px solid #294878;padding:9px 4px;font:16px/1.33 Arial}.news small{min-width:55px;font:13px monospace}.news:first-child{font-size:19px;font-weight:bold}.goal{background:#ffdc57;color:#101f38;font-weight:bold}.goal small{color:inherit}.voice{background:#0a1c38;border-left:3px solid;padding:9px;font-weight:bold}.voice small{color:inherit}.pitch{display:flex;justify-content:space-between;align-items:center;margin:5px 0}.sheet{font-size:14px}.sheet td,.sheet th{padding:3px}.sheet button{margin:0;min-height:34px;padding:4px;width:100%;font-size:13px}.sheet td:nth-child(2),.sheet th:nth-child(2){text-align:left}.sheet tr:hover{background:#183c70}.sheet progress{width:50px;accent-color:#61e6b2}details{margin:8px 0}summary{cursor:pointer;color:#9de9eb}.muted{opacity:.68}.sheet td:last-child{width:145px}button:disabled{opacity:.5}.rail p{margin:5px 0}.rail .score{font-size:18px}.rail button{width:100%}@media(max-width:780px){.deck{grid-template-columns:1fr}.feed{min-height:0}.sheet progress{display:none}.sheet{font-size:12px}.sheet td:last-child{width:auto}.bar button{padding:7px 3px}.news{font-size:15px}.sheet button{font-size:11px}section{padding:9px}.news:first-child{font-size:16px}}
@@ -546,11 +546,52 @@ a.result373:hover,a.result373:focus-visible{color:#ffdf76}
 #remove594 button{margin:0}
 #remove594 button:focus-visible{outline:2px solid #ffdc76;outline-offset:3px}
 #remove594 .erase594:hover{background:#bd3546}
+table.leaders595{width:100%;table-layout:fixed;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.leaders595 :is(th,td){text-align:right;padding:7px 5px;vertical-align:middle;white-space:normal}
+.leaders595 :is(th,td):first-child{width:2.2rem;text-align:center;color:#a4c9e9}
+.leaders595 :is(th,td):nth-child(2){text-align:left}
+.leaders595 :is(th,td):nth-child(3){width:3.4rem}
+.leaders595 :is(th,td):last-child{width:5.1rem;background:#0c203f;color:#ffe079}
+.leaders595 strong{font:bold 23px/1.1 monospace;color:#ffdc56}
+.rank595{display:flex;align-items:center;gap:9px;min-width:0}
+.rank595>div{min-width:0;overflow-wrap:anywhere}
+.rank595 .crest33{flex:none;width:25px;height:25px;margin:0}
+.rank595 small{display:block;font-size:13px;line-height:1.35;color:#91d2ee}
+.rank595 .link41{margin:0;padding:0;min-height:24px;white-space:normal;font:bold 16px/1.25 monospace;text-align:left;overflow-wrap:anywhere}
+.form595>div{display:grid;grid-template-columns:minmax(0,1fr) auto 4.7rem;align-items:center;gap:10px;padding:8px 1px;border-bottom:1px solid #2c4976}
+.form595 a{min-width:0;overflow-wrap:anywhere}
+.form595 b{text-align:right;font-variant-numeric:tabular-nums}
+.run595{display:inline-grid;grid-template-columns:repeat(5,1.5rem);gap:3px;vertical-align:middle}
+.run595 i{display:grid;place-items:center;background:#476080;color:white;height:1.5rem;font:700 14px monospace;border-radius:2px}
+.run595 i.W{background:#126747}.run595 i.L{background:#a33141}.run595 i.empty{background:#1e385d;color:#9bb1c9}
+.kit .team595{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:3px;line-height:1.16;overflow-wrap:anywhere;white-space:normal;min-width:0}
+.kit .team595 small{color:inherit;font:600 11px/1.2 monospace;letter-spacing:.025em;text-transform:none}
+.news .time595{color:#89cfe9}.news .code595{font-weight:bold;letter-spacing:.025em}
+#app .inbox56 .link41,#app .loans56 .link41{min-height:22px;padding:0;margin:0;white-space:normal}
+@media(max-width:560px){
+ .leaders595 :is(th,td){padding:6px 2px;font-size:13px}
+ .leaders595 :is(th,td):first-child{width:1.6rem}
+ .leaders595 :is(th,td):nth-child(3){width:2.6rem}
+ .leaders595 :is(th,td):last-child{width:4rem}
+ .leaders595 strong{font-size:19px}.rank595 .link41{font-size:14px}.rank595 small{font-size:11px}.rank595{gap:5px}.rank595 .crest33{width:18px;height:18px}
+ .form595>div{grid-template-columns:minmax(0,1fr) auto 3.1rem;gap:6px;font-size:12px}
+ .run595{grid-template-columns:repeat(5,1.04rem);gap:2px}.run595 i{font-size:11px;height:1.2rem}
+ .kit .team595 small{font-size:10px}
+}
+.pair.line54 .team595{align-items:flex-start}
+.pair.line54 .team595 small{font-size:10px;white-space:normal;overflow-wrap:anywhere;line-height:1.12}
+.leaders595 .rank595 a{color:#a8d5ea;white-space:normal}
+.form595 a.club31{white-space:normal;line-height:1.25}
+.news small .time595{display:inline;font:inherit;color:#89cfe9;padding:0}
+.news.goal small,.finish .goal .code595,.finish .goal .time595{display:inline-block;background:#112649;border-radius:2px;padding:2px 4px;line-height:1.15;align-self:baseline}
+.finish .goal .time595{color:#89cfe9}
+.finish .goal{gap:6px}
+
 #trip59{background:#091c36;border:2px solid #ffda68;padding:20px;width:min(440px,92vw);color:white}
 #trip59::backdrop{background:#040b19dc}#trip59 progress{width:100%;accent-color:#6ce8bb}
 
 </style>
-<main><header><h1>Saturday <em>at Three</em></h1><small>V 5.9.4</small></header><div id=turn></div><small id=saving></small><div id="err" role=alert></div><div id="app"></div><footer>ENGLAND &nbsp; / &nbsp; PREMIERSHIP <a href="?">HOME</a></footer><details hidden style="margin:12px 0"><summary>Data credits</summary><pre style="white-space:pre-wrap;overflow-wrap:anywhere">1991/92 development database
+<main><header><h1>Saturday <em>at Three</em></h1><small>V 5.9.5</small></header><div id=turn></div><small id=saving></small><div id="err" role=alert></div><div id="app"></div><footer>ENGLAND &nbsp; / &nbsp; PREMIERSHIP <a href="?">HOME</a></footer><details hidden style="margin:12px 0"><summary>Data credits</summary><pre style="white-space:pre-wrap;overflow-wrap:anywhere">1991/92 development database
 Football Masters disk records and saved-game figures supplied by the player. Individual ratings are converted to the Saturday at Three scale. Finances, historical additions, career gaps and reserves include estimates. Generated squad members are marked as academy players. The season uses the 92-club final league membership supplied in the engsoccerdata research extract. Additional in-season evidence comes from the prior guide research, 11v11 season lists and the following season's disk. See the private source audit for details.
 
 Individual name, birth date, tournament team and role facts adapted from Wikipedia contributors, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ . Derived cohort table under same terms. Indices below are zero based and correspond to the last column. Normalised, filtered and conservatively deduplicated. Grades 0/1/2 are game classifications, not historical ratings.
@@ -845,7 +886,7 @@ function chance59(g,x,s,m,r,kind='',corner=null){
  const passRoll=dice(),openPlay=!kind
  const pace=clip(((r.pace||65)-65)/100,-.15,.18)
  if(!kind)kind=weighted(['duel','drive','curl','volley','header','cutback','turn','chip','scramble','solo','snap'],a=>({
-  duel:15+pace*36+(b.strategy===2?6:0),drive:14,curl:8,volley:7,header:10,cutback:10,
+  duel:15+pace*36+(b.strategy===2?6:0),drive:14,curl:8,volley:7,header:10+2*(x.match595?.[s].flank||0),cutback:10+1.8*(x.match595?.[s].flank||0),
   turn:8,chip:4,scramble:6,solo:7+pace*20,snap:7
  })[a])
  // A counter has already named its runner on air. Only choose a new
@@ -981,11 +1022,99 @@ function logRows591(x){
  return x.events.flatMap(e=>[...touches591(e),e,...(e.colour591?[e.colour591]:[])])
 }
 const tints591=['#ffc18d','#89dcff','#81f5ba','#ffaaca']
+// Single season league performances. Keep the team where the player
+// earned the numbers even after transfers and the end of a loan.
+function record595(c,p,apps,goals,assists,ratings){
+ const d=divisionOf(c),table=(book.leaders595??={})[d]??={}
+ const r=table[p.id]??={id:p.id,name:p.full||p.name,c,apps:0,goals:0,assists:0,ratings:0}
+ r.apps+=apps;r.goals+=goals||0;r.assists+=assists||0;r.ratings+=ratings||0
+ if(goals||!r.goals)r.c=c
+}
+function seedStats595(){
+ if(book.leaders595)return
+ book.leaders595={}
+ const byName=new Map(clubs.slice(0,92).map((n,c)=>[n,c]))
+ for(let c=0;c<92;c++)for(const p of staff31(c)){
+  if(!p.apps&&!p.goals)continue
+  const rows=(book.ledger39?.[p.id]||[]).filter(r=>r[0]===book.year&&r[2]&&byName.has(r[1]))
+  if(!rows.length){record595(c,p,p.apps,p.goals,p.assists,p.ratings);continue}
+  const one=rows.every(t=>divisionOf(byName.get(t[1]))===divisionOf(byName.get(rows[0][1])))
+  for(const [y,n,a,v] of rows)record595(byName.get(n),p,a,v,0,0)
+  if(one)record595(byName.get(rows[0][1]),p,0,0,p.assists,p.ratings)
+ }
+}
+function stats595(d,metric='goals',limit=15){
+ const label={goals:'Goals',assists:'Assists',rating:'Avg'}[metric]
+ const value=r=>metric==='rating'?(r.apps&&r.ratings?r.ratings/r.apps:0):r[metric]
+ const rows=Object.values(book.leaders595?.[d]||{}).filter(r=>value(r)>0).sort((a,b)=>value(b)-value(a)||a.apps-b.apps||a.name.localeCompare(b.name)).slice(0,limit)
+ if(!rows.length)return '<p>No league '+(metric==='rating'?'ratings':metric)+' yet.</p>'
+ return '<table class="leaders595"><thead><tr><th>#</th><th>Player / Club</th><th>Apps</th><th>'+label+'</th></tr></thead><tbody>'+rows.map((p,i)=>
+ '<tr class="'+(state.me?.club===p.c?'my31':'')+'"><td>'+(i+1)+'</td><td><div class="rank595">'+badge33(p.c)+'<div>'+playerLink41(p,safe5(p.name))+'<small>'+link31(p.c)+'</small></div></div></td><td>'+p.apps+'</td><td><strong>'+(metric==='rating'?value(p).toFixed(2):value(p))+'</strong></td></tr>').join('')+'</tbody></table>'
+}
+function form595(form){
+ const chars=form.slice(-5).padStart(5,'-')
+ return '<span class="run595">'+[...chars].map(v=>'<i class="'+(v==='-'?'empty':v)+'">'+(v==='-'?'·':v)+'</i>').join('')+'</span>'
+}
+function leagueStats595(c){
+ const d=divisionOf(c)
+ return '<h2>Leading scorers · '+divName(d)+'</h2>'+stats595(d)+
+ '<details><summary>Most assists</summary>'+stats595(d,'assists')+'</details><details><summary>Average ratings</summary>'+stats595(d,'rating')+'</details>'+
+ '<h2>Last five · newest on right</h2><div class="form595">'+chart(c,[]).map(r=>'<div>'+link31(r.i,r.name)+form595(r.form||'')+'<b>'+r.pts+' pts</b></div>').join('')+'</div>'
+}
+function level595(c){
+ if(local563(c))return 'Non-League'
+ if(c<0){
+  const i=c<=-200?index40(c):teams40.findIndex(t=>t[4]===-c-1)
+  return i>=0&&teams40[i]?country40(i):'Europe'
+ }
+ if(c>=92)return 'Non-League'
+ const d=divisionOf(c),name=divName(d)
+ if(/championship/i.test(name))return 'Champ.'
+ if(/premier/i.test(name))return 'Prem'
+ if(/league (one|two)/i.test(name))return name
+ if(book.year<1992)return 'Div '+(d+1)
+ return d?'Div '+d:'Prem'
+}
+const matchInks595=new WeakMap()
+function kitInk595(x,s){
+ if(!matchInks595.has(x)){
+  const tones=x.p.map(c=>{
+   const [a,b,kind]=kitAt(c,x.p[0])
+   const palette=[a]
+   if(b&&b!==a&&kind!=='plain')palette.push(b)
+   const strength=h=>{const rgb=rgb40(h);return Math.max(...rgb)-Math.min(...rgb)}
+   const preferred=palette.sort((a,b)=>strength(b)-strength(a))[0]
+   // Lift the strongest channel first so a dark red shirt still reads as red.
+   const base=rgb40(preferred),peak=Math.max(...base)
+   const rgb=base.map(n=>n*clip(255/(peak||1),1,1.75))
+   const light=t=>rgb.map(z=>Math.round(z+(255-z)*t))
+   const readable=v=>v.reduce((y,z,j)=>y+[.2126,.7152,.0722][j]*((z/255+.055)/1.055)**2.4,0)>=.33
+   for(let n=0;n<16;n++)if(readable(light(n/20)))return light(n/20)
+   return light(.8)
+  })
+  if(Math.hypot(...tones[0].map((n,i)=>n-tones[1][i]))<56){
+   const lighter=bright40(kitAt(x.p[0],x.p[0])[0])>bright40(kitAt(x.p[1],x.p[0])[0])?0:1
+   tones[lighter]=[255,255,255]
+   if(Math.min(...tones[1-lighter])>197)tones[1-lighter]=[157,184,221]
+  }
+  matchInks595.set(x,tones.map(v=>'rgb('+v.join(',')+')'))
+ }
+ return matchInks595.get(x)[s]
+}
+function noteLink595(t){
+ if(!t.id||!t.player||!t.text.includes(t.player))return safe5(t.text)
+ return safe5(t.text).replace(safe5(t.player),()=>playerLink41({id:t.id},safe5(t.player)))
+}
+function approach595(p){
+ return button56(p.out56||book.loans56?.euro595?.[p.id]?'Loan enquiry':'Ask for loan','go56(0,'+p.id+')',state.me?.ready||state.week>=weeks35()||!!p.med||!!p.loan56)
+}
+
 function news591(x,e){
  if(e.type==='voice')return '<div class="news voice" style="color:'+tints591[e.i]+'"><small>'+e.who+'</small><span>'+e.desc+'</span></div>'
  const time=e.desc==='Full time'||e.desc===x.verdict?'FT':minute42(x,e.m)+'&prime;'
  const label=e.who||(['Half time','Full time','Second half under way'].includes(e.desc)?'':codes[x.p[e.s]])
- return '<div class="news '+e.type+'"><small>'+time+' '+label+'</small><span>'+e.desc+'</span></div>'
+ const team=!e.who&&label&&x.p[e.s]!=null?'<b class=code595 style="color:'+kitInk595(x,e.s)+'">'+label+'</b>':label
+ return '<div class="news '+e.type+'"><small><span class=time595>'+time+'</span> '+team+'</small><span>'+e.desc+'</span></div>'
 }
 function feed591(x,m,club,highlight){
  const feed=[]
@@ -1148,6 +1277,7 @@ function tick(g,m){
  const hero=x.events.find(e=>e.m===m&&e.goal&&x.events.some(t=>t.type==='sub'&&t.s===e.s&&t.in54===e.scorerId))
  if(hero&&x.p.some(c=>manager(g,c)))x.events.push({type:'studio',s:hero.s,m,who:tvPanel(g.week,x)[1][0],desc:hero.player+' off the bench and on the scoresheet! What a change by '+(bosses[x.p[hero.s]]||'the manager')+'.'})
  if(!x.cup&&m>=24&&m<=84)matchColour(g,x,m)
+ tacticLine595(g,x,m)
  for(let e of x.events)if(e.m===m)for(let k of ['desc','angle','replay'])if(e[k])e[k]=address(x,spoken(x,e[k],e.s))
  if(x.verdict)x.verdict=spoken(x,x.verdict)
  }
@@ -1238,7 +1368,7 @@ function playMinute(g,m){
  x.breakaway=null
  let threat=Math.abs(x.press)/100,streak=Math.min(5,x.run)
  let defence=x.sides[1-s],edge=rolePower(side,3)-rolePower(defence,1)
- let danger=.048+.022*(side.stats.length-defence.stats.length)-(side.strategy===2&&!counter?.014:0)+.19*threat+.018*streak+.024*p+.028*d+.014*(side.shape+defence.shape-2)+.0015*edge+side.lift
+ let danger=.048+.022*(side.stats.length-defence.stats.length)-(side.strategy===2&&!counter?.014:0)+.19*threat+.018*streak+.024*p+.028*d+.005*(side.shape+defence.shape-2)+x.match595[s].chance+.0015*edge+side.lift
 
  if(!counter&&side.subs.length<limit54(x)&&m>8&&m<84&&!g.injury&&!side.knock&&rand()<(!!manager(g,c)?.008:.0016)*(1+(.06-(coach3(c)?.a.science||60)*.001))){
  let choices=side.line.map((_,i)=>i).filter(i=>i&&options(side,i).length)
@@ -1302,7 +1432,7 @@ function playMinute(g,m){
  const actor=chance.target
  player=actor.name
  let shooter=value(side,side.stats.indexOf(actor))+.22*(actor.shot-70),keeper=value(defence,0)
- const conversion=clip(.086+.032*threat+.006*streak+.0021*(shooter-keeper)+.001*edge+.015*d+(counter?.047:chance.delta)-.0058,.03,.36)
+ const conversion=clip(.086+.032*threat+.006*streak+.0021*(shooter-keeper)+.001*edge+.015*d+(counter?.047+x.match595[s].counter:chance.delta)-.0058,.03,.36)
  const r=rand()
  finish59(r<conversion?'goal':r<conversion+.06?'wood':r<conversion+.46?'save':'miss')
  }else if(counter){
@@ -1418,12 +1548,66 @@ function remember(g,games){
  for(let r of b.stats.concat(b.off))f[r.name]=clip((f[r.name]||0)*.66+(r.rate-6)*1.7,-6,6)
  }
 }
+// 5.9.5 • Read the shirts actually occupied, including changes and dismissals.
+// Keep the existing individual quality, morale and chemistry terms in value().
+function shape595(b){
+ let d=0,m=0,f=0,central=0,wide=0,flanks=0,legs=0,pass=0,air=0,speed=0,fit=0
+ for(const p of b.stats){
+  if(!p.role)continue
+  const pos=p.slot23||slot592(p),energy=p.energy??100,adj=p.adjust23||0
+  const level=p.ability??65
+  fit+=Math.min(0,adj)
+  if(p.role===1)d++
+  if(p.role===2){m++;central+=pos==='CM'?1:.63;pass+=delivery592(p)-level}
+  if(p.role===3){f++;air+=aerial592(p)-level;speed+=p.pace-level}
+  if(pos==='LM'||pos==='RM'||pos==='LB'||pos==='RB'){
+   const runner=pos.endsWith('M')
+   const power=clip(1+(delivery592(p)-level)*.014+(p.pace-level)*.013+adj*.045-Math.max(0,50-energy)*.009,.38,1.5)
+   wide+=power*(runner?1:.43);flanks+=power*(runner?.36:.82);legs+=energy
+  }
+ }
+ const watch=clip(f-2,-1,1.6),screen=clip(d-4,-1.5,1)
+ const control=clip((central-3.26)*.005+pass/Math.max(1,m)*.00065+fit*.00022,-.023,.021)
+ const exposure=clip((b.plan-1)*.008-screen*.007+Math.max(0,3-m)*.007,-.02,.03)
+ return {d,m,f,wide,flanks,legs,control,exposure,watch,screen,air:air/Math.max(f,1),speed:speed/Math.max(f,1),fit}
+}
+function matchup595(a,b){
+ const flank=clip(a.wide-b.flanks-.5,-1.4,1.6)
+ const supply=clip((a.control-b.control)*30,-.65,.65)
+ const cover=clip(b.screen+.20*(b.m-4),-1.4,1.2)
+ const cross=clip(a.air/25,-.4,.5)*Math.max(0,flank)
+ const isolation=a.f===1?Math.max(0,.62-supply):0
+ const chance=.013*a.watch-.010*cover+.006*flank+.006*cross-.008*isolation+.00032*a.fit
+ return {chance,flank,isolation,counter:clip(.00055*a.speed+b.exposure*.42,-.013,.016)}
+}
+function read595(x){
+ const a=shape595(x.sides[0]),b=shape595(x.sides[1])
+ x.shape595=[a,b];x.match595=[matchup595(a,b),matchup595(b,a)]
+}
+function tacticLine595(g,x,m){
+ if(x.said595||!x.match595||![39,63,78].includes(m)||x.events.some(e=>e.m===m||e.goal&&m-e.m<5)||!x.p.some(c=>manager(g,c)))return
+ for(let i=0;i<2;i++){
+  const a=x.shape595[i],b=x.shape595[1-i],own=clubs[x.p[i]],opp=clubs[x.p[1-i]]
+  const territory=x.flow.slice(-20).reduce((s,h)=>s+(i?6-h:h),0)/120
+  const attempts=x.events.filter(e=>e.s===i&&e.finish&&e.m>m-20)
+  const breaks=x.events.filter(e=>e.s!==i&&e.type==='counter'&&e.m>m-20).length
+  let desc
+  if(x.sides[i].plan===2&&a.exposure>.006&&breaks>=2)desc=own+' are piling forward. That’s twice at least that '+opp+' have caught them on the break.'
+  else if(a.f>=3&&a.control<b.control&&territory<.4&&attempts.length<=1)desc=own+' have the men up front. Who’s going to get the ball to them? '+opp+' are running the midfield.'
+  else if(x.match595[i].flank>.7&&attempts.filter(e=>['header','cutback'].includes(e.move59)).length>=2)desc=opp+' can’t stop the supply from the wings. Look at the room '+own+' are finding out there.'
+  else if(territory>.63&&attempts.length<=1&&b.d>=5)desc=own+' have had the lion’s share lately. Getting past that back five is another matter.'
+  else if(a.f===1&&x.match595[i].isolation>.62&&attempts.length<=1&&territory<.45)desc='It’s a lonely job up front for '+own+'. Someone has to get up there and help him.'
+  if(desc){x.said595=true;x.events.push({m,s:i,type:'studio',who:tvPanel(g.week,x)[(m+i+g.week)%3][0],desc});return}
+ }
+}
+
 function possession(x,rand,m){
+ read595(x)
  let [a,b]=x.sides,prev=x.press||0
  if(m===46||x.reset){prev=0;x.ball=null;x.reset=false}
- let bias=clip((x.leg===3?.5:.514)+.047*(a.stats.length-b.stats.length)+.020*(a.plan-b.plan)+.004*(rolePower(a,2)-rolePower(b,2))+.5*(a.lift-b.lift),.32,.68)
+ let bias=clip((x.leg===3?.5:.514)+.047*(a.stats.length-b.stats.length)+.016*(a.plan-b.plan)+x.shape595[0].control-x.shape595[1].control+.004*(rolePower(a,2)-rolePower(b,2))+.5*(a.lift-b.lift),.32,.68)
  let forcedSide=x.freeShot??x.penalty??x.corner??x.breakaway
- let breaking=x.sides[prev>0?1:0].strategy===2;let flip=forcedSide==null&&Math.abs(prev)>=52&&rand()<(breaking?.114:.084)&&m!==44&&m<(x.end??98)-1&&m!==45
+ let breaking=x.sides[prev>0?1:0].strategy===2;let flip=forcedSide==null&&Math.abs(prev)>=52&&rand()<((breaking?.114:.084)+x.shape595[prev>0?0:1].exposure)&&m!==44&&m<(x.end??98)-1&&m!==45
  if(flip)forcedSide=prev>0?1:0
  let home=0
  for(let i=0;i<6;i++){
@@ -1632,9 +1816,9 @@ function fee(r){return price(r)}
 function loans56(db=book){
  return db.loans56??={active:[],offers:[],returned:[],mail:{},serial:0}
 }
-function note56(c,msg){
+function note56(c,msg,p){
  const mail=loans56().mail
- ;(mail[c]??=[]).unshift({week:book.universe.week,text:msg})
+ ;(mail[c]??=[]).unshift({week:book.universe.week,text:msg,id:p?.id,player:p?.full})
  mail[c].length=Math.min(5,mail[c].length)
 }
 function matchCount56(c,w){return roundAt(w,c)}
@@ -1654,21 +1838,22 @@ function quote56(p,to,w,end,pct){
 function friend56(p,c){return !!p?.friend56&&p.friend56.club===book.order[c]&&p.friend56.until>=book.year}
 function lending56(c){return loans56().active.filter(x=>x.from===c)}
 function borrowing56(c){return loans56().active.filter(x=>x.to===c)}
-function find56(c,id){return staff31(c).find(p=>p.id===id)}
+function find56(c,id){return c<=-200?foreign56(c,id):staff31(c).find(p=>p.id===id)}
 function cover56(c,p){
  return book.reserves[c].filter(q=>q.role===p.role&&!q.med&&!q.loan56&&!q.out56&&!retire31(q)&&!roster(c).some(r=>r.name===q.name)).sort((a,b)=>b.ability-a.ability)[0]
 }
 function canRelease56(c,p){
  return roster(c).length-borrowing56(c).length>18&&cover(c,p)&&roster(c).filter(r=>!r.med&&!r.loan56&&r.role===p.role).length>core3[p.role]
 }
-function block56(g,c,p){
+function block56(g,c,p,xi){
  if(!p||p.loan56||retire31(p)||p.med||p.listed||p.release31||p.refusal31)return 'Unavailable'
  if(p.moved===g.week||p.back56===book.year*64+g.week)return 'Just moved'
+ if(c<=-200)return lending56(c).length>=3?'Loan limit':foreignBlock595(c,p)
  const owner=g.me?.club===c?g.me:manager(g,c)
  if(owner?.bids?.some(v=>v.id===p.id))return 'Bid pending'
  if(lending56(c).length>=3)return 'Loan limit'
  if(roster(c).includes(p)){
-  if((owner?.pick||g.teams?.[c]||best(c))[p.i]===1)return 'In the XI'
+  if((owner?.pick||xi||g.teams?.[c]||best(c))[p.i]===1)return 'In the XI'
   if(!canRelease56(c,p)&&!(book.reserves[c].length>11&&cover56(c,p)))return 'Needs cover'
  }else if(book.reserves[c].length<=11)return 'Needs reserve cover'
  return ''
@@ -1677,8 +1862,31 @@ function canTake56(c,p){
  if(borrowing56(c).length>=2)return false
  return !staff31(c).some(r=>r.id===p.id||r.name===p.name)
 }
-function eligible56(g,from,to,p){
- return from!==to&&!!p?.out56&&!block56(g,from,p)&&lending56(from).length<3&&canTake56(to,p)
+function eligible56(g,from,to,p,direct=false){
+ return from!==to&&!!p&&(direct||!!p.out56)&&!block56(g,from,p)&&lending56(from).length<3&&canTake56(to,p)
+}
+// Foreign clubs use the same negative fixture keys as European cup games.
+// Store availability against the ID. Only the parent squad owns the player.
+function foreign56(c,id){
+ const i=index40(c),t=book.e40.teams[i],r=t?.p.find(q=>q[0]===id)
+ if(!r)return
+ const p=row40(book,i,r),L=loans56()
+ if(L.euro595?.[id]?.from===c)p.out56=L.euro595[id]
+ p.pay31=wage31(p,c)
+ return p
+}
+function foreignBlock595(c,p){
+ if(p.generated||p.age<16||p.age>=38||p.listed)return 'Unavailable'
+ const t=book.e40.teams[index40(c)]
+ if(!t||t.p.length<=19||t.p.filter(q=>q[1]===p.role).length<=core3[p.role]+1)return 'Needs cover'
+ if(xi40(book,index40(c)).stats.some(q=>q.id===p.id))return 'In the XI'
+ return ''
+}
+function lead595(id){
+ const p=findPlayer41(id)
+ if(!p)return
+ const from=p.c??(p.eClub!=null?guest40(p.eClub):null)
+ return from==null?null:{from,p:find56(from,id)}
 }
 function available56(g){
  const result=[]
@@ -1686,27 +1894,96 @@ function available56(g){
   if(lending56(from).length>=3)continue
   for(const p of staff31(from))if(p.out56&&!block56(g,from,p))result.push({from,p})
  }
+ for(const [id,{from}] of Object.entries(loans56().euro595||{})){
+  const p=find56(from,+id)
+  if(p?.out56&&!block56(g,from,p))result.push({from,p})
+ }
  return result
 }
+function band595(p){return p.age<=22?0:p.age<=30?1:2}
+function listing595(p,c,w){
+ const dice=tag=>draw5(book.universe.seed,p.id,'term/'+book.year+'/'+w+'/'+tag)
+ const potential=Math.max(0,(p.ceiling||p.ability)-p.ability)
+ const hot=p.ability>=79||p.age<=22&&(potential>=10||p.ability>=72)
+ const span=hot?1+Math.floor(dice('short')*5):p.age>=31?7+Math.floor(dice('long')*15):3+Math.floor(dice('ordinary')*10)
+ return {week:w,cpu:true,from:c,until595:w+span,coach595:c<0?null:coach3(c)?.id,skill595:p.ability,hot}
+}
 function populate56(g){
- const db=g.db,L=loans56(db)
- if(L.refresh===g.week)return
- L.refresh=g.week
+ const L=loans56(),w=g.week,seed=book.universe.seed
+ if(L.year595===book.year&&L.refresh===w)return
+ L.refresh=w;L.year595=book.year
+ const abroad=L.euro595??={},rest=L.rest595??={}
+ const roll=(id,tag)=>draw5(seed,id,book.year+'/loans/'+w+'/'+tag)
+ const held=id=>L.offers.some(o=>o.id===+id)
+ const pause=id=>rest[id]=w+4+Math.floor(roll(id,'pause')*7)
+ const keep=(p,c)=>{
+  const l=p.out56
+  if(l.until595==null)Object.assign(l,listing595(p,c,l.week??w))
+  if(block56(g,c,p)||p.ability>=l.skill595+2||c>=0&&l.coach595!==coach3(c)?.id)return false
+  if(held(p.id))return true
+  return w<l.until595&&!(c>=0&&p.h55?.games>=3&&p.h55.starts>.53)
+ }
+ for(const [id,l] of Object.entries(abroad)){
+  const p=find56(l.from,+id)
+  if(!p||!keep(p,l.from)){delete abroad[id];pause(id)}
+ }
+ const candidates=[],used=new Set()
+ let dom=0
+ function add(c,p,level,depth,coach){
+  if(rest[p.id]>w||p.lastLoan56===book.year||p.age<16)return
+  const b=band595(p),potential=clip(((p.ceiling||p.ability)-p.ability)/14,0,1)
+  const money=c<0?0:book.funds[c]<book.board[c]*.35?.13:0
+  const experience=(p.apps||0)/Math.max(1,w)
+  const merit=clip(1+(p.ability-level+7)*.023+depth*.06+money-experience*.85+(b===0?potential*.24:0)
+   +(coach?((b===0?coach.youth:coach.finance)-60)*.004:0),.24,1.9)
+  // Weighted sampling within each club, then between clubs. No fixed slots by age.
+  const score=-Math.log(Math.max(.000001,roll(p.id,'pick')))/(merit*[.68,1,2.35][b])
+  candidates.push({p,c,score})
+ }
  for(let c=0;c<92;c++){
   if(manager(g,c))continue
-  const players=staff31(c),level=divisionOf(c),xi=best(c)
-  for(const p of players)if(p.out56&&(block56(g,c,p)||(!L.offers.some(o=>o.id===p.id)&&p.out56.week+9<=g.week)))delete p.out56
-  if(level>1||lending56(c).length>=3||g.week>=weeks35()-2)continue
-  const list=players.filter(p=>!p.out56&&!p.lastLoan56&&p.ability<81&&p.age<=31&&p.apps<=Math.max(2,g.week*.33)&&(!roster(c).includes(p)||!xi[p.i]||p.age<=21&&p.ability<73)&&!block56(g,c,p))
-  const places=(level===0||(c+book.year+Math.floor(g.week/9))%2===0?1:0)-players.filter(p=>p.out56).length
-  for(let i=0;i<places&&list.length;i++){
-   const youth=(c+g.week+i)%2===0
-   const score=p=>p.ability+(youth&&p.age<=21?12:!youth&&p.age>=22?10:0)+(p.age<=21?Math.min(10,Math.max(0,(p.ceiling||p.ability)-p.ability))*.5:0)+draw5(db.universe.seed,p.id,'market'+g.week)*8
-   list.sort((a,b)=>score(b)-score(a))
-   const p=list.shift()
-   p.out56={week:g.week,cpu:true}
+  const list=staff31(c),coach=coach3(c)?.a,xi=g.teams?.[c]||best(c)
+  for(const p of list)if(p.out56?.cpu){
+   if(!keep(p,c)){delete p.out56;pause(p.id)}
+   else{used.add(c);dom++}
+  }
+  if(used.has(c)||lending56(c).length>=2||w>=weeks35()-2||roll(c,'club')>[.94,.81,.48,.29][divisionOf(c)])continue
+  const level=board3(c)?.quality||65
+  for(const p of list){
+   if(p.out56||p.lastLoan56===book.year||p.apps>Math.max(2,w*.45)||p.age<16||p.h55?.starts>.6||p.ability<level-20||block56(g,c,p,xi))continue
+   const depth=roster(c).filter(q=>q.role===p.role&&!q.med&&q.ability>=p.ability).length
+   add(c,p,level,depth,coach)
   }
  }
+ if(w>=weeks35()-2)return
+ const target=27+Math.floor(roll(0,'volume')*6)
+ const take=(pool,n)=>{
+  for(const {p,c} of pool.sort((a,b)=>a.score-b.score)){
+   if(n<=0)break
+   if(used.has(c))continue
+   used.add(c);n--
+   const l=listing595(p,c,w)
+   if(c<0)abroad[p.id]=l
+   else p.out56=l
+  }
+ }
+ take(candidates,target-dom)
+ candidates.length=0
+ for(const l of Object.values(abroad))used.add(l.from)
+ const wanted=10+Math.floor(roll(1,'volume')*5)-Object.keys(abroad).length
+ if(wanted<=0)return
+ for(const [i,t] of Object.entries(book.e40.teams)){
+  const c=guest40(i)
+  if(used.has(c)||lending56(c).length||roll(c,'euro')>(t.group===0?.83:.19))continue
+  const xi=new Set(xi40(book,i).stats.map(p=>p.id))
+  for(const row of t.p){
+   const [id,k,v,age]=row
+   if(xi.has(id)||age>=38||age<16||v<t.r-18||t.p.filter(a=>a[1]===k).length<=core3[k]+1||book.e40.market[id]||rest[id]>w)continue
+   const p=row40(book,i,row)
+   if(!p.generated)add(c,p,t.r,t.p.filter(q=>q[1]===k&&q[2]>=v).length)
+  }
+ }
+ take(candidates,wanted)
 }
 const splits561=[0,15,30,45,50,60,75,90,100]
 function nearest561(x){return splits561.reduce((a,b)=>Math.abs(a-x)<=Math.abs(b-x)?a:b)}
@@ -1758,25 +2035,33 @@ function moveForm56(g,p,from,to){
  ;(g.form[to]??={})[p.name]=g.form[from]?.[p.name]||0
  if(g.form[from])delete g.form[from][p.name]
 }
-function start56(g,p,from,to,n,pct,auto=false){
+function start56(g,p,from,to,n,pct,auto=false,direct=false){
  const L=loans56(),a=manager(g,from),b=manager(g,to)
- if(!eligible56(g,from,to,p)||auto&&(a||b)||a?.ready||b?.ready)throw Error('Check selection, squad cover and loan availability.')
+ if(!eligible56(g,from,to,p,direct)||auto&&(a||b)||a?.ready||b?.ready)throw Error('Check selection, squad cover and loan availability.')
  const period=terms56(to,g.week).find(t=>t.n===n)
  if(!period||!Number.isInteger(pct)||pct<0||pct>100||pct%5)throw Error('Choose a valid length and wage share.')
  init31(p,from)
  const quote=quote56(p,to,g.week,period.end,pct)
  if(quote.total>book.funds[to])throw Error(clubs[to]+' cannot cover the contribution.')
- const senior=roster(from).includes(p),cover=senior&&!canRelease56(from,p)?cover56(from,p):null
+ const euro=from<=-200,senior=!euro&&roster(from).includes(p),cover=senior&&!canRelease56(from,p)?cover56(from,p):null
  const record={id:p.id,from,to,n,pct,start:g.week,end:period.end,round:roundAt(g.week,to),pay:p.pay31,apps:p.apps,goals:p.goals,ratings:p.ratings,skill:p.ability,senior,cover:cover?.id,...quote}
- register39(book,p,from)
- if(senior&&!cover){
+ register39(book,p,euro?clubs[from]:from)
+ if(euro){
+  const t=book.e40.teams[index40(from)],ix=t.p.findIndex(r=>r[0]===p.id)
+  if(ix<0)throw Error('The player has already moved.')
+  record.euroRow=t.p.splice(ix,1)[0]
+  delete book.e40.market[p.id];delete L.euro595?.[p.id]
+  book.scouts=book.scouts.filter(r=>r.id!==p.id)
+  delete p.eClub;delete p.seller;delete p.h55;delete p.reason40
+  p.listed=false
+ }else if(senior&&!cover){
   const i=p.i
   roster(from).splice(i,1);a?.pick.splice(i,1);reindex56(roster(from))
  }else if(senior){
   const i=p.i
   book.reserves[from].splice(cover.i,1);roster(from)[i]=cover;cover.i=i
  }else book.reserves[from].splice(p.i,1)
- reindex56(book.reserves[from])
+ if(!euro)reindex56(book.reserves[from])
  // Two temporary first-team places keep existing selections and benches intact.
  p.i=roster(to).length;roster(to).push(p);b?.pick.push(0)
  p.loan56={from,to,end:record.end,n,pct}
@@ -1786,10 +2071,12 @@ function start56(g,p,from,to,n,pct,auto=false){
  prune56(g)
  register39(book,p,to)
  const line=book.ledger39[p.id].at(-1);line[4]='loan'
- book.funds[to]-=quote.total;book.funds[from]+=quote.total
+ book.funds[to]-=quote.total
+ if(euro){const t=book.e40.teams[index40(from)];t.loanIncome595=(t.loanIncome595||0)+quote.total}
+ else book.funds[from]+=quote.total
  if(a){a.bids=(a.bids||[]).filter(x=>x.id!==p.id);repair56(g,from,p)}
  const msg=p.full+' joins '+clubs[to]+' from '+clubs[from]+' for '+n+' league game'+(n===1?'':'s')+'.'
- note56(to,msg+' He’s in the first-team squad.');note56(from,msg)
+ note56(to,msg+' He’s in the first-team squad.',p);note56(from,msg,p)
  book.deals.unshift('LOAN / '+msg);book.news.unshift('Loan / '+msg)
  if(g.living5){
   const r=live5(g)
@@ -1817,8 +2104,16 @@ function finish56(g,x){
  }
  reindex56(list);reindex56(res)
  moveForm56(g,p,to,from)
- const old=roster(from).find(q=>q.id===x.cover&&!a?.pick[q.i]&&!q.loan56&&!q.out56&&!q.listed)
- if(x.senior&&x.cover==null){
+ const euro=from<=-200
+ const old=!euro&&roster(from).find(q=>q.id===x.cover&&!a?.pick[q.i]&&!q.loan56&&!q.out56&&!q.listed)
+ if(euro){
+  const e=book.e40,t=e.teams[index40(from)]
+  const row=x.euroRow.slice();row[2]=p.ability;row[3]=p.age;row[4]=p.h55?.t||0;row[5]=p.h55?.m||0
+  t.p.push(row)
+  if(p.dev5)(e.development5??={})[id]={dev5:p.dev5,ceiling:p.ceiling}
+  ;(e.spells595??={})[id]={year:book.year,friend56:p.friend56,byDiv:p.byDiv,apps:p.apps,goals:p.goals,ratings:p.ratings,assists:p.assists||0,med:p.med}
+  ;(L.rest595??={})[id]=weeks35()+1
+ }else if(x.senior&&x.cover==null){
   p.i=roster(from).length;roster(from).push(p);a?.pick.push(0)
  }else if(old){
   p.i=old.i;roster(from)[p.i]=p;old.i=book.reserves[from].length;book.reserves[from].push(old)
@@ -1826,16 +2121,16 @@ function finish56(g,x){
  delete p.loan56;delete p.moved
  p.back56=book.year*64+g.week;p.lastLoan56=book.year
  L.active=L.active.filter(z=>z!==x)
- register39(book,p,from)
+ register39(book,p,euro?clubs[from]:from)
  const summary=apps+' appearance'+(apps===1?'':'s')+', '+goals+' goal'+(goals===1?'':'s')+(apps?', '+avg.toFixed(1)+' average':'')+(gain>0?', skill +'+gain:'')
  const msg=p.full+' returns to '+clubs[from]+' after '+summary+' at '+clubs[to]+'.'
- note56(to,msg+(happy?' He’d welcome a permanent move here.':''));note56(from,msg+(happy?' He’s taken a liking to the place.':''))
+ note56(to,msg+(happy?' He’d welcome a permanent move here.':''),p);note56(from,msg+(happy?' He’s taken a liking to the place.':''),p)
  L.returned.unshift({id,from,to,player:p.full,week:g.week,summary,happy})
  if(a||b)book.news.unshift(msg)
- ensureFit(to);repair56(g,to,p);repair56(g,from)
+ ensureFit(to);repair56(g,to,p);if(!euro)repair56(g,from)
  if(g.living5){
   const r=live5(g)
-  issue5(r,{id:'return/'+book.year+'/'+g.week+'/'+id,day:r.s.day,year:book.year,type:'return56',club:'club:'+book.order[to],player:id,name:p.full,manager:manager5(coach3(to)),parent:clubs[from],apps,goals,happy},happy?77:strong?54:0)
+  issue5(r,{id:'return/'+book.year+'/'+g.week+'/'+id,day:r.s.day,year:book.year,type:'return56',club:'club:'+book.order[to],player:id,name:p.full,manager:manager5(coach3(to)),parent:clubs[from],apps,goals,happy,strong,age:p.age,gain},happy?77:strong?54:0)
  }
 }
 function expire56(g,force=false){
@@ -1844,15 +2139,15 @@ function expire56(g,force=false){
   if(force||g.week>=x.end)finish56(g,x)
   else if(g.week-x.start===Math.floor((x.end-x.start)/2)&&x.n>=8){
    const p=find56(x.to,x.id),s=record56(p,x)
-   note56(x.from,p.full+' at '+clubs[x.to]+' · '+s.apps+' league appearances, '+s.goals+' goals. '+(s.gain>0?'His skill has gone up by '+s.gain+'.':s.apps===0?'Still waiting for his chance.':s.avg>=7?'He’s enjoying his football.':'We’re following his progress.'))
+   note56(x.from,p.full+' at '+clubs[x.to]+' · '+s.apps+' league appearances, '+s.goals+' goals. '+(s.gain>0?'His skill has gone up by '+s.gain+'.':s.apps===0?'Still waiting for his chance.':s.avg>=7?'He’s enjoying his football.':'We’re following his progress.'),p)
   }
  }
- if(force)L.offers=[]
+ if(force||g.week>=weeks35())L.offers=[]
  else prune56(g)
 }
 function prune56(g){
  const L=loans56()
- L.offers=L.offers.filter(o=>o.until>g.week&&eligible56(g,o.from,o.to,find56(o.from,o.id)))
+ L.offers=L.offers.filter(o=>o.until>g.week&&eligible56(g,o.from,o.to,find56(o.from,o.id),o.direct595))
  for(const o of L.offers){
   const terms=terms56(o.to,g.week)
   if(!terms.some(t=>t.n===o.n)){
@@ -1867,9 +2162,9 @@ function interest56(g,from,p){
  const L=loans56()
  const options=[]
  for(let c=0;c<92;c++){
-  if(c===from||manager(g,c)||!canTake56(c,p)||L.offers.some(x=>x.to===c)||divisionOf(c)<divisionOf(from))continue
+  if(c===from||manager(g,c)||!canTake56(c,p)||L.offers.some(x=>x.to===c)||from>=0&&divisionOf(c)<divisionOf(from))continue
   const edge=need56(c,p)
-  if(edge< -4||edge>13)continue
+  if(edge< -4||edge>13||loanDecision595(g,p,from,c,false,8).refusal)continue
   const t=standard56(g,p,c,p.age<22?12:8)
   const end=terms56(c,g.week).find(a=>a.n===t.n).end
   if(quote56(p,c,g.week,end,t.pct).total>book.funds[c])continue
@@ -1893,26 +2188,55 @@ function market56(g){
   // Three introductions spaced through the season. Prefer a plausible first-team opportunity.
   const round=windows56(c).indexOf(w)
   if(divisionOf(c)>0&&round!==-1&&borrowing56(c).length<2){
-   const score=({p,from})=>-Math.abs(need56(c,p)-3)+((p.age<=21)===(round!==1)?4:0)+Math.min(5,(board3(from)?.rep||55)/20)+draw5(book.universe.seed,p.id,'intro'+c+w)*5
-   const options=pool.filter(({p,from})=>divisionOf(from)===0&&!manager(g,from)&&canTake56(c,p)&&!L.offers.some(o=>o.id===p.id)&&need56(c,p)>=-6&&need56(c,p)<=15)
+   const score=({p,from})=>-Math.abs(need56(c,p)-3)+((p.age<=21)===(round!==1)?4:0)+Math.min(5,(from<0?book.e40.teams[index40(from)].r:board3(from)?.rep||55)/20)+draw5(book.universe.seed,p.id,'intro'+c+w)*5
+   const options=pool.filter(({p,from})=>(from<0||divisionOf(from)===0)&&!manager(g,from)&&!loanDecision595(g,p,from,c,false,8).refusal&&canTake56(c,p)&&!L.offers.some(o=>o.id===p.id)&&need56(c,p)>=-6&&need56(c,p)<=15)
    const r=options.sort((a,b)=>score(b)-score(a))[0]
    if(r)proposal56(g,r.p,r.from,c,c,standard56(g,r.p,c,round===1?8:12),'invitation')
   }
-  for(const {from,p} of pool)if(from===c&&!L.offers.some(o=>o.id===p.id)&&p.out56.week<w&&(w-p.out56.week)%6===1){
+  for(const {from,p} of pool)if(from===c&&!L.offers.some(o=>o.id===p.id)&&p.out56.week<w&&draw5(book.universe.seed,p.id,'loanInterest/'+book.year+'/'+w)<clip(.20+(p.ability-60)*.005+(p.age<=22?.05:p.age>=31?-.04:0),.08,.44)){
    const bid=interest56(g,c,p)
    if(bid)proposal56(g,p,c,bid.c,c,bid.t,'request')
   }
  }
  // Modest AI activity, with the same fees, registration and limits.
- if(w%2===0&&w<weeks35()-3){
+ if(w<weeks35()-3){
   const candidates=pool.filter(r=>!manager(g,r.from)&&!L.offers.some(o=>o.id===r.p.id))
-  for(let j=0;j<2&&candidates.length;j++){
-   const {from,p}=candidates.splice(Math.floor(draw5(book.universe.seed,w,'loan'+j)*candidates.length),1)[0]
+  const urgency=r=>(r.p.out56.hot?.34:0)+draw5(book.universe.seed,r.p.id,'rivals/'+book.year+'/'+w)
+  candidates.sort((a,b)=>urgency(b)-urgency(a))
+  for(let j=0;j<(w%3===0?2:1)&&candidates.length;j++){
+   const {from,p}=candidates.shift()
    const bid=interest56(g,from,p)
    if(bid&&eligible56(g,from,bid.c,p)&&need56(bid.c,p)>=0)start56(g,p,from,bid.c,bid.t.n,bid.t.pct,true)
   }
  }
 }
+function loanDecision595(g,p,from,to,direct,n){
+ const mode=book.universe.mode??1
+ const parent=from<0?book.e40.teams[index40(from)].r:board3(from).rep
+ const a=from<0?null:coach3(from)?.a
+ const youth=p.age<=22,prospect=youth&&((p.ceiling||0)>=80||p.ability>=71||(p.ceiling||0)-p.ability>=7)
+ const gap=parent-board3(to).rep,step=divisionOf(to)-(from<0?0:divisionOf(from))
+ const edge=need56(to,p)
+ const pressure=clip((gap-10)/43,0,1)
+ const key=book.year+'/'+Math.floor(g.week/4)+'/'+from+'/'+to
+ const dice=tag=>draw5(book.universe.seed,p.id,'terms/'+key+'/'+tag)
+ const base=direct?[.10,.28,.46][mode]:[.005,.025,.06][mode]
+ const chance=clip(base+pressure*[.02,.15,.27][mode]+(direct&&prospect?.13:0)+(edge< -6&&youth?.15:0)
+   +(direct&&a?(a.youth-60)*.002:0)+(p.age>=31?-.07:0),0,.95)
+ const unsuitable=mode===2&&step>=2&&(prospect||p.ability>=78||edge>=16)&&gap>21
+ const refusal=unsuitable||dice('consent')<chance
+ let reason=unsuitable||step>=2&&pressure>.6?'want him playing at a higher level.':edge< -6&&youth?'want a clearer route to first-team football.':prospect?'have first-team plans for him.':'want to keep him as cover for now.'
+ const ask=share56(p,to,n)
+ const high=direct?Math.min(100,nearest561(ask+15+mode*6+dice('wage')*18+(a?.finance||60)*.05)):ask
+ const cap=direct?[4,6,8,12][Math.floor(dice('length')*4)]:youth?16:12
+ return {refusal,reason,high,cap}
+}
+function refusal595(c,p,from,reason){
+ const msg=clubs[from]+' '+reason
+ note56(c,p.full+' · '+msg,p)
+ return msg
+}
+
 function loanAction56(g,u,a){
  const L=loans56(),c=u.club,id=a.club,v=a.bid||{}
  if(g.cupReport||g.week>=weeks35()||!Number.isSafeInteger(id))throw Error('The loan desk is closed.')
@@ -1928,25 +2252,46 @@ function loanAction56(g,u,a){
  const o=L.offers.find(x=>x.key===v.key&&x.id===id&&[x.from,x.to].includes(c))
  if(v.key&&!o)throw Error('That offer has expired.')
  const from=o?o.from:v.from,to=o?o.to:c
- if(!Number.isInteger(from)||from<0||from>=92||from===to)throw Error('Choose a loan from another club.')
+ if(!Number.isInteger(from)||from<0&&(from> -200||!book.e40.teams[index40(from)])||from>=92||from===to)throw Error('Choose a loan from another club.')
  const p=find56(from,id),other=from===c?to:from
  if(a.op==='pass56'&&o){
   L.offers=L.offers.filter(q=>q!==o)
   if(manager(g,other))note56(other,clubs[c]+' have ended loan talks.')
   return
  }
- if(o&&o.reply!==c||!eligible56(g,from,to,p)||L.offers.some(q=>q.id===id&&q!==o))throw Error('Loan no longer available. Check the listing and squad cover.')
+ const direct=o?!!o.direct595:!p?.out56
+ if(p&&direct&&!o&&from!==c){
+  const reason=block56(g,from,p)
+  if(reason)return refusal595(c,p,from,reason==='In the XI'?'see him as a first-team regular.':reason.startsWith('Needs')?'cannot spare him without leaving the squad short.':'are not considering a loan at present.')
+ }
+ if(o&&o.reply!==c||!eligible56(g,from,to,p,direct)||L.offers.some(q=>q.id===id&&q!==o))throw Error('Loan no longer available. Check the listing and squad cover.')
  if(a.op==='agree56'&&o){
-  start56(g,p,from,to,o.n,o.pct);return
+  start56(g,p,from,to,o.n,o.pct,false,direct);return
  }
  const {n,pct}=v
  const term=terms56(to,g.week).find(t=>t.n===n)
  if(a.op!=='terms56'||!term||!splits561.includes(pct))throw Error('Please choose new terms.')
  if(to===c&&quote56(p,to,g.week,term.end,pct).total>book.funds[to])throw Error('Insufficient funds to cover that wage share.')
  if(manager(g,other)){
-  proposal56(g,p,from,to,other,{n,pct},'manager')
+  proposal56(g,p,from,to,other,{n,pct,direct595:direct},'manager')
   return
  }
+ if(to===c){
+  const decision=loanDecision595(g,p,from,to,direct,n)
+  if(decision.refusal){
+   if(o)L.offers=L.offers.filter(t=>t!==o)
+   return refusal595(c,p,from,decision.reason)
+  }
+  const high=o?.source==='counter'?o.pct:decision.high
+  const cap=o?.source==='counter'?o.n:decision.cap
+  if(n<=cap&&pct>=high-(direct?0:10))return start56(g,p,from,to,n,pct,false,direct)
+  const fit=terms56(to,g.week).filter(t=>t.n<=Math.min(cap,n)).at(-1)||terms56(to,g.week)[0]
+  const reply={n:fit.n,pct:Math.max(high,pct),direct595:direct}
+  reply.note595=fit.n<n?'They want him back sooner to keep cover in the squad.':'They want more of his wages covered up front.'
+  proposal56(g,p,from,to,c,reply,'counter')
+  return
+ }
+
  const fair=share56(p,to,n),short=to===c,cap=p.age<=21?16:12
  const threshold=short?Math.max(0,fair-10):Math.min(100,fair+10)
  if((n<=cap||n===terms56(to,g.week).at(-1).n&&p.age<=21&&pct>=fair&&short)&&
@@ -2136,6 +2481,9 @@ function pressPack(g,u){
  back(d<0?'With me. I will not hang a player out to dry here.':'With the lads who did the running without getting the headlines.'),own('The distances between our lines. '+opp+' gave us plenty to think about.'),push(d>0?'There were spells I would rather forget. We can be sharper.':'We needed somebody to grab that game by the throat.')],d<0)
  for(let r of side){
  const n=name(r),p=roster(c).find(q=>q.id===r.id)||r
+ const spell=r.loan56||p.loan56
+ if(spell&&r.g)player('loanGoal595',17,'A goal for '+n+'. What will they make of that back at '+clubs[spell.from]+'?',[
+ back('They sent him here to play. I hope they saw the finish.'),bold('I might have to hide the tape if we want to keep him.'),own('We’ve worked on getting him into those positions. He did the hard bit.')])
  let streakGoals=0
  for(let round of H.slice().reverse()){
  let match=fixture(round,c)
@@ -2298,7 +2646,7 @@ function questions(g,u){
 function workload(x,m,rand){
  for(let [i,b] of x.sides.entries()){
   for(let [j,r] of b.stats.entries()){
-   r.energy=Math.max(0,r.energy-(j===0?.13:(.38+.11*b.plan+.04*b.shape+.15*rand())*(1+(j%4)*.09)*clip(1+(82-stamina26(r))*.009,.89,1.42)))
+   r.energy=Math.max(0,r.energy-(j===0?.13:(.40+.09*b.plan+.04*b.shape+.15*rand()+((r.slot23==='LM'||r.slot23==='RM')&&b.formation.startsWith('3-')?.065:0))*(1+(j%4)*.09)*clip(1+(82-stamina26(r))*.009,.89,1.42)))
   }
   let r=b.stats[1+Math.floor(rand()*(b.stats.length-1))]
   r.rate+=rand()<.54?.16:-.14
@@ -2534,7 +2882,7 @@ function advance(g,now){
  for(let u of Object.values(g.users))u.ready=false
 }
 function play(g,id,a,now){
- book=g.db;bindLeague(book);world3(g);restore581(book);live5(g);sessions55(g,true);if(!book.contracts31||!book.universe.allow31)contracts31();loans56()
+ book=g.db;bindLeague(book);world3(g);restore581(book);live5(g);seedStats595();sessions55(g,true);if(!book.contracts31||!book.universe.allow31)contracts31();loans56()
  if(!book.universe.grounds32)estate32(book)
  if(g.start!==null)for(let x of g.games)if(!x.gate32)crowd32(g,x)
  if(g.shoot54)handle54(g,a);else advance(g,now)
@@ -2648,8 +2996,10 @@ function quick(g,p,league=false,neutral=false){
  })
  let power=xi.map(a=>a.length?a.reduce((s,r)=>s+r.ability+ready55(r)+chance55(r)+(r.adjust23||0)+mood(r)+(r.pace-r.ability)*.1,0)/a.length:47)
  power=power.map((v,i)=>v+((coach3(p[i])?.a.tactics??60)-60)*.05)
+ const shape=xi.map((stats,i)=>shape595({stats,plan:manager(g,p[i])?.plan??1}))
+ const tilt=xi.map((a,s)=>a.length&&xi[1-s].length?clip((shape[s].control-shape[1-s].control)*4+matchup595(shape[s],shape[1-s]).chance*4+shape[s].exposure*6+shape[1-s].exposure*7,-.32,.32):0)
  let goals=[],score=xi.map((a,s)=>{
- let n=0,chance=clip(1.21+(!s&&!neutral?.28:0)+(power[s]-power[1-s])*.046,.32,3.8)
+ let n=0,chance=clip(1.21+tilt[s]+(!s&&!neutral?.28:0)+(power[s]-power[1-s])*.046,.32,3.8)
  for(let i=0;i<12;i++)if(Math.random()<chance/12){
  n++
  if(a.length){
@@ -2813,7 +3163,13 @@ function setup40(db){
 }
 function row40(db,i,[id,role,ability,age,t=0,m=0]){
  const who=identity40(db,i,id),n=who.full,offer=db.e40.market[id]
- return {...who,...db.e40.development5?.[id],h55:{t,m},growth:db.e40.development5?.[id]?.dev5?.paid55||0,id,role,age,ability,seller:label40(i,db.year),eClub:+i,name:n.includes(' ')?n[0]+'. '+n.slice(n.indexOf(' ')+1):n,pace:clip(ability+id%10-6,15,98),shot:clip(ability-[45,19,8,-2][role],10,98),listed:!!offer,reason40:offer?.why,byDiv:[0,0,0,0],apps:0,ratings:0,goals:0,yellow:0,red:0,dry:0}
+ return {...who,...db.e40.development5?.[id],h55:{t,m},growth:db.e40.development5?.[id]?.dev5?.paid55||0,id,role,age,ability,seller:label40(i,db.year),eClub:+i,name:n.includes(' ')?n[0]+'. '+n.slice(n.indexOf(' ')+1):n,pace:clip(ability+id%10-6,15,98),shot:clip(ability-[45,19,8,-2][role],10,98),listed:!!offer,reason40:offer?.why,byDiv:[0,0,0,0],apps:0,ratings:0,goals:0,yellow:0,red:0,dry:0,...loanHistory595(db,id)}
+}
+function loanHistory595(db,id){
+ const past=db.e40?.spells595?.[id]
+ if(!past)return {}
+ const {year,friend56,med,...season}=past
+ return {friend56,...(year===db.year?season:{})}
 }
 function pool40(db,id){
  let out=[]
@@ -2862,13 +3218,15 @@ function drop40(db,p){
  if(p.eClub==null)return
  const e=db.e40,t=e.teams[p.eClub],j=t.p.findIndex(a=>a[0]===p.id)
  if(j<0)throw Error('Player already sold')
+ if(db.loans56){delete db.loans56.euro595?.[p.id];db.loans56.offers=db.loans56.offers.filter(o=>o.id!==p.id)}
  t.p[j]=fill40(db,p.eClub,t,p.role,true)
- delete e.market[p.id];delete e.development5?.[p.id];delete e.custom[p.id];t.cash=6;delete p.h55;delete p.eClub;delete p.reason40
+ delete e.market[p.id];delete e.spells595?.[p.id];delete e.development5?.[p.id];delete e.custom[p.id];t.cash=6;delete p.h55;delete p.eClub;delete p.reason40
 }
 function export40(db,p,name){
  const i=Object.keys(db.e40.teams).find(i=>label40(i,db.year)===name)
  if(i==null)return false
  const t=db.e40.teams[i],r=t.p.filter(q=>q[1]===p.role).sort((a,b)=>a[2]-b[2])[0]
+ if(db.loans56){delete db.loans56.euro595?.[r[0]];db.loans56.offers=db.loans56.offers.filter(o=>o.id!==r[0])}
  delete db.e40.market[r[0]];delete db.e40.development5?.[r[0]];delete db.e40.custom[r[0]];db.scouts=db.scouts.filter(q=>q.id!==r[0])
  db.e40.custom[p.id]=[p.full,p.country,p.dob||'',!!p.generated,p.dev5?{dev5:p.dev5,ceiling:p.dev5.cap,academy:!!p.academy}:null]
  t.p[t.p.indexOf(r)]=[p.id,p.role,p.ability,p.age]
@@ -2945,7 +3303,7 @@ function listings(db){
  }else existing.set(id,row40(db,i,r))
  continue
  }
- if(e.cool[id]||t.cash>0||(!(spare||need||a>=30)&&Math.random()>(star?.105:.035))||Math.random()>(star?.18:.24))continue
+ if(db.loans56?.euro595?.[id]||db.loans56?.offers?.some(o=>o.id===id&&o.from<0)||e.cool[id]||t.cash>0||(!(spare||need||a>=30)&&Math.random()>(star?.105:.035))||Math.random()>(star?.18:.24))continue
  const why=need?'Raising funds':spare&&a>=29?'Wage bill':spare?'Surplus cover':a>=30?'Squad rebuild':'Seeking a move'
  options.push({i,r,why,weight:Math.random()*(.87+Math.max(0,v-56)*.006+(need?.3:0)+(spare?.08:0))})
  }
@@ -2976,7 +3334,7 @@ function outside40(db){
  }
 function purchase(g,u,a){
  let p=book.scouts.find(p=>p.id===a.club)||lookup3(book,a.club),c=u.club,list=roster(c)
- if(!p||list.length>=22+borrowing56(c).length)throw Error('Player unavailable or funds too low.')
+ if(!p||loans56().active.some(t=>t.id===p.id)||list.length>=22+borrowing56(c).length)throw Error('Player unavailable or funds too low.')
  if(!negotiate(g,u,a,p,-1))return;drop40(book,p);profile36(p);newTerms31(p,c,g.week);sign26(g,c,p,a.bid,p.seller);event3(book,'signed',c,{pid:p.id,from:p.seller,amount:a.bid,value:price(p)});book.funds[c]-=a.bid;if(!book.imported.includes(p.id))book.imported.push(p.id);book.universe.exports=book.universe.exports?.filter(x=>x.id!==p.id);book.scouts=book.scouts.filter(r=>r.id!==p.id);if(p.id>=1000000&&p.id<2000000&&!book.universe.excluded.includes(p.id-1000000))book.universe.excluded.push(p.id-1000000)
  if(list.concat(book.reserves[c]).some(q=>q.name===p.name))p.name=p.full
  let msg='SIGNED / '+p.full+' from '+p.seller+' to '+clubs[c]+' for '+cash(a.bid)
@@ -3410,7 +3768,7 @@ function negotiate(g,u,a,p,s){
  let key=talksKey(book,c,p,s),t=negotiations(book,c,p,s,g.week),seller=s<0?p.seller:world[s]
  if(t.until>t.day)throw Error(seller+' are not willing to negotiate.')
  let {min}=sellerTerms(p,s,!!manager(g,s)),ask=t.floor||min
- if(s>=0&&!manager(g,s)&&friend56(p,c)){min=Math.max(1,Math.round(min*.91));if(!t.floor)ask=min}
+ if(!manager(g,s)&&friend56(p,c)){min=Math.max(1,Math.round(min*.91));if(!t.floor)ask=min}
  if(s>=0&&manager(g,s)){bidFor(g,s,p,c,bid);u.receipt={id:p.id,week:g.week,text:'Offer submitted for '+p.name+'. Awaiting a decision.'};return false}
  if(bid>=Math.ceil(ask*(1-Math.max(0,(coach3(c)?.a.deals||60)-65)*.001))){
  if(s>=0&&!transfer(g,s,p,c,bid))throw Error('Player no longer available.')
@@ -3707,6 +4065,14 @@ function studioEvents(g,x,m){
  for(const e of x.events.filter(z=>z.m===m)){
  if(e.spill59)continue
  let comment=['yellow','red'].includes(e.type)?null:opinion(x,e,g.week)
+ if(e.goal&&!x.loanLine595&&comment){
+  const p=x.sides[e.s].stats.find(r=>r.id===e.scorerId&&r.loan56)
+  if(p){
+   x.loanLine595=true
+   const parent=clubs[p.loan56.from]
+   comment.desc=p.age>=31?'Some finish. They might have a job explaining back at '+parent+' why they let him out on loan.':p.age<=22?'I hope someone at '+parent+' is watching. That’s what a spell of first-team football can do for a lad.':'On loan from '+parent+' and he’s made himself right at home here.'
+  }
+ }
  if(chanceColour591(x,e,g.week,comment))continue
  if(e.type==='penalty'){
  const taker=spotMan(x.sides[e.s])
@@ -5086,7 +5452,17 @@ function rank3(p,c,a){
 }
 function pick3AI(c,all,a){
  let pick=all.map(()=>0),sorted=all.filter(p=>!p.med).map(p=>[p,rank3(p,c,a)]).sort((x,y)=>y[1]-x[1]).map(r=>r[0])
- let counts=a.attack-a.defence>18&&sorted.filter(r=>r.role===3).length>=3?[1,4,3,3]:a.defence-a.attack>15&&sorted.filter(r=>r.role===2).length>=5?[1,4,5,1]:core3
+ const groups=core3.map((_,k)=>sorted.filter(p=>p.role===k))
+ const rank=groups.map(ps=>ps.map(p=>rank3(p,c,a)))
+ let counts=core3,top=-Infinity
+ for(const shape of [core3,[1,4,3,3],[1,4,5,1],[1,3,5,2],[1,5,3,2]]){
+  if(shape.some((n,i)=>n>groups[i].length))continue
+  let score=shape.reduce((sum,n,i)=>sum+rank[i].slice(0,n).reduce((x,y)=>x+y,0),0)
+  score+=((a.attack-a.defence)/9)*(shape[3]-2+(4-shape[1])*.6)
+  if(shape===core3)score+=1.8
+  if(shape[1]===3)score+=clip(groups[2].slice(0,5).filter(p=>profile23(p).positions.some(v=>/^[LR]M$/.test(v))&&stamina26(p)>67).length-1,-1,1)*2
+  if(score>top){counts=shape;top=score}
+ }
  for(let k=0;k<4;k++)sorted.filter(r=>r.role===k).slice(0,counts[k]).forEach(p=>pick[p.i]=1)
  for(let k of [1,2,3]){
  let p=sorted.find(p=>!pick[p.i]&&p.role===k)||sorted.find(p=>!pick[p.i]&&p.role)||sorted.find(p=>!pick[p.i])
@@ -5790,6 +6166,7 @@ function openMonth34(g){
  db.byline34=clubs.map((_,c)=>[bosses[c],!!manager(g,c)])
 }
 function performance34(c,p,rating,goals,assists,shutout){
+ record595(c,p,1,goals,assists,clip(rating,1,10))
  const votes=book.ballot34?.players
  if(!votes)return
  const key=c+'/'+p.id
@@ -6511,6 +6888,11 @@ function tactics54(g,x,m){
   if(attack){b.plan=2;if(b.strategy===2)b.strategy=0}
   else if(defend)b.plan=0
   else if(!d&&m>=74&&!open)b.plan=a.attack>a.defence+10?2:1
+  if(m===65&&x.shape595&&a.adapt>57&&!attack&&!defend){
+   const share=x.flow.slice(-18).reduce((t,h)=>t+(s?6-h:h),0)/108
+   if(share<.41&&x.shape595[s].control<x.shape595[1-s].control&&d<=0)b.strategy=2
+   else if(b.plan===2&&d>=0&&x.events.filter(e=>e.s!==s&&e.type==='counter'&&e.m>=46).length>=2)b.plan=1
+  }
   const n=b.subs.length
   if(m<90&&n===limit54(x)-1&&a.risk<68&&extra54(x)&&b.stats.slice(1).every(r=>r.energy>39&&!r.cards))return
   if(m<57||n>=limit54(x)||m<(n===0?74-a.adapt*.22:n===1?82-a.adapt*.10:87)||m-(b.last54||0)<7)return
@@ -11653,6 +12035,8 @@ function story5(r,e){
  case 'return56':
   title=e.happy?'Has '+team+' seen the last of '+n+'?':n+' heads back to '+e.parent
   text=n+' has returned to '+e.parent+' after '+e.apps+' league appearances for '+team+'. '+(e.goals?'He scored '+e.goals+' in that spell. ':'')+(e.happy?'Those close to the player say he would be keen to go back on a permanent deal.':'His place in the side is up for grabs once more.')
+  if(e.strong&&e.age<=22)title=n+' makes his name on loan at '+team
+  if(e.strong&&e.age>=31)title='Still plenty left in the tank for '+n
   break
  case 'progress55':
    title=choose5([n+' makes his mark at '+team,team+' put their faith in '+n,n+' grows into the job'],e.id)
@@ -12720,7 +13104,7 @@ function broadcast(rows,head,channel){
  if(x.cup)rail=cupInfo()
  let highlight=x.events.filter(e=>e.goal&&(x.done?x.end:m)-e.m<=6&&(e.m>=46||m<=45)).at(-1)
  if(x.penalty!=null||highlight&&x.events.some(e=>e.m>highlight.m&&(e.move59||e.type==="corner"||e.type==="counter")))highlight=null
- let replay=highlight?'<div class=finish><div class=goal><span>'+minute42(x,highlight.m)+'&prime; '+highlight.desc+'</span>'+codes[x.p[highlight.s]]+'</div><div class=replay style="animation:'+(highlight.m===m?'comment .36s .3s both':'none')+'"><small>'+hostOf(x).toUpperCase()+' &middot; GOAL REPLAY</small>'+highlight.replay+'</div>'+(highlight.angle?'<div class=angle><small>'+tvPanel(week,x)[0][0]+'</small> '+highlight.angle+'</div>':'')+'</div>':''
+ let replay=highlight?'<div class=finish><div class=goal><span><time class=time595>'+minute42(x,highlight.m)+'&prime;</time> '+highlight.desc+'</span><b class=code595 style="color:'+kitInk595(x,highlight.s)+'">'+codes[x.p[highlight.s]]+'</b></div><div class=replay style="animation:'+(highlight.m===m?'comment .36s .3s both':'none')+'"><small>'+hostOf(x).toUpperCase()+' &middot; GOAL REPLAY</small>'+highlight.replay+'</div>'+(highlight.angle?'<div class=angle><small>'+tvPanel(week,x)[0][0]+'</small> '+highlight.angle+'</div>':'')+'</div>':''
  if(side&&(half||mine)){
  if(half&&!me.ready&&board25?.club===me.club){render25(side);return}
  let labels=side.stats.map(r=>r.slot23||roles[r.role])
@@ -12953,7 +13337,7 @@ function review(u){
  let x=fixture(saved.final,u.club),star=award(x)
  state={...saved,games:saved.final,history:saved.history.slice(0,-1),week:saved.week-1,minute:x.end,finished:true,sunday:saved.history.at(-1).filter(y=>y.sun).map(y=>y.p)}
  try{broadcast(chart(u.club))}finally{state=saved}
- let log=logRows591(x).filter(e=>e.type!=='reaction'||x.p[e.s]===u.club).map(e=>'<div class="news '+e.type+'"><small>'+(e.desc==='Full time'||e.desc===x.verdict?'FT':minute42(x,e.m)+'&prime;')+' '+(e.who||(e.desc==='Half time'||e.desc==='Full time'?'':codes[x.p[e.s]]))+'</small>'+e.desc+'</div>'+(e.goal?'<div class="replay replaylog"><small>'+hostOf(x).toUpperCase()+'</small>'+e.replay+'</div>'+(e.angle?'<div class=angle>'+e.angle+'</div>':''):'')).join('')
+ let log=logRows591(x).filter(e=>e.type!=='reaction'||x.p[e.s]===u.club).map(e=>news591(x,e)+(e.goal?'<div class="replay replaylog"><small>'+hostOf(x).toUpperCase()+'</small>'+e.replay+'</div>'+(e.angle?'<div class=angle>'+e.angle+'</div>':''):'')).join('')
  app.innerHTML+=verdict54(x)+'<section><h2>Match log</h2>'+log+'</section><button class=go onclick="send(\'press\')">Continue to the press room</button>'
 }
 function summary(x,r){
@@ -13274,12 +13658,13 @@ function badge33(c,year=book.year){
  if(!Number.isInteger(id)||!(id>=0&&id<92))return ''
  return '<span class="crest33 crest-'+id+'" aria-hidden="true" style="background-position:'+((id%10)*100/9)+'% '+(Math.floor(id/10)*100/9)+'%"></span>'
 }
-function clubTag(c,short=false,host,badge=false){
- return '<span '+(short&&c>=0&&c<92?'data-club31='+c+' ':'')+'class=kit style="'+strip(c,false,host)+'">'+(badge?badge33(c):'')+(short?codes[c]:clubs[c])+'</span>'
+function clubTag(c,short=false,host,badge=false,cup=false){
+ const name=short?codes[c]:clubs[c]
+ return '<span '+(short&&c>=0&&c<92?'data-club31='+c+' ':'')+'class=kit style="'+strip(c,false,host)+'">'+(badge?badge33(c):'')+(cup?'<span class=team595>'+name+'<small>'+level595(c)+'</small></span>':name)+'</span>'
 }
 function scoreboard(x,m,compact=false){
  let a=goals(x)
- return '<div class=scoreboard>'+clubTag(x.p[0],compact,x.p[0],true)+'<b>'+a[0]+'</b><span class=watch>'+(x.done?'FT':state.half?'HT':x.extra42?'ET '+(90+Math.max(0,m-x.extra42))+'&prime;':clock(m)+'&prime;')+'</span><b>'+a[1]+'</b>'+clubTag(x.p[1],compact,x.p[0],true)+'</div>'+goalStrip(x)
+ return '<div class=scoreboard>'+clubTag(x.p[0],compact,x.p[0],true,!!x.cup)+'<b>'+a[0]+'</b><span class=watch>'+(x.done?'FT':state.half?'HT':x.extra42?'ET '+(90+Math.max(0,m-x.extra42))+'&prime;':clock(m)+'&prime;')+'</span><b>'+a[1]+'</b>'+clubTag(x.p[1],compact,x.p[0],true,!!x.cup)+'</div>'+goalStrip(x)
 }
 let view='',scout=-1,filter=-1,decision=null
 // Loans share the transfer desk. Only signed terms and offers live in a save.
@@ -13342,8 +13727,9 @@ function marketTable571(u,items,extra=''){
    const item=book.e40.market[id],span=item?book.e40.tick-item.since:0
    status=item?item.why+' · '+(span<=1?'New':span+' wks'):p.listed?'Listed':''
    act=button56(p.listed?'Bid':'Approach','offer40('+id+')',locked||roster(c).length>=22+borrowing56(c).length)
+   if(p.eClub!=null&&!p.generated&&!p.listed)act+=approach595(p)
   }else if(loans){
-   status=p.age<=21?'Young prospect':'Squad player'
+   status=['Young prospect','Established','Veteran'][band595(p)]+(p.out56?.week!=null?' · '+(p.out56.week===state.week?'New':(state.week-p.out56.week)+' wks'):'')
    act=button56('Enquire','enquire571('+id+')',locked||!canTake56(c,p))
   }else if(free){
    const why=p.free31.from===book.order[c]?'Wants a new club':!willing3(p,-1,c)?'Not interested':''
@@ -13354,10 +13740,11 @@ function marketTable571(u,items,extra=''){
    else if(p.med)act=absence(p.med)
    else act=button56(mine?(p.listed?'Withdraw':'List'):p.listed?'Bid':'Approach','consider('+p.c+','+id+')',locked||(!p.listed&&!saleCover31(p.c,p)))
    if(p.out56)act+=button56(mine?'Loan list':'Enquire','go56('+(mine?1:0)+','+id+')',locked)
+   else if(!mine&&!p.loan56&&!p.med&&!p.listed&&!p.last26)act+=approach595(p)
   }
   const name=button56(safe5(p.full||p.name)+(dom&&p.listed?' *':''),foreign?'scoutPlayer40('+id+')':'openCareer39('+id+',true)',false,'link41')
-  const team=free?safe5(club||'—'):foreign?(p.eClub!=null?sideLink40(p.eClub):safe5(club||'—')):link31(p.c,club)
-  const details=[name+(status?'<small>'+safe5(status)+'</small>':''),team+(foreign?'<small>'+safe5(p.country&&p.country!=='Unknown'?p.country:'Nation unconfirmed')+'</small>':''),roles[p.role],p.age,'<strong class=skill372>'+p.ability+'</strong>',p.shot,p.pace,v[7]??'–',v[8]??'–',v[9]?.toFixed(1)??'–',cash(v[10]),v[11]?pounds31(v[11]):'–',free?v[12]+' yrs':p.pay31?years31(p):'–',v[13],(p.yellow||0)+'/'+(p.red||0)]
+  const team=free?safe5(club||'—'):foreign?(p.eClub!=null?sideLink40(p.eClub):safe5(club||'—')):loans&&p.c<0?sideLink40(index40(p.c)):link31(p.c,club)
+  const details=[name+(status?'<small>'+safe5(status)+'</small>':''),team+(foreign?'<small>'+safe5(p.country&&p.country!=='Unknown'?p.country:'Nation unconfirmed')+'</small>':''),roles[p.role],p.age,'<strong class=skill372>'+p.ability+'</strong>',p.shot,p.pace,v[7]??'–',v[8]??'–',v[9]?.toFixed(1)??'–',cash(v[10]),v[11]?pounds31(v[11]):'–',free?v[12]+' yrs':p.until31!=null?years31(p):'–',v[13],(p.yellow||0)+'/'+(p.red||0)]
   return '<tr data-player="'+id+'">'+[...visible.map(i=>details[i]),act].map((t,i)=>'<td'+(i===0?' class=role'+p.role:'')+'>'+t+'</td>').join('')+'</tr>'
  }).join('')
  return tools+'<div class="scroll desk571"><table class="register"><thead><tr>'+headers+'<th>Deal</th></tr></thead><tbody>'+contents+'</tbody></table></div>'
@@ -13787,11 +14174,11 @@ function inbox56(u){
   const p=find56(o.from,o.id)
   if(!p)return ''
   const who=o.from===c?clubs[o.to]+' want to borrow ':clubs[o.from]+' offer '
-  return '<p>'+who+'<b>'+safe5(p.full)+'</b> · '+o.n+' league game'+(o.n===1?'':'s')+' · you pay '+(o.from===c?100-o.pct:o.pct)+'% of his wage.</p>'
+  return '<p>'+who+playerLink41(p,safe5(p.full))+' · '+o.n+' league game'+(o.n===1?'':'s')+' · you pay '+(o.from===c?100-o.pct:o.pct)+'% of his wage.</p>'
  }).join('')
  const updates=(L.mail[c]||[]).filter(x=>x.week===state.week).slice(0,2)
  if(!items&&!updates.length)return ''
- return '<div class="brief3 inbox56"><div class=ends><h2>Loan news</h2>'+button56('Loan desk','go56(2)')+'</div>'+items+updates.map(t=>'<p>'+safe5(t.text)+'</p>').join('')+'</div>'
+ return '<div class="brief3 inbox56"><div class=ends><h2>Loan news</h2>'+button56('Loan desk','go56(2)')+'</div>'+items+updates.map(t=>'<p>'+noteLink595(t)+'</p>').join('')+'</div>'
 }
 function loanMark56(p){
  if(p.loan56){
@@ -13823,6 +14210,7 @@ function offerForm56(u,p,from,to,o){
  return '<div class="deal56" data-id="'+p.id+'"><div class="ends"><b>'+message+'</b>'+(o?'<small>Reply by week '+o.until+'</small>':button56('Close','focus56=null;draw()'))+'</div>'+
  headline56(p,clubs[from],pounds31(p.pay31)+' / week · '+p.apps+' league apps')+
  (o?.source==='invitation'?'<p>'+safe5(invite56(p,o))+'</p>':'')+
+ (o?.note595?'<p>'+safe5(o.note595)+'</p>':!o&&!p.out56?'<p>He isn’t on the loan list. His club may decline or ask for a shorter spell or a higher wage share.</p>':'')+
  (shifted?'<small>The fixture list has moved on. Their '+o.n+' games no longer fit. Send revised terms or decline.</small>':o?.revised?'<small>Length revised to fit the remaining fixtures.</small>':'')+
  '<form data-player="'+p.id+'" data-from="'+from+'" data-to="'+to+'" data-key="'+stamp+'" data-n="'+(o?.n??d.n)+'" data-pct="'+d.pct+'" oninput="price56(this)" onchange="price56(this)" onsubmit="event.preventDefault();submit56(this)"><div class="inputs56"><label>League fixtures<select name="games" '+(locked?'disabled':'')+'>'+choices+'</select></label><label>Borrower pays<select name="wage" '+(locked?'disabled':'')+'>'+shares+'</select></label></div><div class="cost56"></div><div class="bar"><button class="go submit56" '+(locked?'disabled':'')+'>Offer terms</button>'+
  (o?button56('Decline','send(\'pass56\','+p.id+',{key:'+stamp+'})',u.ready):'')+'</div></form>'+
@@ -13855,15 +14243,15 @@ function loanPage56(u){
   const p=find56(o.from,o.id)
   return p?offerForm56(u,p,o.from,o.to,o):''
  }).join('')
- const news=(L.mail[c]||[]).filter(t=>t.week===w).slice(0,2).map(t=>'<p role=status>'+safe5(t.text)+'</p>').join('')
+ const news=(L.mail[c]||[]).filter(t=>t.week===w).slice(0,2).map(t=>'<p role=status>'+noteLink595(t)+'</p>').join('')
  const head='<div class="loans56"><div class="ends"><h2>Loans · '+clubs[c]+'</h2><b>'+cash(book.funds[c])+'</b></div><div class="bar tabs56">'+['Available','Loan out','My loans'].map((v,i)=>button56(v,'go56('+i+')',false,i===tab?'on':'')).join('')+'</div>'+
  '<small>League games count even if the player sits out. Cups don’t count. Up to two in and three out at once.</small>'+news+open
- const wait=offers.filter(o=>o.reply!==c).map(o=>'<div class=row56><span>Awaiting '+clubs[o.reply]+' on '+safe5(find56(o.from,o.id)?.full||'player')+' · '+o.n+' games at '+o.pct+'%</span>'+button56('Withdraw','send(\'pass56\','+o.id+',{key:'+o.key+'})',locked)+'</div>').join('')
+ const wait=offers.filter(o=>o.reply!==c).map(o=>'<div class=row56><span>Awaiting '+clubs[o.reply]+' on '+playerLink41(o,safe5(find56(o.from,o.id)?.full||'player'))+' · '+o.n+' games at '+o.pct+'%</span>'+button56('Withdraw','send(\'pass56\','+o.id+',{key:'+o.key+'})',locked)+'</div>').join('')
  let body=''
  if(tab===0){
   const pool=available56(state).filter(q=>q.from!==c&&!L.offers.some(o=>o.id===q.p.id))
-  const chosen=pool.find(q=>q.p.id===focus56)
-  if(chosen&&!locked&&canTake56(c,chosen.p))body+=offerForm56(u,chosen.p,chosen.from,c)
+  const chosen=pool.find(q=>q.p.id===focus56)||(focus56!=null&&!L.offers.some(o=>o.id===focus56)?lead595(focus56):null)
+  if(chosen?.p&&chosen.from!==c&&!locked&&canTake56(c,chosen.p))body+=offerForm56(u,chosen.p,chosen.from,c)
 
   if(borrowing56(c).length>=2)body+='<p>Both loan places are filled.</p>'
   body+=marketTable571(u,pool.map(({p,from})=>({...p,c:from})))
@@ -13888,12 +14276,12 @@ function loanPage56(u){
   if(list.length)body+='<h2>Returned this season</h2>'+list.map(x=>{
    const p=find56(x.from,x.id),can=x.to===c&&p&&!p.loan56&&!seen.has(x.id)&&!locked
    if(p)seen.add(x.id)
-   return '<div class=row56><div><b>'+safe5(x.player)+'</b><small>'+clubs[x.to]+' · '+x.summary+'</small>'+(x.happy?'<small>He’d welcome a return to '+clubs[x.to]+'.</small>':'')+'</div>'+(can?button56('Make permanent bid','consider('+x.from+','+x.id+')'):'')+'</div>'
+   return '<div class=row56><div><b>'+playerLink41(x,safe5(x.player))+'</b><small>'+clubs[x.to]+' · '+x.summary+'</small>'+(x.happy?'<small>He’d welcome a return to '+clubs[x.to]+'.</small>':'')+'</div>'+(can?button56('Make permanent bid',x.from<0?'view=&quot;euro&quot;;offer40('+x.id+')':'consider('+x.from+','+x.id+')'):'')+'</div>'
   }).join('')
   const settled=book.clubs.flatMap((a,i)=>a.concat(book.reserves[i]).filter(p=>i!==c&&friend56(p,c)&&!p.loan56&&!seen.has(p.id)).map(p=>({p,i})))
   if(settled.length)body+='<h2>Former loanees keen to return</h2>'+settled.map(({p,i})=>'<div class=row56>'+headline56(p,clubs[i],cash(price(p)))+button56('Approach','consider('+i+','+p.id+')',locked)+'</div>').join('')
   const archive=(L.mail[c]||[]).filter(t=>t.week!==w)
-  if(archive.length)body+='<h2>Loan reports</h2>'+archive.map(t=>'<p>'+safe5(t.text)+'</p>').join('')
+  if(archive.length)body+='<h2>Loan reports</h2>'+archive.map(t=>'<p>'+noteLink595(t)+'</p>').join('')
  }
  return head+wait+body+'</div>'
 }
@@ -14054,7 +14442,8 @@ function searchProfile373(all,id,u){
  action='<button '+(closed?'disabled ':'')+'onclick="consider('+p.c+','+id+')">'+label+'</button>'
  }
  }
- if(p.loan56)action='<small>'+loanMark56(p)+'</small>';else if(p.out56&&p.c!==u.club)action+=button56('Loan enquiry','go56(0,'+id+')')
+ if(p.loan56)action='<small>'+loanMark56(p)+'</small>'
+ else if(p.c!=null&&p.c!==u.club&&!p.free31&&!p.med&&!p.listed&&!p.last26)action+=approach595(p)
  return '<div class="profile373"><div class="ends">'+back+action+'</div><h2>'+club+'</h2>'+detailCard(p)+'</div>'
 }
 function players(list,trade){
@@ -14067,6 +14456,7 @@ function players(list,trade){
  let act=mine?(r.listed?'Withdraw':'List'):r.listed?'Bid ':'Approach'
  let tag=r.med?absence(r.med):r.reserve?'Reserves':!trade?(r.group||'')+(r.rate?' '+r.rate.toFixed(1):''):('<button '+(!allowed&&!r.listed||state.me.ready||state.week===weeks35()?'disabled':'')+' onclick="consider('+r.c+','+r.id+')">'+act+(mine||!r.listed?'':cash(fee(r)))+'</button>')
  if(r.loan56)tag='<small>'+loanMark56(r)+'</small>';else if(trade&&r.out56)tag+=button56(mine?'On loan list':'Loan enquiry','go56('+(mine?1:0)+','+r.id+')')
+ else if(trade&&!mine&&r.c!=null&&!r.listed&&!r.med&&!r.last26&&!r.free31)tag+=approach595(r)
  const name=view==='find'?resultLink373(r,r.name+(r.listed?' *':'')):'<details><summary>'+(r.starter?'XI / ':'')+r.name+(r.listed?' *':'')+'</summary>'+info(r)+careerLine36(r)+'</details>'
  return '<tr><td class=role'+r.role+'>'+name+'<td>'+link31(r.c,r.c>=size35()?world[r.c]:codes[r.c])+'<td>'+roles[r.role]+'<td>'+r.age+'<td><strong class=skill372>'+r.ability+'</strong><td>'+r.shot+'<td>'+r.pace+'<td>'+r.apps+'<td>'+r.goals+'<td>'+(r.assists||0)+'<td>'+r.yellow+'/'+r.red+'<td>'+(r.apps?(r.ratings/r.apps).toFixed(1):'-')+'<td>'+cash(price(r))+signedChange(r.previous==null?0:price(r)-r.previous,true)+'<td>'+(r.pay31?pounds31(r.pay31):'-')+'<td>'+(r.pay31?years31(r):'-')+'<td>'+tag
  }).join('')+'</table></div>'
@@ -14086,9 +14476,9 @@ function marketPage(u){
  else if(view==='find')body=searchPage(all)
  else if(view==='profile373')body=searchProfile373(all,scout,u)
  else if(view==='div')body=division(scout,all)
- else if(view==='team')body='<h2>'+world[scout]+' / 4-4-2</h2>'+button('leagues','Back to division',divisionOf(scout))+button('fixtures541','Fixtures &amp; Results',scout)+players(all.filter(p=>p.c===scout).map(p=>({...p,starter:best(scout)[p.i]===1})).sort((a,b)=>Number(b.starter)-Number(a.starter)||a.role-b.role),true)
+ else if(view==='team')body='<h2>'+world[scout]+' / '+selection(scout,state.teams?.[scout]||best(scout)).formation+'</h2>'+button('leagues','Back to division',divisionOf(scout))+button('fixtures541','Fixtures &amp; Results',scout)+players(all.filter(p=>p.c===scout).map(p=>({...p,starter:(state.teams?.[scout]||best(scout))[p.i]===1})).sort((a,b)=>Number(b.starter)-Number(a.starter)||a.role-b.role),true)
  else if(view==='stats'){
- body='<h2>Leading scorers</h2>'+players(leaders(all,divisionOf(u.club)).sort((a,b)=>b.goals-a.goals||a.apps-b.apps).slice(0,15),false)+(state.week?'':'<p>No league goals yet.</p>')+'<h2>Last five &middot; newest on right</h2>'+chart(u.club,[]).map(r=>'<div class=line>'+link31(r.i,r.name)+'<span>'+form5(r.i)+'</span><b>'+r.pts+' pts</b></div>').join('')
+ body=leagueStats595(u.club)
  }else if(view==='club')body=clubView(scout)
  else{
  let r=all.find(p=>p.id===decision?.id)||(decision&&findPlayer41(decision.id))
@@ -14191,7 +14581,7 @@ function liveBoard(rows){
 }
 function yearHeader(){
  if(typeof window==='undefined')return
- document.querySelector('header small').innerHTML=seasonName(book.year)+(book.demo35?' / RULES DEMO':'')+'<br>V 5.9.4'
+ document.querySelector('header small').innerHTML=seasonName(book.year)+(book.demo35?' / RULES DEMO':'')+'<br>V 5.9.5'
 }
 
 let upID=null,downID=null
@@ -14264,7 +14654,7 @@ function bidPanel(u,p,s){
  let blocked=locked?'Talks closed. '+owner+' will not negotiate until '+((t.until-windowWeek(book,0))%weeks35()===0?'the new season':'week '+((t.until-windowWeek(book,0))%weeks35()+1))+'.':p.med?'Unavailable through injury.':u.ready||state.week===weeks35()?'Transfer desk closed.':s>=0&&!offer(state,s,p,u.club,0)?hold31(p,s)&&!manager(state,s)?owner+' insist he is not for sale at any price this season.':!willing3(p,s,u.club)?'The player is not interested in this move.':'Club or player unavailable this week.':''
  let amount=Math.min(funds,t.last?t.floor||Math.max(t.last+1,Math.ceil(t.last*1.15)):fee(p))
  let note=t.reply?'<p class=bidreply>'+owner+' rejected '+cash(t.last)+'. '+t.reply+'</p>':''
- return '<section class=parley><div class=ends><h2>'+p.full+' / '+owner+'</h2>'+playerLink41(p,'Profile')+'<button onclick="decision=null;draw()">Close</button></div><p>Value <b>'+cash(price(p))+'</b> &middot; Available <b>'+cash(funds)+'</b> &middot; '+(p.pay31?years31(p)+' &middot; ':'')+'New pay '+pounds31(signingPay581(p,u.club))+'/wk for '+Math.max(2,term31(p))+' yrs &middot; Refusals <b>'+t.count+'/4</b></p>'+(s>=0&&friend56(p,u.club)?'<p class=bidreply>He’d welcome a permanent return after his loan spell.</p>':'')+note+(blocked?'<b>'+blocked+'</b>':'<small>'+sellerTerms(p,s).clue+'</small><form onsubmit="placeBid(event)"><label>Offer in &pound; thousands <input id=amount type=number step=1 min=1 max='+funds+' required value='+amount+' oninput="showAmount()"></label><button type=button onclick="adjust(-25)">-25k</button><button type=button onclick="adjust(25)">+25k</button><button type=button onclick="adjust(100)">+100k</button><button class=go type=submit>Bid <span id=bidTotal>'+cash(amount)+'</span></button></form><small>Accepted offers complete immediately. Four refusals close talks for this week and next.</small>')+'</section>'
+ return '<section class=parley><div class=ends><h2>'+p.full+' / '+owner+'</h2>'+playerLink41(p,'Profile')+(!p.loan56&&!p.listed&&!p.generated&&!p.med&&!p.last26&&(s>=0||p.eClub!=null)?approach595(p):'')+'<button onclick="decision=null;draw()">Close</button></div><p>Value <b>'+cash(price(p))+'</b> &middot; Available <b>'+cash(funds)+'</b> &middot; '+(p.pay31?years31(p)+' &middot; ':'')+'New pay '+pounds31(signingPay581(p,u.club))+'/wk for '+Math.max(2,term31(p))+' yrs &middot; Refusals <b>'+t.count+'/4</b></p>'+(friend56(p,u.club)?'<p class=bidreply>He’d welcome a permanent return after his loan spell.</p>':'')+note+(blocked?'<b>'+blocked+'</b>':'<small>'+sellerTerms(p,s).clue+'</small><form onsubmit="placeBid(event)"><label>Offer in &pound; thousands <input id=amount type=number step=1 min=1 max='+funds+' required value='+amount+' oninput="showAmount()"></label><button type=button onclick="adjust(-25)">-25k</button><button type=button onclick="adjust(25)">+25k</button><button type=button onclick="adjust(100)">+100k</button><button class=go type=submit>Bid <span id=bidTotal>'+cash(amount)+'</span></button></form><small>Accepted offers complete immediately. Four refusals close talks for this week and next.</small>')+'</section>'
 }
 function showAmount(){
  let n=document.getElementById('amount').valueAsNumber
@@ -14342,10 +14732,7 @@ function scorer37(all,id){
 function goalPage(all,d){
  goldDivision37=d
  const tabs=[0,1,2,3].map(i=>'<option value="'+i+'" '+(i===d?'selected':'')+'>'+divName(i)+'</option>').join('')
- const list=leaders(all,d).sort((a,b)=>b.goals-a.goals||a.apps-b.apps||a.full.localeCompare(b.full)).slice(0,25)
- return '<div class="ends"><h2>Golden boot</h2><select aria-label="Scorers division" onchange="nav(&quot;gold&quot;,+this.value)">'+tabs+'</select></div>'+
- (list.length?'<table class="stand31 golden37"><thead><tr><th>#</th><th>Player</th><th>Club</th><th>Goals</th></tr></thead><tbody>'+list.map((p,i)=>
- '<tr class="'+(state.me?.club===p.c?'my31':'')+'"><td>'+(i+1)+'</td><td><a href="#scorer-'+p.id+'" onclick="nav(&quot;scorer37&quot;,'+p.id+');return false">'+p.full+'</a></td><td>'+link31(p.c,badge33(p.c)+'<span class="long37">'+clubs[p.c]+'</span><span class="short37">'+codes[p.c]+'</span>')+'</td><td><b>'+p.goals+'</b></td></tr>').join('')+'</tbody></table>':'<p>Awaiting the first goal.</p>')
+ return '<div class="ends"><h2>Golden boot</h2><select aria-label="Scorers division" onchange="nav(&quot;gold&quot;,+this.value)">'+tabs+'</select></div>'+stats595(d,'goals',25)
 }
 function trainingMenu(u){
  return '<section class=training><h2>Reserve training</h2><div class=bar>'+['Balanced','Defence','Midfield','Attack'].map((name,i)=>'<button class="'+((u.training||0)===i?'on':'')+'" onclick="send(&quot;train&quot;,'+i+')" '+(u.ready?'disabled':'')+'>'+name+'</button>').join('')+'</div><p>Extra coaching for the selected group. Defence includes keepers. Young players respond fastest.</p><small>'+(u.trainingReport?.join(' / ')||'No new gains to report.')+'</small></section>'
@@ -14391,9 +14778,9 @@ function salesBox(u){
  return (u.saleNote?'<p>'+u.saleNote+'</p>':'')+(u.bids||[]).map(b=>{
  let p=staff31(u.club).find(p=>p.id===b.id)
  if(!p||p.last26)return ''
- if(b.counter)return '<p>'+(b.foreign||clubs[b.buyer])+' / '+p.name+' / awaiting reply at '+cash(b.counter)+' <button onclick="send(&quot;decline&quot;,'+p.id+')">End talks</button></p>'
+ if(b.counter)return '<p>'+(b.foreign||clubs[b.buyer])+' / '+playerLink41(p,safe5(p.full))+' / awaiting reply at '+cash(b.counter)+' <button onclick="send(&quot;decline&quot;,'+p.id+')">End talks</button></p>'
  const final=b.final&&b.room593!=null
- return '<section><h2>'+(b.foreign||clubs[b.buyer])+' / '+cash(b.amount)+'</h2>'+p.full+' &middot; valued at '+cash(price(p))+'<div class=bar><button onclick="send(&quot;accept&quot;,'+p.id+')">Accept</button><button onclick="send(&quot;decline&quot;,'+p.id+')">Reject</button></div>'+(final?'<small>Final offer</small>':'<label>Ask (&pound;000) <input type=number min=1 value="'+Math.ceil(b.amount*(b.room593!=null&&b.room593<.4?1.03:1.1))+'"></label><button onclick="send(&quot;ask&quot;,'+p.id+',+this.previousElementSibling.firstElementChild.value)">Counter</button>')+'</section>'
+ return '<section><h2>'+(b.foreign||clubs[b.buyer])+' / '+cash(b.amount)+'</h2>'+playerLink41(p,safe5(p.full))+' &middot; valued at '+cash(price(p))+'<div class=bar><button onclick="send(&quot;accept&quot;,'+p.id+')">Accept</button><button onclick="send(&quot;decline&quot;,'+p.id+')">Reject</button></div>'+(final?'<small>Final offer</small>':'<label>Ask (&pound;000) <input type=number min=1 value="'+Math.ceil(b.amount*(b.room593!=null&&b.room593<.4?1.03:1.1))+'"></label><button onclick="send(&quot;ask&quot;,'+p.id+',+this.previousElementSibling.firstElementChild.value)">Counter</button>')+'</section>'
  }).join('')+(u.sold?.length?'<details><summary>Completed sales</summary>'+u.sold.join('<br>')+'</details>':'')
 }
 
@@ -14749,7 +15136,7 @@ function divisionSelect31(d,home=false){
 }
 function standings31(d,compact=false){
  let rows=chart(base35(d),[])
- return '<div class=scroll><table class="stand31 '+(compact?'short31':'')+'"><thead><tr><th>Club<th>P<th>W'+(compact?'':'<th>D<th>L<th>F<th>A')+'<th>GD<th>Pts'+(compact?'':'<th>Form')+'</thead><tbody>'+rows.map((r,i)=>'<tr class="'+(state.me?.club===r.i?'my31':'')+'"><td><span class=pos31>'+(i+1)+'</span>'+link31(r.i,badge33(r.i)+clubs[r.i])+'<td>'+r.played+'<td>'+r.w+(compact?'':'<td>'+r.d+'<td>'+r.l+'<td>'+r.f+'<td>'+r.a)+'<td>'+(r.gd>0?'+':'')+r.gd+'<td><b>'+r.pts+'</b>'+(compact?'':'<td>'+r.form.split('').map(x=>'<span class="res31 '+x+'">'+x+'</span>').join(''))).join('')+'</tbody></table></div>'
+ return '<div class=scroll><table class="stand31 '+(compact?'short31':'')+'"><thead><tr><th>Club<th>P<th>W'+(compact?'':'<th>D<th>L<th>F<th>A')+'<th>GD<th>Pts'+(compact?'':'<th>Form')+'</thead><tbody>'+rows.map((r,i)=>'<tr class="'+(state.me?.club===r.i?'my31':'')+'"><td><span class=pos31>'+(i+1)+'</span>'+link31(r.i,badge33(r.i)+clubs[r.i])+'<td>'+r.played+'<td>'+r.w+(compact?'':'<td>'+r.d+'<td>'+r.l+'<td>'+r.f+'<td>'+r.a)+'<td>'+(r.gd>0?'+':'')+r.gd+'<td><b>'+r.pts+'</b>'+(compact?'':'<td>'+form595(r.form||''))).join('')+'</tbody></table></div>'
 }
 function log31(d){
  return d?book.rounds[d-1]:state.history.map(round=>round.filter(x=>x.p[0]<size35()).map(x=>({p:x.p,gate32:x.gate32,score:goals(x),goals:x.events.filter(e=>e.goal).map(e=>[e.s,e.player+(e.m==null?'':' '+e.m+'&prime;')]),sun:x.sun})))
@@ -14767,7 +15154,7 @@ function homeResults31(me){
  return state.week?'<section><h2>Latest results / '+divName(d)+'</h2>'+results31(d,true)+'</section>':''
 }
 function allLeagues(d,all){
- return '<div class=ends>'+divisionSelect31(d)+'<small>'+seasonName(book.year)+'</small>'+button('archive','Archive')+'</div><div class="fixtureGrid league31">'+standings31(d)+'<div><h2>Results</h2>'+results31(d)+'</div></div><h2>Scorers</h2>'+players(leaders(all,d).sort((a,b)=>b.goals-a.goals).slice(0,15),true)
+ return '<div class=ends>'+divisionSelect31(d)+'<small>'+seasonName(book.year)+'</small>'+button('archive','Archive')+'</div><div class="fixtureGrid league31">'+standings31(d)+'<div><h2>Results</h2>'+results31(d)+'</div></div><h2>Scorers</h2>'+stats595(d)
 }
 function worldSearch31(q){
  q=fold3(q)
@@ -14821,7 +15208,7 @@ function table40(u,list,xi){
  return '<div class=scroll><table class=eu40><tr><th>Player<th>'+(xi?'Squad':'Club')+'<th>Pos<th>Age<th>Skill<th>Shot<th>Pace<th>Status<th>Value</tr>'+list.slice(0,120).map(r=>{
  const info=book.e40.market[r.id],span=info?book.e40.tick-info.since:0
  const why=info?info.why+'<br><small>'+(span===1?'New listing':span+' weeks listed')+'</small>':r.listed?'Listed':'Approach'
- return '<tr><td class=role'+r.role+'><a href="#player-'+r.id+'" onclick="scoutPlayer40('+r.id+');return false">'+r.full+'</a><br><small>'+(r.country==='Unknown'?'Nation unconfirmed':r.country)+'</small><td>'+(xi?(xi.has(r.id)?'<b>XI</b>':'Squad'):r.eClub!=null?sideLink40(r.eClub):r.seller)+'<td>'+roles[r.role]+'<td>'+r.age+'<td><strong class=skill372>'+r.ability+'</strong><td>'+r.shot+'<td>'+r.pace+'<td>'+why+'<td><button '+(u.ready||state.week===weeks35()||roster(u.club).length>=22?'disabled':'')+' onclick="offer40('+r.id+')">'+cash(price(r))+'</button></tr>'
+ return '<tr><td class=role'+r.role+'><a href="#player-'+r.id+'" onclick="scoutPlayer40('+r.id+');return false">'+r.full+'</a><br><small>'+(r.country==='Unknown'?'Nation unconfirmed':r.country)+'</small><td>'+(xi?(xi.has(r.id)?'<b>XI</b>':'Squad'):r.eClub!=null?sideLink40(r.eClub):r.seller)+'<td>'+roles[r.role]+'<td>'+r.age+'<td><strong class=skill372>'+r.ability+'</strong><td>'+r.shot+'<td>'+r.pace+'<td>'+why+'<td><button '+(u.ready||state.week===weeks35()||roster(u.club).length>=22?'disabled':'')+' onclick="offer40('+r.id+')">'+cash(price(r))+'</button>'+(r.eClub!=null&&!r.generated&&!r.listed?approach595(r):'')+'</tr>'
  }).join('')+'</table></div>'+(list.length>120?'<p>First 120 players shown. Narrow your search.</p>':'')
 }
 function scoutPlayer40(id){
@@ -14852,6 +15239,8 @@ function europe(u){return international571(u)}
 
 function pounds31(x){return '&pound;'+x.toLocaleString('en-GB')}
 function years31(p){
+ if(p.loan56)return 'Loan'
+ if(p.until31==null)return '–'
  if(retire31(p))return 'Retiring'
  let y=p.until31-book.year+1
  return y===1?'<b>Final year</b>':y+' yrs'
@@ -15365,6 +15754,11 @@ function playerLink41(p,label){
  return '<button class=link41 onclick="openCareer39('+p.id+',true)">'+label+'</button>'
 }
 function offerLink41(p,u){
+ const buy=saleLink595(p,u)
+ if(!p||p.c===u.club||p.med||p.last26||p.generated||p.loan56||p.listed||p.free31||p.c==null&&p.eClub==null||u.ready||state.week>=weeks35())return buy
+ return buy+approach595(p)
+}
+function saleLink595(p,u){
  if(!p||p.loan56||p.c===u.club||u.ready||state.week>=weeks35())return ''
  if(p.med||p.last26||p.reserve&&book.reserves[p.c].length<=11)return '<small>'+(p.reserve?'Now in reserves':p.med?'Unavailable':'Retiring')+'</small>'
  if(p.free31)return button('free31','Free agents',p.id)
@@ -15403,7 +15797,7 @@ function title54(title){const k=book.cups.concat(book.europe).find(k=>k.title===
 function row54(pair,middle,focus,live=false){
  const p=pair.map(c=>c>=92?-c:c)
  function block(c){
-  let name=clubTag(c,false,p[0],true)
+  let name=clubTag(c,false,p[0],true,true)
   if(!live)name=local563(c)?'<a href="#" onclick="nav(&quot;guest563&quot;,'+Math.abs(c)+');return false">'+name+'</a>':c<=-200?'<a href="#" onclick="nav(&quot;side40&quot;,'+index40(c)+');return false">'+name+'</a>':c>=0?link31(c,name):name
   return '<div class="team54">'+name+'</div>'
  }
@@ -15493,7 +15887,7 @@ function full54(){
  const matches=state.cupReport
  return '<div class=full54>'+matches.map(x=>'<section><small>'+date54(x.day54)+'</small><h2>'+title54(x.cup)+' · '+x.stage+'</h2>'+resultGate32(x)+scoreboard(x,x.end,false)+(x.carry?'<div class=agg42>Aggregate · '+aggregate42(x).join('–')+'</div>':'')+'<h2>'+x.outcome+'</h2>'+
  (x.pens?'<details open><summary>Penalties · '+x.pens.score.join('–')+'</summary>'+(x.pens.log||[]).map(k=>'<p>'+k.name+' · '+k.line+' '+k.score.join('–')+'</p>').join('')+'</details>':'')+
- verdict54(x)+'<details open><summary>Match commentary</summary>'+logRows591(x).filter(e=>e.desc).map(e=>'<p><b>'+minute42(x,e.m)+'&#8242; '+(e.who||clubs[x.p[e.s]])+'</b> '+e.desc+(e.goal?' '+e.replay:'')+'</p>').join('')+'</details></section>').join('')+
+ verdict54(x)+'<details open><summary>Match commentary</summary>'+logRows591(x).filter(e=>e.desc).map(e=>news591(x,e)+(e.goal?'<p>'+e.replay+'</p>':'')).join('')+'</details></section>').join('')+
  '<details><summary>Other results</summary>'+board42((matches[0].board42||[]).filter(r=>!matches.some(x=>x.raw.join()===r.p.join())),'results')+'</details><button class=go onclick="send(&quot;cupBack&quot;)">Continue to the press room</button>'+'</div>'
 }
 function press54(c,local=false){
@@ -16248,7 +16642,7 @@ const offline=true,app=document.querySelector('#app')
 let id=localStorage.manager ||= Array.from(crypto.getRandomValues(new Uint8Array(16)),b=>b.toString(16).padStart(2,'0')).join('')
 let force3=false;let code=location.search.slice(1).toUpperCase(),plan=null,state,busy=false
 function home(){
- document.querySelector('header small').textContent='V 5.9.4'
+ document.querySelector('header small').textContent='V 5.9.5'
  app.innerHTML=setup3() + '<div class=hero><div>92 CLUBS &nbsp; / &nbsp; FOUR DIVISIONS<br><b>SATURDAY AT THREE</b></div></div><div class=grid><section><h2>Start a season</h2>Take a dugout. The computer manages every vacant club.<button class=go onclick="send(\'create\')">'+(offline?'PLAY SOLO':'CREATE ROOM')+'</button></section><section><h2>'+(offline?'Local game':'Join friends')+'</h2><div id="library594">'+library3()+'</div><div id="note594" role="status"></div></section></div>'+(offline?couchStart():'')
 }
 async function send(op,club,bid,who){
