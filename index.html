@@ -1,4 +1,4 @@
-<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Saturday at Three · 5.9.8</title>
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Saturday at Three · 5.9.9 RPG</title>
 <style>
 *{box-sizing:border-box}body{background:#09152a;color:#f3f6ff;font:16px/1.5 Consolas,monospace;margin:0}main{margin:auto;max-width:970px;padding:4vw 3vw}header,footer,.line{display:flex;justify-content:space-between;align-items:center;gap:8px}header{border-bottom:5px solid #ffdb56;margin-bottom:22px}h1{font:italic 1000 clamp(26px,5vw,52px) Arial;letter-spacing:-.055em;margin:10px 0;text-transform:uppercase}em,b{color:#ffdb56}small,footer{color:#7de3e4;font-size:13px;letter-spacing:1px}section{background:#132950;border:2px solid #355080;padding:16px;margin:0 0 16px;box-shadow:4px 4px #030c21}h2{font:bold 15px monospace;text-transform:uppercase;letter-spacing:2px;color:#87f6d0;margin:0 0 14px}button,input{background:#25467b;color:white;font:bold 16px monospace;padding:12px;border:2px outset #5479ac;margin:4px 0;cursor:pointer;min-height:46px}button:hover,button.on{background:#ffdb56;color:#09152a}button:disabled{opacity:.48;cursor:default}.go{background:#76f0b6;color:#081c35;width:100%;border-color:#92ffe7}.grid{display:grid;grid-template-columns:1.2fr 1fr;gap:20px}input{width:135px;text-transform:uppercase}.score{text-align:center;background:#071830;padding:12px;font:bold clamp(20px,3vw,32px) monospace;border-bottom:3px solid #68e4b9}.line{padding:8px 0;border-bottom:1px solid #30497b}table{width:100%;text-align:right;border-collapse:collapse}td,th{padding:9px 2px;border-bottom:1px solid #355080}td:first-child,th:first-child{text-align:left}strong{color:#77f0b9}.hero{background:repeating-linear-gradient(90deg,#126252 0 10%,#105949 10% 20%);padding:24px;text-align:center;border:2px solid #82c9a6;margin-bottom:20px}.hero div{border:2px solid #ffffff88;padding:25px 0;font:bold 24px monospace}#err{color:#ff968d}a{color:inherit}@media(max-width:720px){.grid{display:block}body{font-size:14px}section{padding:12px}}
 main{max-width:1040px;padding:14px 2.5vw}header{margin-bottom:12px}h1{font-size:clamp(23px,4vw,38px);margin:0}section{margin-bottom:10px;padding:14px}h2{margin-bottom:8px}button{font-size:14px;padding:9px;min-height:42px}.deck{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:14px}.rail td,.rail th{padding:7px 1px}.rail{font-size:14px}.score{background:#103e82;font-size:clamp(19px,3vw,29px);margin-bottom:10px}.bar{display:flex;gap:5px}.bar button{flex:1}.clock{background:#c42c4f;color:white;padding:3px 9px;font-size:18px}.feed{min-height:318px}.news{display:flex;gap:10px;align-items:baseline;border-bottom:1px solid #294878;padding:9px 4px;font:16px/1.33 Arial}.news small{min-width:55px;font:13px monospace}.news:first-child{font-size:19px;font-weight:bold}.goal{background:#ffdc57;color:#101f38;font-weight:bold}.goal small{color:inherit}.voice{background:#0a1c38;border-left:3px solid;padding:9px;font-weight:bold}.voice small{color:inherit}.pitch{display:flex;justify-content:space-between;align-items:center;margin:5px 0}.sheet{font-size:14px}.sheet td,.sheet th{padding:3px}.sheet button{margin:0;min-height:34px;padding:4px;width:100%;font-size:13px}.sheet td:nth-child(2),.sheet th:nth-child(2){text-align:left}.sheet tr:hover{background:#183c70}.sheet progress{width:50px;accent-color:#61e6b2}details{margin:8px 0}summary{cursor:pointer;color:#9de9eb}.muted{opacity:.68}.sheet td:last-child{width:145px}button:disabled{opacity:.5}.rail p{margin:5px 0}.rail .score{font-size:18px}.rail button{width:100%}@media(max-width:780px){.deck{grid-template-columns:1fr}.feed{min-height:0}.sheet progress{display:none}.sheet{font-size:12px}.sheet td:last-child{width:auto}.bar button{padding:7px 3px}.news{font-size:15px}.sheet button{font-size:11px}section{padding:9px}.news:first-child{font-size:16px}}
@@ -614,7 +614,14 @@ body.online5971 #turn .room596 button{font-size:11px;line-height:1.3;min-height:
  body.online5971 #turn .room596{justify-content:flex-start}
  body.online5971 #turn .room596 button{min-height:34px}
 }
-</style><main><header><h1>Saturday <em>at Three</em></h1><small>V 5.9.8</small><div id="onlineMast5972"><span id="onlineIdentity5972"></span><div id="onlineStatus5972" role="status"><span id="onlineWait5972"></span><span id="link596"></span></div></div></header><div id=turn></div><small id=saving></small><div id="err" role=alert></div><div id="app"></div><footer>ENGLAND &nbsp; / &nbsp; PREMIERSHIP <a href="?">HOME</a></footer><details hidden style="margin:12px 0"><summary>Data credits</summary><pre style="white-space:pre-wrap;overflow-wrap:anywhere">1991/92 development database
+.choose599{min-width:0;max-width:100%;color:#88efda}
+.choose599 select{display:block;width:20.5em;max-width:100%;margin-top:4px}
+.engine599{border-bottom:1px solid #36517b;padding:5px 0 12px;margin:0 0 12px}
+.engine599 small{flex-basis:100%;line-height:1.25}
+#engineNote599{color:#a0f4d8}
+#engineApply599:disabled{opacity:.56}
+@media(max-width:560px){.engine599 .choose599,.brief3 .choose599{width:100%}.choose599 select,.pace59 .choose599 select{width:100%}}
+</style><main><header><h1>Saturday <em>at Three</em></h1><small>V 5.9.9 RPG</small><div id="onlineMast5972"><span id="onlineIdentity5972"></span><div id="onlineStatus5972" role="status"><span id="onlineWait5972"></span><span id="link596"></span></div></div></header><div id=turn></div><small id=saving></small><div id="err" role=alert></div><div id="app"></div><footer>ENGLAND &nbsp; / &nbsp; PREMIERSHIP <a href="?">HOME</a></footer><details hidden style="margin:12px 0"><summary>Data credits</summary><pre style="white-space:pre-wrap;overflow-wrap:anywhere">1991/92 development database
 Football Masters disk records and saved-game figures supplied by the player. Individual ratings are converted to the Saturday at Three scale. Finances, historical additions, career gaps and reserves include estimates. Generated squad members are marked as academy players. The season uses the 92-club final league membership supplied in the engsoccerdata research extract. Additional in-season evidence comes from the prior guide research, 11v11 season lists and the following season's disk. See the private source audit for details.
 
 Individual name, birth date, tournament team and role facts adapted from Wikipedia contributors, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ . Derived cohort table under same terms. Indices below are zero based and correspond to the last column. Normalised, filtered and conservatively deduplicated. Grades 0/1/2 are game classifications, not historical ratings.
@@ -1308,12 +1315,159 @@ function tick(g,m){
  if(!g.cupLive&&g.history&&g.db)raceUpdates(g,m)
 }
 
+// 5.9.9 RPG • Keep the 5.9.8 clock, football events, squads and commentary.
+// Pass 9 revision 2 parameters. Match strength is read from the current XI.
+// None of the following reads a manager's human/AI flag, score target or story.
+const engines599=Object.freeze({
+ legacy:{name:'Realistic Probablistic Engine',note:'Original 5.9.8 match calculations.'},
+ casual:{name:'RPG · Casual',note:'More surprises. Squad quality and tactics have a gentler effect.',ability:.50,sd:12,span:.10,home:.02,tactics:.75,mind:6,tired:.75,fit:.70},
+ medium:{name:'RPG · Medium',note:'A balance of squad quality, tactics and surprises.',ability:.70,sd:10,span:.14,home:.03,tactics:1,mind:8,tired:1,fit:1},
+ hard:{name:'RPG · Hard',note:'Stronger squads have a bigger edge. Fitness and position matter more.',ability:.90,sd:9,span:.18,home:.04,tactics:1.2,mind:8,tired:1.15,fit:1.25}
+})
+function valid599(id){return typeof id==='string'&&Object.hasOwn(engines599,id)}
+function active599(db){
+ const id=db?.universe?.match599
+ return valid599(id)?id:'legacy'
+}
+function lock599(g,x){
+ if(x.engine599)return
+ const id=active599(g.db||book)
+ if(id==='legacy')return
+ x.engine599=id
+ x.seed599=hash5([g.seed,g.week,x.p,x.cup||'',x.leg||x.tieLeg||0].join('/'))
+}
+// Independent minute streams keep commentary, other fixtures and substitutions
+// from consuming a future minute's rolls. Only seed and game state need saving.
+function stream599(x,m,salt=0){
+ let n=number40(x.seed599^Math.imul(m,0x9e3779b1)^salt)
+ return ()=>number40(n=(n+0x6d2b79f5)>>>0)/4294967296
+}
+function day599(x,b,r,P){
+ if(r.day599==null){
+  const roll=stream599(x,0,hash5([b.club,r.id,r.name,'day'].join('/')))
+  r.day599=clip(Math.sqrt(-2*Math.log(Math.max(1e-10,roll())))*Math.cos(2*Math.PI*roll())*P.sd,-28,28)
+ }
+ return r.day599
+}
+function skill599(x,b,r,P,skill,m,physical){
+ const fatigue=18*Math.pow(clip(1-(r.energy??100)/100,0,1),1.5)*physical*P.tired
+ const talk=(b.talk599||0)*Math.pow(.5,Math.max(0,m-46)/20)
+ const raw=.5*(b.form?.[r.name]||0)+.6*(r.conf||0)+.35*mood(r)+ready55(r)+
+  (r.on===0?chance55(r):0)+(b.spirit||0)+(b.morale599||0)+talk
+ const fit=r.adjust23||0
+ return P.ability*(skill-75)+day599(x,b,r,P)+P.mind*Math.tanh(raw/6)+
+  (fit<0?P.fit*fit:fit)-fatigue
+}
+function role599(x,b,P,m,role){
+ let sum=0,n=0
+ for(const p of b.stats)if(p.role===role){
+  const a=p.ability
+  const skill=role===1?.65*a+.35*skill592(p,2):role===2?.55*a+.45*delivery592(p):.6*a+.4*p.pace
+  sum+=skill599(x,b,p,P,skill,m,role===2?.52:.75);n++
+ }
+ return n?sum/n:-23
+}
+function strength599(b){
+ let v=0,n=0
+ for(const p of b.stats)if(p.role){const weight=p.role===2?1.6:1;v+=weight*p.ability;n+=weight}
+ return v/Math.max(1,n)
+}
+function initiative599(x,P){
+ const [a,b]=x.sides,[sa,sb]=x.shape595
+ const neutral=x.leg===3||x.neutral598||x.final54&&!x.tieLeg||['Wembley','Neutral ground'].includes(x.gate32?.name)
+ const occupancy=x.gate32?.cap?clip(x.gate32.n/x.gate32.cap,0,1):.90
+ const ground=neutral?0:Math.atanh(P.home/P.span)*(.7+.3*occupancy)
+ const quality=P.span*Math.tanh((strength599(a)-strength599(b))/30+ground)
+ const shape=clip((sa.control-sb.control)*.75+.023*(a.plan-b.plan),-.075,.075)
+ return clip(.5+quality+P.tactics*shape+.045*(a.stats.length-b.stats.length),.18,.82)
+}
+function possession599(x,rand,m,P){
+ read595(x)
+ const bias=initiative599(x,P)
+ let s=rand()<bias?0:1
+ const forced=x.freeShot??x.penalty??x.corner??x.breakaway
+ if(m===46||x.reset){x.ball=null;x.run=0;x.press=0;x.reset=false}
+ // A transition needs a turnover. The momentum display never sets the odds.
+ const transition=forced==null&&x.ball!=null&&x.ball!==s&&m!==44&&m!==45&&m!==46&&m<(x.end??98)-1
+ const exposed=x.sides[1-s].plan-1
+ x.flip=transition&&rand()<clip(.045+P.tactics*(.022*exposed+(x.sides[s].strategy===2?.048:0)),.01,.16)
+ if(forced!=null)s=forced
+ const dir=s?-1:1
+ x.run=x.ball===s?(x.run||0)+1:0
+ x.ball=s
+ let home=s?0:1
+ for(let i=0;i<5;i++)if(rand()<bias*.70+(s?0:.30))home++
+ x.flow.push(home)
+ x.press=Math.round(clip(.62*(x.press||0)+dir*21+6*(home-3),-90,90))
+ return s
+}
+function attack599(x,s,m,P,counter){
+ const b=x.sides[s],o=x.sides[1-s],wide=x.match595[s]
+ const attack=.55*role599(x,b,P,m,3)+.45*role599(x,b,P,m,2)
+ const defend=.76*role599(x,o,P,m,1)+.24*role599(x,o,P,m,2)
+ const contrast=Math.tanh((attack-defend)/30)
+ const cover=clip(wide.chance-.00032*x.shape595[s].fit,-.03,.03)
+ const risk=(b.plan-1)*.011+(o.plan-1)*.018
+ const tactic=counter?wide.counter+.025*(o.plan-1):cover+risk-(b.strategy===2?.017:0)
+ // Open-play budget per available minute. Set pieces and breaks count separately.
+ return (counter?.55:.39*.55)+(counter?.07:.39*.07)*contrast+P.tactics*tactic
+}
+// Base conversion is conditional on a real shot, including from set pieces.
+const quality599={drive:.035,curl:.075,volley:.08,header:.09,duel:.275,chip:.14,cutback:.18,
+ turn:.13,scramble:.15,solo:.185,snap:.09,corner:.11,rebound:.22,freeKick:.065,penalty:.76}
+function strike599(x,s,m,ch,P,shootout=false){
+ const b=x.sides[s],o=x.sides[1-s],r=ch.target,k=o.stats[0]
+ const kind=ch.kind,head=kind==='header'||kind==='corner',pen=kind==='penalty'
+ const skill=head?.72*aerial592(r)+.28*r.shot:pen?.55*r.shot+.45*traits(r).cool:
+  kind==='freeKick'?.6*r.shot+.4*delivery592(r):.80*r.shot+.20*r.ability
+ const goalkeeping=.65*k.ability+.20*skill592(k,6)+.15*skill592(k,1)
+ const diff=skill599(x,b,r,P,skill,m,.35)-skill599(x,o,k,P,goalkeeping,m,.18)
+ const q=quality599[kind]??.12
+ const adj=pen?.65*Math.tanh(diff/30)-(shootout?.12:0):.85*Math.tanh(.45*diff/35)
+ return 1/(1+Math.exp(-(Math.log(q/(1-q))+adj)))
+}
+function appeal599(x,s,m,player,rand,add){
+ const b=x.sides[s],r=b.stats[b.line.indexOf(player)],u=rand()
+ // Clear, probable, ambiguous, slight, clean and simulated respectively.
+ const category=u<.19?0:u<.42?1:u<.68?2:u<.84?3:u<.94?4:5
+ const award=[.94,.72,.40,.12,.03,.08][category],roll=rand()
+ if(roll<award){
+  x.penalty=s;add('PENALTY to '+clubs[b.club]+'! '+player+' brought down.','penalty')
+  return
+ }
+ const booked=roll>=1-[0,0,.01,.03,0,.20][category]&&b.stats.length>7
+ x.appeal599=m
+ const desc=booked?(r.cards?'Second booking for diving! '+player+' is off.':'Booked for diving! A yellow card for '+player+'.'):
+  ['No penalty! The referee waves play on.','Nothing doing! The referee signals for play to continue.','No spot kick! The referee points to the ball.'][m%3]
+ add(desc,'appeal')
+ if(!booked)return
+ r.cards=(r.cards||0)+1
+ const red=r.cards===2
+ r.rate-=red?1.6:.35
+ if(red){
+  const i=b.stats.indexOf(r);r.sent=true;r.left=m;b.off.push(r);b.stats.splice(i,1);b.line.splice(i,1)
+  chemistry23(book,b.stats);b.formation=[1,2,3].map(k=>b.stats.filter(p=>p.role===k).length).join('-')
+ }
+ Object.assign(x.events.at(-1),{type:red?'red':'yellow',appeal599:true,pid:r.id,reason:'Simulation',points:4,ban:red?1:0})
+}
+function decision599(x,e){
+ const names=[hostOf(x),reporterOf(x)]
+ e.sequence=[e.player+' goes down in the box! A huge appeal from '+clubs[x.p[e.s]]+'!',
+  'The referee was right up with play. What’s he given?',e.desc,
+  e.appeal599?'He thinks he was looking for it. A costly decision.':'They’re still appealing, but the ball is up the other end now.']
+ .map((line,i)=>[names[i%2],address(x,spoken(x,line,e.s))])
+}
+
 function playMinute(g,m){
- const rand=()=>((g.seed=(1664525*g.seed+1013904223)>>>0)/4294967296)
+ let rand;const legacyRand599=()=>((g.seed=(1664525*g.seed+1013904223)>>>0)/4294967296)
  const pick=a=>a[Math.floor(rand()*a.length)]
  
  for(let x of g.games){
- if(x.done)continue;let topics=[];workload(x,m,rand);let s=possession(x,rand,m),c=x.p[s],opp=x.p[1-s],team=clubs[c],side=x.sides[s],p=side.plan-1,d=x.sides[1-s].plan-1
+ if(x.done)continue
+ const P=engines599[x.engine599]
+ rand=P?stream599(x,m):legacyRand599
+ let topics=[];workload(x,m,rand)
+ let s=P?possession599(x,rand,m,P):possession(x,rand,m),c=x.p[s],opp=x.p[1-s],team=clubs[c],side=x.sides[s],p=side.plan-1,d=x.sides[1-s].plan-1
  let attackers=side.stats.slice(1).sort((a,b)=>a.role-b.role);let player=attackers[attackers.length-1-Math.floor(rand()**1.5*Math.min(attackers.length,attackers.filter(z=>z.role===3).length+3))].name
  let chance,spill=false
  function add(desc,type='play',who=s){
@@ -1344,27 +1498,27 @@ function playMinute(g,m){
  // The second shot is a real attempt. Reserve a small share of the existing
  // scoring budget for it. The keeper and both attackers earn their own stats.
  function finish59(type){
-  spill=type==='save'&&chance.dice()<.085
+  spill=type==='save'&&(P?rand():chance.dice())<.085
   add('',type)
   if(!spill)return
   spill=false
-  const loose=chance.dice(),a=attackers.filter(v=>v.name!==player&&v.role!==1&&v!==chance.provider)
+  const loose=P?rand():chance.dice(),a=attackers.filter(v=>v.name!==player&&v.role!==1&&v!==chance.provider)
   if(a.length&&loose<.73)player=a[Math.floor(loose/.73*a.length)].name
   const i=side.line.indexOf(player),r=side.stats[i]
   chance=chance59(g,x,s,m,r,'rebound')
-  const z=chance.dice(),p=clip(.17+.002*(value(side,i)-value(x.sides[1-s],0)),.08,.32)
+  const z=P?rand():chance.dice(),p=P?strike599(x,s,m,chance,P):clip(.17+.002*(value(side,i)-value(x.sides[1-s],0)),.08,.32)
   add('',z<p?'goal':z<p+.065?'wood':z<p+.51?'save':'miss')
  }
  if(x.freeShot!=null){
   x.freeShot=null
   const taker=pick592(outfield592(side),rand(),v=>Math.exp((.6*v.shot+.4*delivery592(v)-70)/12))
   player=taker.name;chance=chance59(g,x,s,m,taker,'freeKick')
-  let z=rand();add('',z<clip(.078+.0015*(.65*taker.shot+.35*delivery592(taker)-keeper598(x.sides[1-s])),.034,.15)?'goal':z<.42?'save':'miss')
+  let z=rand();add('',z<(P?strike599(x,s,m,chance,P):clip(.078+.0015*(.65*taker.shot+.35*delivery592(taker)-keeper598(x.sides[1-s])),.034,.15))?'goal':z<.42?'save':'miss')
  }else if(x.penalty!=null){
   x.penalty=null
   const taker=spotMan(side);player=taker.name
   chance=chance59(g,x,s,m,taker,'penalty')
-  add('',rand()<clip(.735+.003*(traits(taker).cool-55)+.004*(value(side,side.line.indexOf(player))-value(x.sides[1-s],0)),.55,.93)?'goal':rand()<.7?'save':'miss')
+  add('',rand()<(P?strike599(x,s,m,chance,P):clip(.735+.003*(traits(taker).cool-55)+.004*(value(side,side.line.indexOf(player))-value(x.sides[1-s],0)),.55,.93))?'goal':rand()<.7?'save':'miss')
   x.events.at(-1).penalty52=true
  }else if(x.corner!=null){
   x.corner=null
@@ -1372,7 +1526,7 @@ function playMinute(g,m){
   const target=corner.target,keeper=x.sides[1-s].stats[0]
   player=target.name
   chance=chance59(g,x,s,m,target,'corner',corner)
-  const z=rand(),p=clip(.030+.00047*(.54*value(side,side.stats.indexOf(target))+.31*aerial592(target)+.15*delivery592(corner.taker)-keeper598(x.sides[1-s])),.013,.057)
+  const z=rand(),p=P?.24*strike599(x,s,m,chance,P):clip(.030+.00047*(.54*value(side,side.stats.indexOf(target))+.31*aerial592(target)+.15*delivery592(corner.taker)-keeper598(x.sides[1-s])),.013,.057)
   if(z<.24){
    chance.build.push(chance.pick('rise',[player+' rises to meet it…',player+' gets above his man!',player+' has a free header!',player+' jumps in front of his marker…']))
    finish59(z<p?'goal':z<.045?'wood':z<.145?'miss':'save')
@@ -1394,12 +1548,12 @@ function playMinute(g,m){
  delete x.runner59
  x.breakaway=null
  let threat=Math.abs(x.press)/100,streak=Math.min(5,x.run)
- let defence=x.sides[1-s],edge=rolePower(side,3)-rolePower(defence,1)
+ let defence=x.sides[1-s],edge=P?0:rolePower(side,3)-rolePower(defence,1)
  const home=s||x.leg===3||x.neutral598||x.final54&&!x.tieLeg?0:1
- let danger=.154+.021*(side.stats.length-defence.stats.length)-(side.strategy===2&&!counter?.016:0)+.154*threat+.008*streak+.028*p+.022*d+.005*(side.shape+defence.shape-2)+x.match595[s].chance+.00118*edge598(edge,22)+side.lift+.012*home
+ let danger=P?attack599(x,s,m,P,counter):.154+.021*(side.stats.length-defence.stats.length)-(side.strategy===2&&!counter?.016:0)+.154*threat+.008*streak+.028*p+.022*d+.005*(side.shape+defence.shape-2)+x.match595[s].chance+.00118*edge598(edge,22)+side.lift+.012*home
  // A poor touch or a tired challenge can open space for either team.
  const mistake=rand()<.009+.016*(1-condition(defence))
- if(mistake)danger+=.16
+ if(mistake)danger+=P?.09:.16
 
  if(!counter&&(!g.compact598||!manager(g,c))&&side.subs.length<limit54(x)&&m>8&&m<84&&!g.injury&&!side.knock&&rand()<(!!manager(g,c)?.008:.0016)*(1+(.06-(coach3(c)?.a.science||60)*.001))){
  let choices=side.line.map((_,i)=>i).filter(i=>i&&options(side,i).length)
@@ -1453,18 +1607,19 @@ function playMinute(g,m){
  }
 
  let roll=rand(),open=m!==44&&m<(x.end??98)-1
- if(open&&!counter&&roll<.005*threat){x.penalty=s;add('PENALTY to '+team+'! '+player+' brought down.','penalty');continue}
- if(open&&!counter&&roll<.043+.097*threat){x.corner=s;add('Corner, '+team,'corner');continue}
+ if(P&&open&&!counter&&roll<.006){appeal599(x,s,m,player,rand,add);continue}
+ if(!P&&open&&!counter&&roll<.005*threat){x.penalty=s;add('PENALTY to '+team+'! '+player+' brought down.','penalty');continue}
+ if(open&&!counter&&roll<(P?.094:.043+.097*threat)){x.corner=s;add('Corner, '+team,'corner');continue}
  if(defence.strategy===1&&rand()<(counter?.29:.045)){
- if(rand()<.74){add(player+' caught by the offside trap','clearance');continue}
+ if(rand()<(P?clip(.68+.003*(role599(x,defence,P,m,1)-role599(x,side,P,m,3)),.53,.83):.74)){add(player+' caught by the offside trap','clearance');continue}
  danger+=.28;threat=1
  }
- if(rand()<(counter?clip(.65+x.match595[s].counter+.0014*edge598(edge,23),.53,.77):clip(danger,.024,.49))){
+ if(rand()<(P?clip(danger,.04,.88):counter?clip(.65+x.match595[s].counter+.0014*edge598(edge,23),.53,.77):clip(danger,.024,.49))){
  chance=chance59(g,x,s,m,side.stats[side.line.indexOf(player)],counter?'duel':'')
  const actor=chance.target
  player=actor.name
  if(mistake&&!counter)chance.build.unshift('A loose ball from '+clubs[opp]+'! '+team+' have it back…')
- const conversion=strike598(side,defence,chance,threat,streak,edge,counter,x.match595[s],d,home)
+ const conversion=P?strike599(x,s,m,chance,P):strike598(side,defence,chance,threat,streak,edge,counter,x.match595[s],d,home)
  const r=rand()
  finish59(r<conversion?'goal':r<conversion+.047?'wood':r<conversion+.347?'save':'miss')
  }else if(counter){
@@ -1474,6 +1629,7 @@ function playMinute(g,m){
  else if(rand()<.29)add(pick(threat>.48?[team+' pinning them back',player+' looks for a gap','Cross blocked. '+team+' keep possession',player+' caught offside']:['Throw to '+team,player+' wins a free kick',team+' building from the back',player+' turns on the halfway line',team+' knocking it about']))
  }
  if(g.compact598)continue
+ if(P)rand=stream599(x,m,57121) // broadcast copy only
  if(topics.some(t=>t.e.goal)){x.next=m+6;continue}
  if(m<(x.next||4)||m>84||(m>=43&&m<=46)||!topics.length)continue
  let {e}=topics.find(t=>t.e.goal)||pick(topics)
@@ -1551,6 +1707,7 @@ function sundays(g){
 function clip(v,a,b){return Math.min(b,Math.max(a,v))}
 
 function prepare(g,x){
+ lock599(g,x)
  crowd32(g,x)
  if(!x.weather59){
   const day=x.day54||date5(book.year,g.week||0)
@@ -1703,13 +1860,15 @@ function balanceColour598(g,x,m){
 function background598(g,p,sides,info={}){
  const x={...info,raw:p,p:p.map(c=>c>=92?-c:c),sides,flow:[],events:[],end:93+Math.floor(Math.random()*3)}
  const sim={games:[x],week:Math.max(0,g.week-1),seed:Math.floor(Math.random()*4294967296),users:g.users,db:g.db,studio:[],used:[],compact598:true}
+ lock599(sim,x)
  for(const b of sides){
   chemistry23(book,b.stats)
   b.form=g.form?.[b.club]||{}
   b.spirit=(g.spirit?.[b.club]||0)+(traits(skipper(b)).lead-55)*.046
   ready3(sim,b,x)
   const u=manager(sim,b.club)
-  if(u)b.lift=clip(((u.morale??60)-60)*.00012,-.002,.002)
+  if(u&&x.engine599)b.morale599=clip(((u.morale??60)-60)*.10,-3,3)
+  else if(u)b.lift=clip(((u.morale??60)-60)*.00012,-.002,.002)
  }
  for(let m=1;m<=130&&!x.done;m++){
   if([46,57,65,74,81,87,100,110,118].includes(m))manage3(sim,x,m)
@@ -2932,7 +3091,8 @@ function dressing55(g,x,b,choice,score,poor){
  const n=prev?.choice===choice?prev.n:0
  const delta=talk55(choice,score,poor,n,coach3(c)?.a.inspire??60,draw5(db.universe.seed,code,db.year+'/'+g.week+'/'+(prev?.seq||0)))
  history[code]={choice,n:Math.min(3,n+1),seq:(prev?.seq||0)+1}
- b.lift+=delta*.001
+ if(x.engine599)b.talk599=delta
+ else b.lift+=delta*.001
  if(c>=0&&c<92)for(const p of roster(c))if(p.h55&&b.stats.some(q=>q.id===p.id))p.h55.talk=delta*.10
  return delta
 }
@@ -2977,7 +3137,7 @@ function advance(g,now){
  }
  while(g.minute<Math.floor(minute)){
  tick(g,++g.minute)
- let spot=g.games.some(x=>x.penalty!=null&&x.p.some(c=>manager(g,c)))
+ let spot=g.games.some(x=>(x.penalty!=null||x.appeal599===g.minute)&&x.p.some(c=>manager(g,c)))
  if(spot){
  let extra=Math.max(0,(g.speed<500?1750:9250)-g.speed)
  g.start+=extra;minute-=extra/g.speed
@@ -3059,7 +3219,7 @@ function play(g,id,a,now){
  if(g.start!==null&&g.minute===0)assignDesks(g)
  if(g.start!==null&&g.minute===0)g.games.forEach(x=>{prepare(g,x);if(x.cup){x.chat??=cupChat(g,x)}else{x.intro??=welcome(g,x);x.chat??=buildChat(g,x);openingRace(g,x)}studio5(g,x);stadiumChat57(g,x);chat58(g,x);chat582(g,x)})
  if(a.op==='kick'&&u&&g.start>now&&g.minute===0)g.start=now
- if(g.start!==null&&g.minute===0)for(let v of Object.values(g.users)){let f=fixture(g.games,v.club);if(!f||v.sacked)continue;f.sides[f.p.indexOf(v.club)].lift=clip((v.morale-60)*.00012,-.002,.002)}
+ if(g.start!==null&&g.minute===0)for(let v of Object.values(g.users)){let f=fixture(g.games,v.club);if(!f||v.sacked)continue;if(f.engine599)f.sides[f.p.indexOf(v.club)].morale599=clip(((v.morale??60)-60)*.10,-3,3);else f.sides[f.p.indexOf(v.club)].lift=clip((v.morale-60)*.00012,-.002,.002)}
  if(g.start!==null&&u&&!u.sacked&&a.week===g.week&&fixture(g.games,u.club)&&!fixture(g.games,u.club).done){
  let x=g.games.find(x=>x.p.includes(u.club)),s=x.p.indexOf(u.club),side=x.sides[s]
  if(g.half&&!u.ready&&a.op==='shape25')applyShape25(side,a.club)
@@ -4170,6 +4330,7 @@ function opinion(x,e,week){
 function studioEvents(g,x,m){
  for(const e of x.events.filter(z=>z.m===m)){
  if(e.spill59)continue
+ if(e.type==='appeal'||e.appeal599){decision599(x,e);continue}
  let comment=['yellow','red'].includes(e.type)?null:opinion(x,e,g.week)
  if(e.goal&&!x.loanLine595&&comment){
   const p=x.sides[e.s].stats.find(r=>r.id===e.scorerId&&r.loan56)
@@ -4195,7 +4356,7 @@ function beats(g,now){
  const t=g.pause!=null?g.frozen:now
  if(g.start==null)return 5
  if(g.minute===0)return clip(5-Math.ceil((g.start-t)/(g.speed<500?600:4000)),0,5)
- if(g.games.some(x=>x.penalty!=null))return clip(5-Math.ceil((g.start+(g.minute+1)*g.speed-t)/(g.speed<500?350:1850)),0,4)
+ if(g.games.some(x=>x.penalty!=null||x.appeal599!=null&&x.appeal599===g.minute))return clip(5-Math.ceil((g.start+(g.minute+1)*g.speed-t)/(g.speed<500?350:1850)),0,4)
  return 5
 }
 
@@ -4486,7 +4647,7 @@ function shootout(x){
  for(let i=0;i<30;i++){
  for(let s of [0,1]){
  let b=x.sides[s],first=spotMan(b),group=[first,...b.stats.filter(p=>p!==first).sort((a,b)=>b.shot-a.shot)],p=group[i%group.length]
- let ok=Math.random()<clip(.71+(traits(p).cool-55)*.003+(p.shot-65)*.002,.45,.94)
+ let ok=x.engine599?stream599(x,i*2+s,54599)()<strike599(x,s,x.end||120,{target:p,kind:"penalty"},engines599[x.engine599],true):Math.random()<clip(.71+(traits(p).cool-55)*.003+(p.shot-65)*.002,.45,.94)
  score[s]+=Number(ok);kicks[s].push([p.name,ok])
  if(i<5&&Math.abs(score[0]-score[1])>Math.max(0,5-kicks[Number(score[1]<score[0])].length))break
  }
@@ -6860,8 +7021,8 @@ function kick54(x,pens){
  const side=x.sides[s],all=penList54(side),ids=x.orders54?.[s]||[]
  const order=ids.map(id=>all.find(p=>p.id===id)).filter(Boolean).concat(all.filter(p=>!ids.includes(p.id)))
  const player=order[i%order.length],keeper=x.sides[1-s].stats[0]
- const chance=clip(.72+(traits(player).cool-55)*.0025+(player.shot-65)*.002-(keeper.ability-70)*.0015,.44,.94)
- const ok=Math.random()<chance,score=pens.score
+ const chance=x.engine599?strike599(x,s,x.end||120,{target:player,kind:'penalty'},engines599[x.engine599],true):clip(.72+(traits(player).cool-55)*.0025+(player.shot-65)*.002-(keeper.ability-70)*.0015,.44,.94)
+ const ok=(x.engine599?stream599(x,pens.log.length,54599)():Math.random())<chance,score=pens.score
  score[s]+=Number(ok);pens.kicks[s].push([player.name,ok])
  const line=ok?['Down the middle. The keeper dives early!','Right in the corner!','Off the post and in!','Low and hard. No stopping that.'][i%4]:[spoken(x,keeper.name,1-s)+' gets a hand to it!','Over the bar!','Against the post!',spoken(x,keeper.name,1-s)+' reads it and saves!'][i%4]
  pens.log.push({s,name:spoken(x,player.name,s),id:player.id,ok,score:score.slice(),line})
@@ -14681,7 +14842,7 @@ function liveBoard(rows){
 }
 function yearHeader(){
  if(typeof window==='undefined')return
- document.querySelector('header small').innerHTML=seasonName(book.year)+(book.demo35?' / RULES DEMO':'')+'<br>V 5.9.8'
+ document.querySelector('header small').innerHTML=seasonName(book.year)+(book.demo35?' / RULES DEMO':'')+'<br>V 5.9.9 RPG'
 }
 
 let upID=null,downID=null
@@ -15004,6 +15165,7 @@ function specialScreen(){
  const z=state.shoot54
  if(z.s>=0&&state.games[z.i].p[z.s]!==state.me.club||z.s<0&&!net.host){app.innerHTML='<section><h2>Penalty shoot-out</h2>'+scoreboard(state.games[z.i],state.minute)+(z.s>=0?'Waiting for '+clubs[state.games[z.i].p[z.s]]+' to select takers…':pensScreen54().replace(/<button[\s\S]*?<\/button>/gi,''))+'</section>';return true}
  }
+ if(net&&view==='engine599'&&state.minute==null){app.innerHTML='<section><div class=ends><h2>Matchday settings</h2><button onclick="nav(&quot;&quot;)">Back to club</button></div>'+settings599()+'</section>';return true}
  if(net&&view==='desk3'){app.innerHTML='<section><h2>Online career</h2><button onclick="send(&quot;carry596&quot;)">Stay on for another season</button> <button onclick="nav(&quot;&quot;)">Back to club</button></section>';return true}
  if(net&&state.cupReport&&state.me?.cupRead){app.innerHTML='<section>Report read · Waiting for the other managers…</section>';return true}
  if(state.shoot54){app.innerHTML=pensScreen54();return true}
@@ -16126,6 +16288,7 @@ function localStep(a){
  game=year<0?demoSeason35(speed,-year):createSeason3(speed,year)
  seats.splice(0,seats.length,'P1','P2')
  book=game.db;world3(game,document.querySelector('#startAcademy')?.selectedIndex??0)
+ game.db.universe.match599=opening599()
  game.db.universe.mode=document.querySelector('#startMode')?.selectedIndex??1
  game.db.universe.academy=document.querySelector('#startAcademy')?.selectedIndex??0
  game.pair=localPair
@@ -16264,6 +16427,49 @@ function boot(){
  if(code&&!game){load3();return}
  if(code){send('poll');setInterval(()=>send('poll'),450)}else home()
 }
+function selector599(id,engine){
+ const html=['casual','medium','hard','legacy'].map(k=>'<option value="'+k+'" '+(k===engine?'selected':'')+'>'+engines599[k].name+'</option>').join('')
+ return '<label class=choose599>Matchday engine<select id="'+id+'" onchange="describe599(this)">'+html+'</select></label>'
+}
+function opening599(){
+ const v=document.getElementById('newEngine599')?.value
+ return valid599(v)?v:'medium'
+}
+function describe599(el){
+ const note=document.getElementById('engineNote599')
+ if(note&&valid599(el.value))note.textContent=engines599[el.value].note
+ const btn=document.getElementById('engineApply599')
+ if(btn)btn.disabled=el.value===active599(game.db)
+}
+function settings599(){
+ const id=active599(game.db),cfg=engines599[id]
+ if(net&&(!net.host||!canChange3()))return '<p>Matchday engine · <b>'+cfg.name+'</b></p><p>The host can change the engine before anyone is ready.</p>'
+ return '<div class="pace59 engine599">'+selector599('engine599',id)+
+  '<button id=engineApply599 disabled onclick="apply599()">Save engine</button>'+
+  '<small id=engineNote599 role=status>'+cfg.note+'</small><small>Applies to all clubs from the next kick-off. Transfer settings stay the same.</small></div>'
+}
+async function apply599(){
+ const key=document.getElementById('engine599')?.value
+ const note=document.getElementById('engineNote599')
+ if(!valid599(key)||busy||!canChange3()||net&&!net.host)return
+ if(net){send('engine599',key);return}
+ const old=active599(game.db)
+ busy=true
+ try{
+  game.db.universe.match599=key
+  game.savedAt=Date.now()
+  if(!await save3(code,game)){
+   game.db.universe.match599=old
+   note.textContent='Could not save. Still using '+engines599[old].name+'.'
+   return
+  }
+  state.db.universe.match599=key
+  const el=document.getElementById('engine599')
+  if(el){el.value=key;describe599(el)}
+  note.textContent='Saved · '+engines599[key].name+' from the next kick-off.'
+ }finally{busy=false}
+}
+
 function speed59(id,ms=120000/90){
  const span=Math.round(ms*90/1000)
  return '<label>Match speed<select id="'+id+'">'+[[120,'2 minutes · Default'],[90,'1 minute 30'],[18,'18 seconds · Quick']].map(([n,t])=>'<option value="'+n+'" '+(n===span?'selected':'')+'>'+t+'</option>').join('')+'</select></label>'
@@ -16311,7 +16517,7 @@ function preview59(){
  button.disabled=!msg
 }
 function options59(u){
- let html='<h2>Matchday</h2><div class=pace59>'+speed59('pace59',game.speed)+'<button onclick="applySpeed59()">Save speed</button><small id=paceNote59 role=status>For both halves together. Pauses, added time and extra time are separate.</small></div>'
+ let html='<h2>Matchday</h2>'+settings599()+'<div class=pace59>'+speed59('pace59',game.speed)+'<button onclick="applySpeed59()">Save speed</button><small id=paceNote59 role=status>For both halves together. Pauses, added time and extra time are separate.</small></div>'
  if(!offline||game.week>=weeks35()||u.sacked)return html
  html+='<div class=sim59><h2>Simulate season</h2>'
  if(Object.values(game.users).some(v=>v.offer!=null||v.sacked))return html+'Resolve all job decisions first.</div>'
@@ -16649,7 +16855,7 @@ function command3(op){
  reSeat3();resetUI();loaded=true;send('poll')
 }
 function setup3(){
- return '<section class=brief3><small>NEW UNIVERSE &nbsp; / &nbsp; '+'<select aria-label="Starting season" id=startYear onchange="syncTeams3(+this.value)"><optgroup label="Season databases">'+data35.catalog.seasons.filter(a=>a.file).map(a=>'<option value="'+a.year+'" '+(a.year===opening36()?'selected':'')+'>'+seasonName(a.year)+'</option>').join('')+'</optgroup><optgroup label="Awaiting research" disabled>'+data35.catalog.seasons.filter(a=>!a.file&&a.year>=1991).map(a=>'<option disabled value="'+a.year+'">'+seasonName(a.year)+' / research</option>').join('')+'</optgroup></select><p id="eraNote35">'+seasonName(opening36())+' &middot; '+starts3[opening36()].source+'</p>'+'</small><h2>Four divisions &middot; 92 clubs</h2><div class=bar>'+speed59('startPace59')+'<label>Transfers <select id=startMode><option>Casual</option><option selected>Moderate</option><option>Realistic</option></select></label><label>Academies <select id=startAcademy><option>Alternate history</option><option>Historical where known</option><option>Randomised</option></select></label></div></section>'
+ return '<section class=brief3><small>NEW UNIVERSE &nbsp; / &nbsp; '+'<select aria-label="Starting season" id=startYear onchange="syncTeams3(+this.value)"><optgroup label="Season databases">'+data35.catalog.seasons.filter(a=>a.file).map(a=>'<option value="'+a.year+'" '+(a.year===opening36()?'selected':'')+'>'+seasonName(a.year)+'</option>').join('')+'</optgroup><optgroup label="Awaiting research" disabled>'+data35.catalog.seasons.filter(a=>!a.file&&a.year>=1991).map(a=>'<option disabled value="'+a.year+'">'+seasonName(a.year)+' / research</option>').join('')+'</optgroup></select><p id="eraNote35">'+seasonName(opening36())+' &middot; '+starts3[opening36()].source+'</p>'+'</small><h2>Four divisions &middot; 92 clubs</h2><div class=bar>'+speed59('startPace59')+selector599('newEngine599','medium')+'<label>Transfers <select id=startMode><option>Casual</option><option selected>Moderate</option><option>Realistic</option></select></label><label>Academies <select id=startAcademy><option>Alternate history</option><option>Historical where known</option><option>Randomised</option></select></label></div></section>'
 }
 function slots594(){
  const rows=[]
@@ -16752,7 +16958,7 @@ const offline=true,app=document.querySelector('#app')
 let id=localStorage.manager ||= Array.from(crypto.getRandomValues(new Uint8Array(16)),b=>b.toString(16).padStart(2,'0')).join('')
 let force3=false;let code=location.search.slice(1).toUpperCase(),plan=null,state,busy=false
 function home(){
- document.querySelector('header small').textContent='V 5.9.8'
+ document.querySelector('header small').textContent='V 5.9.9 RPG'
  app.innerHTML=setup3() + '<div class=hero><div>92 CLUBS &nbsp; / &nbsp; FOUR DIVISIONS<br><b>SATURDAY AT THREE</b></div></div><div class=grid><section><h2>Start a season</h2>Take a dugout. The computer manages every vacant club.<button class=go onclick="send(\'create\')">'+(offline?'PLAY SOLO':'CREATE ROOM')+'</button></section><section><h2>'+(offline?'Local game':'Join friends')+'</h2><div id="library594">'+library3()+'</div><div id="note594" role="status"></div></section></div>'+(offline?couchStart()+onlineMenu():'')
 }
 async function send(op,club,bid,who){
@@ -17042,6 +17248,7 @@ async function openRoom(mode,room){
  game=createSeason3(seconds59('startPace59'),Number(document.getElementById('startYear').value))
  game.key='P1';game.interactive54=true;book=game.db
  world3(game,document.getElementById('startAcademy').selectedIndex)
+ book.universe.match599=opening599()
  book.universe.mode=document.getElementById('startMode').selectedIndex
  book.universe.academy=document.getElementById('startAcademy').selectedIndex
  }
@@ -17083,7 +17290,7 @@ function onlineBar(){
  mastText5972('link596',net.disconnectRequested?'Disconnect requested…':net.sending||net.queue.length?'Sending…':'')
  if(!net.host)status5971(state.minute==null?'Online · Saved':'Online · Live')
  const office=state.minute==null
- const html=office?'<div class=room596><button onclick="toggle596()">'+(localStorage.satQuiet?'Scores only':'Pundit updates')+'</button> '+(net.host?'<button onclick="backup597()">Download backup</button> ':'')+'<button onclick="requestDisconnect5971()">Save &amp; Disconnect</button> <button onclick="diagnostics5971()">Network</button></div>':''
+ const html=office?'<div class=room596>'+(state.me?'<button onclick="nav(&quot;engine599&quot;)">'+engines599[active599(state.db)].name+'</button> ':'')+'<button onclick="toggle596()">'+(localStorage.satQuiet?'Scores only':'Pundit updates')+'</button> '+(net.host?'<button onclick="backup597()">Download backup</button> ':'')+'<button onclick="requestDisconnect5971()">Save &amp; Disconnect</button> <button onclick="diagnostics5971()">Network</button></div>':''
  t.style.display=office?'':'none'
  if(net.barHTML!==html||(!t.innerHTML&&html)){t.innerHTML=html;net.barHTML=html}
  // Close a diagnostics overlay on entering a match, without resetting its counters.
@@ -17153,7 +17360,7 @@ async function guest596(){
   }
  }
 }
-const allowed597=new Set('join pref3 clear3 use3 reset clear pick rotate swap23 auto23 name57 list56 terms56 agree56 pass56 free31 renew31 release31 commission41 cancel41 read41 forget41 captain spot accept decline ask train buy list strategy cupBack ready kick shape25 talk continue switch pause cancel sub press q2 q3 back break nextSeason stay job import pick54 auto54 order54 kick54 carry596'.split(' '))
+const allowed597=new Set('engine599 join pref3 clear3 use3 reset clear pick rotate swap23 auto23 name57 list56 terms56 agree56 pass56 free31 renew31 release31 commission41 cancel41 read41 forget41 captain spot accept decline ask train buy list strategy cupBack ready kick shape25 talk continue switch pause cancel sub press q2 q3 back break nextSeason stay job import pick54 auto54 order54 kick54 carry596'.split(' '))
 function act596(p,a,now){
  const k=playerKey(p.seat),u=game.users[k];book=game.db;bindLeague(book)
  if(!a||typeof a.op!=='string'||!allowed597.has(a.op)||JSON.stringify(a).length>4096||JSON.stringify(a).match(/[<>]|__proto__|constructor/))throw Error('Invalid decision')
@@ -17164,6 +17371,11 @@ function act596(p,a,now){
  if(game.shoot54){
  const z=game.shoot54
  if(z.s>=0&&game.games[z.i].p[z.s]!==u.club||z.s<0&&p.seat!==0)throw Error('Waiting for the other manager.')
+ }
+ if(a.op==='engine599'){
+  if(p.seat!==0||!valid599(a.club)||!canChange3())throw Error('Only the host can change engines between matches, before anyone is ready.')
+  game.db.universe.match599=a.club
+  return
  }
  if(a.op==='carry596'){const m=game.db.universe.people[u.identity];if(m?.state==='announced')m.state='active';return}
  play(game,k,a,now)
