@@ -1,4 +1,4 @@
-<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Saturday at Three · 5.12</title>
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Saturday at Three · 5.13</title>
 <style>
 *{box-sizing:border-box}body{background:#09152a;color:#f3f6ff;font:16px/1.5 Consolas,monospace;margin:0}main{margin:auto;max-width:970px;padding:4vw 3vw}header,footer,.line{display:flex;justify-content:space-between;align-items:center;gap:8px}header{border-bottom:5px solid #ffdb56;margin-bottom:22px}h1{font:italic 1000 clamp(26px,5vw,52px) Arial;letter-spacing:-.055em;margin:10px 0;text-transform:uppercase}em,b{color:#ffdb56}small,footer{color:#7de3e4;font-size:13px;letter-spacing:1px}section{background:#132950;border:2px solid #355080;padding:16px;margin:0 0 16px;box-shadow:4px 4px #030c21}h2{font:bold 15px monospace;text-transform:uppercase;letter-spacing:2px;color:#87f6d0;margin:0 0 14px}button,input{background:#25467b;color:white;font:bold 16px monospace;padding:12px;border:2px outset #5479ac;margin:4px 0;cursor:pointer;min-height:46px}button:hover,button.on{background:#ffdb56;color:#09152a}button:disabled{opacity:.48;cursor:default}.go{background:#76f0b6;color:#081c35;width:100%;border-color:#92ffe7}.grid{display:grid;grid-template-columns:1.2fr 1fr;gap:20px}input{width:135px;text-transform:uppercase}.score{text-align:center;background:#071830;padding:12px;font:bold clamp(20px,3vw,32px) monospace;border-bottom:3px solid #68e4b9}.line{padding:8px 0;border-bottom:1px solid #30497b}table{width:100%;text-align:right;border-collapse:collapse}td,th{padding:9px 2px;border-bottom:1px solid #355080}td:first-child,th:first-child{text-align:left}strong{color:#77f0b9}.hero{background:repeating-linear-gradient(90deg,#126252 0 10%,#105949 10% 20%);padding:24px;text-align:center;border:2px solid #82c9a6;margin-bottom:20px}.hero div{border:2px solid #ffffff88;padding:25px 0;font:bold 24px monospace}#err{color:#ff968d}a{color:inherit}@media(max-width:720px){.grid{display:block}body{font-size:14px}section{padding:12px}}
 main{max-width:1040px;padding:14px 2.5vw}header{margin-bottom:12px}h1{font-size:clamp(23px,4vw,38px);margin:0}section{margin-bottom:10px;padding:14px}h2{margin-bottom:8px}button{font-size:14px;padding:9px;min-height:42px}.deck{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:14px}.rail td,.rail th{padding:7px 1px}.rail{font-size:14px}.score{background:#103e82;font-size:clamp(19px,3vw,29px);margin-bottom:10px}.bar{display:flex;gap:5px}.bar button{flex:1}.clock{background:#c42c4f;color:white;padding:3px 9px;font-size:18px}.feed{min-height:318px}.news{display:flex;gap:10px;align-items:baseline;border-bottom:1px solid #294878;padding:9px 4px;font:16px/1.33 Arial}.news small{min-width:55px;font:13px monospace}.news:first-child{font-size:19px;font-weight:bold}.goal{background:#ffdc57;color:#101f38;font-weight:bold}.goal small{color:inherit}.voice{background:#0a1c38;border-left:3px solid;padding:9px;font-weight:bold}.voice small{color:inherit}.pitch{display:flex;justify-content:space-between;align-items:center;margin:5px 0}.sheet{font-size:14px}.sheet td,.sheet th{padding:3px}.sheet button{margin:0;min-height:34px;padding:4px;width:100%;font-size:13px}.sheet td:nth-child(2),.sheet th:nth-child(2){text-align:left}.sheet tr:hover{background:#183c70}.sheet progress{width:50px;accent-color:#61e6b2}details{margin:8px 0}summary{cursor:pointer;color:#9de9eb}.muted{opacity:.68}.sheet td:last-child{width:145px}button:disabled{opacity:.5}.rail p{margin:5px 0}.rail .score{font-size:18px}.rail button{width:100%}@media(max-width:780px){.deck{grid-template-columns:1fr}.feed{min-height:0}.sheet progress{display:none}.sheet{font-size:12px}.sheet td:last-child{width:auto}.bar button{padding:7px 3px}.news{font-size:15px}.sheet button{font-size:11px}section{padding:9px}.news:first-child{font-size:16px}}
@@ -640,7 +640,46 @@ body.online5971 #turn .room596 button{font-size:11px;line-height:1.3;min-height:
 .paper33 .fare511 h3{font-size:22px}
 #mast511{scroll-margin-top:10px}
 
-</style><main><header><h1>Saturday <em>at Three</em></h1><small>V 5.12</small><div id="onlineMast5972"><span id="onlineIdentity5972"></span><div id="onlineStatus5972" role="status"><span id="onlineWait5972"></span><span id="link596"></span></div></div></header><div id=turn></div><small id=saving></small><div id="err" role=alert></div><div id="app"></div><footer>ENGLAND &nbsp; / &nbsp; PREMIERSHIP <a href="?">HOME</a></footer><details hidden style="margin:12px 0"><summary>Data credits</summary><pre style="white-space:pre-wrap;overflow-wrap:anywhere">1991/92 development database
+
+.deck>*,.deck section,.deck .feed,.feed .news>span,.scoreboard>*{min-width:0;overflow-wrap:anywhere}
+.deck .feed .news{display:grid;grid-template-columns:clamp(90px,14vw,138px) minmax(0,1fr);gap:10px;align-items:baseline}
+.deck .news small{white-space:normal;overflow-wrap:anywhere;min-width:0}
+.deck .news small .time595{display:inline-block;min-width:3em}
+.deck .bar{flex-wrap:wrap}.deck .bar button{min-width:0}
+.tools513,.shelf513{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:10px 0}
+.cut513,.timebox513{background:#102c4f;border-left:4px solid #ffd557;margin:10px 0;padding:10px 14px;color:#fff;font:600 15px/1.4 Arial}
+.off513{border-color:#ff7277}
+.annual513{background:#f5efdd;color:#151c27;padding:clamp(12px,3vw,38px);font:18px/1.48 Georgia,serif;overflow-wrap:anywhere}
+.annual513 .mast513{text-align:center;border-top:4px double;border-bottom:5px double;padding:10px 0;margin-bottom:6px}
+.mast513 div{font:bold clamp(33px,7.7vw,82px)/1 Georgia,serif;letter-spacing:-.055em;margin:5px auto}
+.annual513 small,.annual513 figcaption,.mast513 b,.annual513 h4{font:bold 13px/1.4 Arial,sans-serif;text-transform:uppercase;letter-spacing:1px;color:#8b291e}
+.annual513 h3{font:bold clamp(24px,3vw,37px)/1.06 Georgia,serif;margin:6px 0 12px;color:#131d2b}
+.annual513>.mast513+article h3{font-size:clamp(29px,5.4vw,57px)}
+.annual513 p{color:#151c27;margin:.65em 0;max-width:74ch}
+.annual513 article{padding:14px 0;border-bottom:1px solid #928775}
+.grid513{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:0 26px}
+.grid513 article h3{font-size:26px}
+.annual513 details,.coach513 details{border-top:1px solid #938870;padding:10px 0}
+.annual513 summary,.coach513 summary{font:bold 16px/1.4 Arial;cursor:pointer;padding:5px}
+.annual513 figure{margin:12px 0;max-width:530px}.annual513 svg{width:100%}
+.scroll513{overflow:auto}.annual513 table,.annual513 :is(th,td){background:#fff9eb;color:#162034;border-color:#c5b89d;padding:6px}
+@media(max-width:740px){.deck{grid-template-columns:minmax(0,1fr)}.deck .feed .news{grid-template-columns:75px minmax(0,1fr);gap:6px}.deck .news small{font-size:11px}.deck .news small .time595{display:block}.scoreboard .kit{overflow-wrap:anywhere;white-space:normal}.annual513{font-size:16px}}
+.coach513{font:16px/1.45 Arial,sans-serif;overflow-wrap:anywhere}
+.coach513 h2{margin:14px 0;color:#ffe06a}
+.coach513 article{border-top:1px solid #44658b;padding:14px 0 5px}
+.coach513 article h3{margin:3px 0;font-size:19px;color:white}
+.coach513 small{font-weight:bold;color:#80eac8;letter-spacing:.4px}
+.coach513 article div{font:14px/1.45 monospace;color:#b3d6fb}
+.coach513 .game513{display:grid;grid-template-columns:26px minmax(0,1fr) 42px;align-items:center;gap:10px;padding:9px 0;border-top:1px solid #44658b}
+.game513 small{display:block;color:#b3cae8;font:13px/1.35 Arial}
+.result513{background:#56677b;border-radius:3px;color:white;text-align:center;padding:2px}
+.result513.W{background:#167445}.result513.L{background:#b32937}
+.coach513 .ends{flex-wrap:wrap;gap:10px}
+.coach513 .go{width:auto;margin:6px 0}
+.news,.news>span,.fixtureGrid>*{min-width:0;overflow-wrap:anywhere}
+.deck .rail,.deck section:has(.sheet){overflow-x:auto}
+
+</style><main><header><h1>Saturday <em>at Three</em></h1><small>V 5.13</small><div id="onlineMast5972"><span id="onlineIdentity5972"></span><div id="onlineStatus5972" role="status"><span id="onlineWait5972"></span><span id="link596"></span></div></div></header><div id=turn></div><small id=saving></small><div id="err" role=alert></div><div id="app"></div><footer>ENGLAND &nbsp; / &nbsp; PREMIERSHIP <a href="?">HOME</a></footer><details hidden style="margin:12px 0"><summary>Data credits</summary><pre style="white-space:pre-wrap;overflow-wrap:anywhere">1991/92 development database
 Football Masters disk records and saved-game figures supplied by the player. Individual ratings are converted to the Saturday at Three scale. Finances, historical additions, career gaps and reserves include estimates. Generated squad members are marked as academy players. The season uses the 92-club final league membership supplied in the engsoccerdata research extract. Additional in-season evidence comes from the prior guide research, 11v11 season lists and the following season's disk. See the private source audit for details.
 
 Individual name, birth date, tournament team and role facts adapted from Wikipedia contributors, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ . Derived cohort table under same terms. Indices below are zero based and correspond to the last column. Normalised, filtered and conservatively deduplicated. Grades 0/1/2 are game classifications, not historical ratings.
@@ -1155,13 +1194,13 @@ function noteLink595(t){
  return safe5(t.text).replace(safe5(t.player),()=>playerLink41({id:t.id},safe5(t.player)))
 }
 function approach595(p){
- if(hold5910(state,p))return ''
+ if(closed513(state)||hold5910(state,p))return ''
  return button56(p.out56||book.loans56?.euro595?.[p.id]?'Loan enquiry':'Ask for loan','go56(0,'+p.id+')',state.me?.ready||state.week>=weeks35()||!!p.med||!!p.loan56)
 }
 
 function news591(x,e){
  if(e.type==='voice')return '<div class="news voice" style="color:'+tints591[e.i]+'"><small>'+e.who+'</small><span>'+e.desc+'</span></div>'
- const time=e.desc==='Full time'||e.desc===x.verdict?'FT':minute42(x,e.m)+'&prime;'
+ const time=e.label513||((x.done&&e.m>x.end)?'ELSEWHERE':null)||(e.desc==='Full time'||e.desc===x.verdict?'FT':minute42(x,e.m)+'&prime;')
  const label=e.who||(['Half time','Full time','Second half under way'].includes(e.desc)?'':codes[x.p[e.s]])
  const team=!e.who&&label&&x.p[e.s]!=null?'<b class=code595 style="color:'+kitInk595(x,e.s)+'">'+label+'</b>':label
  return '<div class="news '+e.type+'"><small><span class=time595>'+time+'</span> '+team+'</small><span>'+e.desc+'</span></div>'
@@ -1169,9 +1208,9 @@ function news591(x,e){
 function feed591(x,m,club,highlight){
  const feed=[]
  for(const e of x.events){
-  if(e.m>m||e.sequence||(e.type==='studio'&&e.desc===x.verdict)||(e.type==='reaction'&&x.p[e.s]!==club))continue
+  if((e.m>m&&!(x.done&&e.finale513))||e.sequence||(e.type==='studio'&&e.desc===x.verdict)||(e.type==='reaction'&&x.p[e.s]!==club))continue
   // Keep the entire attack ahead of unrelated same-minute studio chatter.
-  const at=e.m+((e.move59||e.build59?.length) ? 0.25 : 0)
+  const at=e.m+(e.finale513?.42:0)+((e.move59||e.build59?.length) ? 0.25 : 0)
   for(const row of touches591(e))feed.push({m:at,html:news591(x,row)})
   if(e!==highlight)feed.push({m:at,html:news591(x,e)})
   if(e.colour591&&m>e.m){
@@ -2207,7 +2246,7 @@ function canTake56(c,p){
  return !staff31(c).some(r=>r.id===p.id||r.name===p.name)
 }
 function eligible56(g,from,to,p,direct=false){
- return from!==to&&!!p&&(direct||!!p.out56)&&!block56(g,from,p)&&lending56(from).length<3&&canTake56(to,p)
+ return !closed513(g)&&from!==to&&!!p&&(direct||!!p.out56)&&!block56(g,from,p)&&lending56(from).length<3&&canTake56(to,p)
 }
 // Foreign clubs use the same negative fixture keys as European cup games.
 // Store availability against the ID. Only the parent squad owns the player.
@@ -2253,6 +2292,7 @@ function listing595(p,c,w){
  return {week:w,cpu:true,from:c,until595:w+span,coach595:c<0?null:coach3(c)?.id,skill595:p.ability,hot}
 }
 function populate56(g){
+ if(closed513(g))return false
  const L=loans56(),w=g.week,seed=book.universe.seed
  if(L.year595===book.year&&L.refresh===w)return
  L.refresh=w;L.year595=book.year
@@ -2380,6 +2420,7 @@ function moveForm56(g,p,from,to){
  if(g.form[from])delete g.form[from][p.name]
 }
 function start56(g,p,from,to,n,pct,auto=false,direct=false){
+ if(closed513(g))return false
  const L=loans56(),a=manager(g,from),b=manager(g,to)
  if(!eligible56(g,from,to,p,direct)||auto&&(a||b)||a?.ready||b?.ready)throw Error('Check selection, squad cover and loan availability.')
  const period=terms56(to,g.week).find(t=>t.n===n)
@@ -2521,6 +2562,7 @@ function windows56(c){
  return [2,12,24].map((base,i)=>base+Math.floor(draw5(book.universe.seed,book.order[c],'intro/'+book.year+'/'+i)*(i===0?3:5)))
 }
 function market56(g){
+ if(closed513(g))return false
  const L=loans56(),w=g.week
  populate56(g)
  prune56(g)
@@ -2664,6 +2706,7 @@ function offer(g,c,p,d,amount=fee(p)){
  return p.moved!==g.week
 }
 function transfer(g,c,p,d,bid=fee(p)){
+ if(closed513(g))return false
  if(!offer(g,c,p,d,bid))return false
  let fromRes=book.reserves[c].includes(p),amount=bid,a=fromRes?book.reserves[c]:roster(c),b=roster(d),from=manager(g,c),to=manager(g,d)
  clear56(p);register39(book,p,c);newTerms31(p,d,g.week);sign26(g,d,p,amount,world[c]);book.funds[c]+=amount;book.funds[d]-=amount
@@ -2712,7 +2755,8 @@ function weekend(g,completed){
  performance34(b.club,p,r.rate,r.g,r.made,!goals(x)[1-x.p.indexOf(b.club)])
  register39(book,p,b.club,1,r.g);appearance36(p,r.g);progress(p,clip(r.rate,1,10),r.g);p.assists=(p.assists||0)+(r.made||0);p.dry=r.g?0:(p.dry||0)+1;p.goals+=r.g;p.byDiv[divisionOf(b.club)]+=r.g;p.cardRun=r.cardRun||0;p.apps++;p.ratings+=clip(r.rate,1,10);p.yellow+=r.cards||0;p.red+=r.sent?1:0
  }
- finishLower(g,completed);ward(g,completed);pyramidWeek(g);closeWeek34(g,completed);reserveWeek(g);sessions55(g);expire56(g);review31(g);for(let u of Object.values(g.users))restore3(u);callUp(g);if(g.week>=weeks35())return
+ finishLower(g,completed);observe513(g);ward(g,completed);pyramidWeek(g);closeWeek34(g,completed);reserveWeek(g);sessions55(g);expire56(g);review31(g);for(let u of Object.values(g.users))restore3(u);callUp(g);if(g.week>=weeks35())return
+ if(close513(g))return
  market3(g);foreign3(g);scanFree31(g);market56(g)
  let c=clubs.slice(0,size35()).findIndex((_,i)=>streak(g.history,i,-1)>=3)
  let a=(g.week*7)%size35(),p=roster(a).slice().sort((x,y)=>y.ability-x.ability)[0]
@@ -3191,8 +3235,9 @@ function media(g,u,a){
  if(u.post===2){u.brief.stance=stance;if(!u.brief.cup&&!u.brief.second.old582&&!u.brief.second.international58&&!u.brief.second.recall&&!u.brief.second.target&&!u.brief.second.library&&!u.brief.second.bound510)followPress(u,stance);if(u.brief.cup&&u.brief.second.target&&['bold','challenge','demand'].includes(stance))u.brief.second.question='On that point, '+u.brief.second.question.replace(/^What/,'what')}
  else if(!u.brief.cup){const {first,second,week,key,opp}=u.brief;u.pressMemory=[...(u.pressMemory||[]),{key,week,opp,ids:[first.id,second.id],question:first.question,quote:u.answers[0],stance:u.brief.stance}].filter(q=>q.key===key)}
  u.morale=bound(u.morale+m);u.board=bound(u.board+b)
+ if(typeof quote==='string'&&u.post===2&&g.week>1)(g.notes513.quotes??={})[book.order[u.club]]=[u.identity,clubs[u.club],g.week,quote]
  u.answers.push(quote);u.post++
- if(u.post===3&&u.brief.voice511&&u.match5)guard510('press follow-up',()=>Room511.speak(g,u,live5(g),u.match5,u.brief.second,2))
+ if(u.post===3&&u.brief.voice511&&u.match5&&!u.brief.second.story513)guard510('press follow-up',()=>Room511.speak(g,u,live5(g),u.match5,u.brief.second,2))
  }
 }
 
@@ -3235,6 +3280,8 @@ function play(g,id,a,now){
  if(g.start!==null)for(let x of g.games)if(!x.gate32)crowd32(g,x)
  if(g.shoot54)handle54(g,a);else advance(g,now)
  let u=g.users[id]
+ if(g.start===null)close513(g)
+ if(closed513(g)&&['buy','import','list','accept','ask','list56','terms56','agree56','free31'].includes(a.op))throw Error('The transfer deadline has passed. The market reopens on opening day.')
  if(a.op==='join'&&!u){
  if(Object.values(g.users).some(m=>m.offer===a.club)||g.start!==null||g.week===weeks35()||!Number.isInteger(a.club)||!clubs[a.club]||Object.values(g.users).some(x=>x.club===a.club))throw Error('Club unavailable')
  if(a.bid){
@@ -3244,7 +3291,10 @@ function play(g,id,a,now){
  if(g.week===0)for(let p of roster(a.club))p.listed=false;backfill3(g,a.club);if(!coach3(a.club))hire3(g,a.club,'vacancy');u=g.users[id]={identity:bosses[a.club],pick:best(a.club,false),strategy:0,morale:60,board:55,heat:0,talk:2,post:0,club:a.club,ready:false,plan:1};for(const p of staff31(a.club))if(p.out56?.cpu)clear56(p)
  }
  if(u&&!u.mid)attach3(g,u)
+ if(u?.report513&&a.op==='dismiss513')u.report513.unread=false
  open511(g)
+ init513(g)
+ if(g.start===null&&g.db.finals&&!g.editions513?.[g.db.year])publish513(g,tables(g))
  if(u&&g.start===null&&!u.ready&&!u.post&&!u.sacked){
  if(a.op==='pref3'&&selection(u.club,u.pick).ok){let xi=lineup23(selection(u.club,u.pick),u.order23,u.explicit381).xi;u.preferred=xi.map(p=>p.id);u.prefRoles=xi.map(p=>p.role);u.prefExplicit381=!!u.explicit381;u.manual=false}
  if(a.op==='clear3'){delete u.preferred;delete u.prefRoles;delete u.prefExplicit381}
@@ -3316,7 +3366,7 @@ function play(g,id,a,now){
  if(done&&g.pause===u.club){g.start+=now-g.frozen;g.pause=null}
  }
  }
- if(g.start===null)populate56(g); for(const user of Object.values(g.users))report55(g,user);logWorld5(g)
+ if(g.start===null)populate56(g); for(const user of Object.values(g.users))report55(g,user);logWorld5(g);if(g.start===null)observe513(g)
  return {shoot54:g.shoot54,cupReport:g.cupReport,cupLive:g.cupLive,secondBeat:g.minute===0&&g.start!=null?secondBeat(g,now):5,beat:beats(g,now),pre:g.start>now&&g.minute===0,orders23:Object.fromEntries(Object.values(g.users).filter(u=>u.order23&&!u.sacked).map(u=>[u.club,u.order23])),teams:clubs.map((_,c)=>manager(g,c)?.pick||best(c)),db:g.db,final:u?.post===1?g.final:null,injury:g.injury,sunday:g.sunday,half:!!g.half,pause:g.pause,week:g.week,history:g.history,me:u,users:Object.values(g.users).map(({club,ready,sacked,explicit381})=>({club,ready,sacked,explicit381})),minute:g.start===null?null:g.minute,games:g.games,studio:g.studio||[]}
 }
 if(typeof module!=='undefined')module.exports={create,play,goals}
@@ -3670,6 +3720,7 @@ function outside40(db){
  }).filter(p=>!db.imported.includes(p.id)&&p.age<=39)
  }
 function purchase(g,u,a){
+ if(closed513(g))return false
  let p=book.scouts.find(p=>p.id===a.club)||lookup3(book,a.club),c=u.club,list=roster(c)
  if(!p||loans56().active.some(t=>t.id===p.id)||list.length>=22+borrowing56(c).length)throw Error('Player unavailable or funds too low.')
  if(!negotiate(g,u,a,p,-1))return;drop40(book,p);profile36(p);newTerms31(p,c,g.week);sign26(g,c,p,a.bid,p.seller);event3(book,'signed',c,{pid:p.id,from:p.seller,amount:a.bid,value:price(p)});book.funds[c]-=a.bid;if(!book.imported.includes(p.id))book.imported.push(p.id);book.universe.exports=book.universe.exports?.filter(x=>x.id!==p.id);book.scouts=book.scouts.filter(r=>r.id!==p.id);if(p.id>=1000000&&p.id<2000000&&!book.universe.excluded.includes(p.id-1000000))book.universe.excluded.push(p.id-1000000)
@@ -3781,6 +3832,7 @@ function finishTie(g){
  for(const u of Object.values(g.users)){u.cupRead=false;u.ready=false}
 }
 function startPlayoffs42(g,rows){
+ league513(g,rows)
  book.po42={phase:0,brackets:[1,2,3].map(d=>{
  const n=auto35(d),qual=rows[d].slice(n,n+4).map(t=>t.c)
  return {d,n,qual,results:[]}
@@ -3819,7 +3871,7 @@ function advancePlayoffs42(g){
  po.phase++
  }
  const rows=tables(g)
- book.finals=finals(g,rows);if(g.living5)finish5(g,rows);places26(g,rows);pay27(g,rows)
+ book.finals=finals(g,rows);if(g.living5)finish5(g,rows);places26(g,rows);pay27(g,rows);publish513(g,rows)
  for(const b of po.brackets)book.news.unshift(divName(b.d)+' / '+world[b.results[4].winner]+' go up at Wembley.')
 }
 function played42(po,t){return po.brackets[t.div42-1].results.some(r=>r.leg===t.leg&&r.p[0]===t.p[0])}
@@ -3836,6 +3888,7 @@ function finals(g,rows){
  return {swaps,reports,order35:swaps.some(p=>p.includes(-1))?range(0,92).sort((a,b)=>dest[a]-dest[b]):null}
 }
 function newBoss(g,u,c){
+ delete u.report513
  delete u.note31
  let old=clubs[u.club]
  if(!u.sacked){let m=coach3(u.club);m.jobs.at(-1)?.push(book.year,g.week,'resigned');event3(book,'resigned',u.club);caretaker(u.club)}
@@ -3881,6 +3934,7 @@ function careers(g){
  listings(book,g.week)
 }
 function roll(g){
+ const carry513=before513(g)
  expire56(g,true);for(let c=0;c<92;c++)for(const p of staff31(c)){delete p.out56;delete p.lastLoan56}
  if(g.living5)close5(g)
  for(let c=0;c<92;c++)for(let p of staff31(c))develop5(p,g.db,c,book.reserves[c].includes(p))
@@ -3918,7 +3972,7 @@ function roll(g){
  if(divisionOf(u.club)!==tier35(oldClub,old.year)){u.notice=clubs[u.club]+(u.club<oldClub?' promoted to ':' relegated to ')+divName(divisionOf(u.club));u.board=55}else{u.board=Math.round((u.board+55)/2);u.notice=''}
  }
  for(let k of Object.keys(g))if(!['pair','key','seat','savedAt','living5'].includes(k))delete g[k]
- Object.assign(g,next,{users});for(const [id,t] of Object.entries(db.universe.settle5910||{}))if(t[1]<=marketDay5910(db,0))delete db.universe.settle5910[id];db.schema=3;summer32(db,old,rows);offSeason3(g);intake40(db);contracts31();publish35(g);if(g.living5){g.living5.day=date5(db.year,0)-3;live5(g)};sessions55(g,true);populate56(g);open511(g)
+ Object.assign(g,next,{users});for(const [id,t] of Object.entries(db.universe.settle5910||{}))if(t[1]<=marketDay5910(db,0))delete db.universe.settle5910[id];db.schema=3;summer32(db,old,rows);offSeason3(g);intake40(db);contracts31();publish35(g);if(g.living5){g.living5.day=date5(db.year,0)-3;live5(g)};sessions55(g,true);populate56(g);open511(g);summer513(g,old,carry513)
 }
 function employment(g,u,a){
  if(!u||u.post||g.start!=null||a.week!==g.week||u.ready)return
@@ -4600,6 +4654,7 @@ function sales(g,u,a){
  }
 }
 function bidFor(g,c,p,d,amt,terms=null){
+ if(closed513(g))return false
  if(hold5910(g,p))return false
  let u=manager(g,c)
  if(!u||u.sacked)return false
@@ -4801,28 +4856,114 @@ function battle(rows,c,db){
  if(d<3&&i>=rows.length-(down35(d)))return 'relegation'
  return 'mid-table'
 }
+// Final Saturday. The simulated table itself decides all live positions.
+function names513(a){return a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a.at(-1)}
+function ordinal513(i){return i+([11,12,13].includes(i%100)?'th':['th','st','nd','rd'][i%10]||'th')}
+function raceSummary(rows,d,db,final=true){
+ const name=t=>clubs[t.c??t.i],n=auto35(d),drop=down35(d)
+ let s=name(rows[0])+(final?' have won ':' lead ')+divName(d)+'.'
+ if(d&&n>1)s+=' '+names513(rows.slice(1,n).map(name))+(final?' join them in going up.':' are also in the automatic places.')
+ if(d)s+=' '+names513(rows.slice(n,n+4).map(name))+(final?' will contest the play-offs.':' hold the play-off places.')
+ if(drop)s+=' '+names513(rows.slice(-drop).map(name))+(final?' go down.':' are below the safety line.')
+ return s
+}
+function zone513(t,d){
+ let i=t.indexOf(t.me),n=auto35(d)
+ return i===0?'top':d&&i<n?'automatic':d&&i<n+4?'playoff':i>=t.length-down35(d)?'down':'field'
+}
+function at513(t,d,c){
+ const a=t.slice();a.me=a.find(r=>r.c===c)
+ return zone513(a,d)
+}
+function status513(t,d,c,done){
+ const z=at513(t,d,c),place=ordinal513(t.findIndex(r=>r.c===c)+1)
+ const verdict=done?{top:'are champions',automatic:'have won automatic promotion',playoff:'are through to the play-offs',down:'are relegated',field:'finish '+place}:{top:'lead the division',automatic:'are going up automatically',playoff:'are in the play-off places',down:'are going down',field:'stand '+place}
+ if(done){
+  const f=stand513(t,d,c,book),n=auto35(d),safe=t.length-down35(d)
+  if(d&&f.i===n+4)verdict.field='have missed out on the play-offs'
+  if(down35(d)&&f.i===safe-1)verdict.field='have stayed up'
+  if(f.margin){
+   const k=[1,...(d?[n,n+4]:[]),...(down35(d)?[safe]:[])].find(k=>[k-1,k].includes(f.i)&&t[k-1].pts===t[k].pts)
+   if(f.i===k) return clubs[c]+' '+(k===1?'miss out on the title':k===n?'miss out on automatic promotion':k===safe?'go down':'miss out on the play-offs')+' on '+f.margin+'.'
+   return clubs[c]+' '+verdict[z]+' on '+f.margin+'.'
+  }
+ }
+ return clubs[c]+' '+verdict[z]+'.'
+}
 function openingRace(g,x){
- if(g.week!==(weeks35()-1)||x.briefed)return
+ if(g.week!==weeks35()-1||x.briefed)return
  x.briefed=true
- let rows=divisionRows(g,x.p[0])
- let intro=x.p.map(c=>{
- let t=rows.find(t=>t.c===c),rank=rows.indexOf(t),d=divisionOf(c)
- let cuts=[1,...(d?[auto35(d),auto35(d)+4]:[3,4,5]),...(d===3?[]:[rows.length-(down35(d))])]
- let border=cuts.find(n=>rank<n?t.pts-rows[n].pts<=3:rows[n-1].pts-t.pts<=3)
- let goal=border===1?'the title':!d&&border<=5?'Europe':border===rows.length-down35(d)?'survival':border===auto35(d)?'automatic promotion':'the play-offs'
- return clubs[c]+' '+t.pts+' pts'+(border?' / '+goal+' at stake':' / '+(rank+1)+' in the table')
- })
- x.chat[0]=[hostOf(x),'Final day at '+(x.gate32?.name||ground[x.p[0]])+'. All grounds kick off together.']
- if(issue35(g))x.chat[2]=[tvPanel(g.week,x)[1][0],issue35(g)[3]]
- x.chat[1]=[reporterOf(x),intro.join('. ')+'.']
- x.chat[3]=[tvPanel(g.week,x)[0][0],'As it stands / '+raceSummary(rows,divisionOf(x.p[0]),g.db)]
+ const d=divisionOf(x.p[0]),r=divisionRows(g,x.p[0]),n=auto35(d),down=down35(d)
+ const stakes=c=>{
+  const i=r.findIndex(t=>t.c===c),p=r[i].pts
+  const cut=[[1,'the title'],...(d?[[n,'automatic promotion'],[n+4,'a play-off place']]:[]),...(down?[[r.length-down,'survival']]:[])].find(([k])=>Math.abs(p-r[i<k?k:k-1].pts)<=3)
+  if(!cut)return clubs[c]+' start '+ordinal513(i+1)+' on '+p+' points.'
+  const [k,goal]=cut
+  return clubs[c]+(i<k&&p>r[k].pts?' can make certain of '+goal+' with a win.':i>=k&&r[k-1].pts-p===3?' must win to have any chance of '+goal+'.':' are still in the fight for '+goal+'.')
+ }
+ x.chat[0]=[hostOf(x),'Final Saturday at '+(x.gate32?.name||ground[x.p[0]])+'. One game to go in '+divName(d)+'.']
+ x.chat[1]=[reporterOf(x),x.p.map(stakes).join(' ')]
+ x.chat[2]=[tvPanel(g.week,x)[1][0],clubs[r[0].c]+(r[0].pts-r[1].pts>3?' have already made sure of the title.':' start the day on top. '+clubs[r[1].c]+' are '+(r[1].pts===r[0].pts?'level on points.':(r[0].pts-r[1].pts)+' points back.'))]
+ x.chat[3]=[tvPanel(g.week,x)[0][0],d?clubs[r[n+3].c]+' hold the last play-off place. '+clubs[r[n+4].c]+' are next in line.':clubs[r.at(-down-1).c]+' start just above the relegation places.']
 }
-function raceSummary(rows,d,db){
- let names=a=>a.map(r=>codes[r.c??r.i]).join(' ')
- let n=auto35(d)
- return (d?'TITLE '+names(rows.slice(0,1))+' / UP '+names(rows.slice(0,n))+' / PLAY-OFFS '+names(rows.slice(n,n+4)):'TITLE '+names(rows.slice(0,1))+' / CWC '+(qualify(rows,db)[1].map(i=>codes[i]||world[i]).join(' ')||'TBC')+' / UEFA '+qualify(rows,db)[2].map(c=>codes[c]).join(' '))+(d===3?'':' / DOWN '+names(rows.slice(-down35(d))))
+function whatIf513(t,x,c){
+ const o=x.p.find(i=>i!==c),a=t.map(r=>({...r})),me=a.find(r=>r.c===c),opp=a.find(r=>r.c===o)
+ const score=goals(x),diff=score[x.p.indexOf(c)]-score[x.p.indexOf(o)]
+ me.f++;opp.a++
+ if(diff===0){me.pts+=2;opp.pts--}
+ if(diff===-1){me.pts++;opp.pts-=2}
+ return a.sort((p,q)=>q.pts-p.pts||q.f-q.a-p.f+p.a||q.f-p.f||p.c-q.c)
 }
+function lastRadio513(g,m){
+ const active=Object.values(g.users).filter(u=>!u.sacked)
+ const changed=g.games.filter(y=>y.events.some(e=>e.goal&&e.m===m))
+ if(!changed.length&&m<90&&m!==78&&!g.games.some(y=>y.done))return
+ for(const d of new Set(active.map(u=>divisionOf(u.club)))){
+  const games=g.games.filter(y=>divisionOf(y.p[0])===d),fin=games.length===size35(d)/2&&games.every(y=>y.done)
+  const rows=divisionRows(g,base35(d),g.week,games)
+  const news=changed.filter(y=>games.includes(y)),before=news.length?divisionRows(g,base35(d),g.week,games.map(y=>({...y,events:y.events.filter(e=>e.m<m)}))):rows
+  const swings=rows.filter(r=>at513(before,d,r.c)!==at513(rows,d,r.c))
+  for(const x of games.filter(y=>y.p.some(c=>active.some(u=>u.club===c)))){
+   if(x.raceEnd)continue
+   let mine=x.p.filter(c=>active.some(u=>u.club===c)),say=(desc,label513)=>x.events.push({m,s:0,type:'studio',who:hostOf(x),desc,label513,finale513:true})
+   if(fin){
+    x.raceEnd=raceSummary(rows,d,g.db)
+    const verdicts=mine.map(c=>status513(rows,d,c,true))
+    if(!mine.includes(rows[0].c))verdicts.push(status513(rows,d,rows[0].c,true))
+    say('That’s it in '+divName(d)+'! '+verdicts.join(' '),'RESULTS')
+    continue
+   }
+   let external=news.filter(y=>y!==x),bits=[]
+   for(const c of mine){
+    if(swings.some(t=>t.c===c))bits.push(status513(rows,d,c,false))
+    if(!x.done&&(m===78||news.length)){
+     const z=at513(rows,d,c),a=whatIf513(rows,x,c),b=at513(a,d,c)
+     const want=b==='top'?'put them top':z==='down'?'lift them clear':b==='automatic'?'take them into an automatic place':'put them in the play-offs'
+     const key=c+'/'+z+'/'+b
+     if(z!==b&&key!==x.tip513){bits.push('One more for '+clubs[c]+' would '+want+'.');x.tip513=key}
+     if(z===b)x.tip513=null
+    }
+   }
+   if(x.done&&!x.wait513){
+    x.wait513=true
+    const waiting=games.filter(y=>!y.done)
+    if(waiting.length)say('Full time here. Still playing at '+names513(waiting.slice(0,2).map(y=>y.gate32?.name||ground[y.p[0]]))+'.','FT')
+   }
+   if(!bits.length&&swings.length&&external.length&&(!x.latest513||m-x.latest513>5)){
+    const r=swings.find(r=>external.some(y=>y.p.includes(r.c)))||swings[0]
+    bits.push(status513(rows,d,r.c,false))
+   }
+   if(bits.length){
+    const score=external.slice(0,2).map(y=>clubs[y.p[0]]+' '+goals(y).join('–')+' '+clubs[y.p[1]]).join(', ')
+    say((score?'News from elsewhere. '+score+'. ':'')+['On these scores, ','As things stand, ','At the moment, '][m%3]+(bits[0].startsWith('One more')?'one'+bits.join(' ').slice(3):bits.join(' ')),x.done?'ELSEWHERE':undefined)
+    x.latest513=m
+   }
+  }
+ }
+}
+
 function raceUpdates(g,m){
+ if(g.week===weeks35()-1)return lastRadio513(g,m)
  let goalsNow=g.games.filter(y=>y.events.some(e=>e.m===m&&e.goal))
  if(!goalsNow.length&&!(g.week===(weeks35()-1)&&m>=93))return
  let tiers=new Set(Object.values(g.users).map(u=>divisionOf(u.club)))
@@ -4845,7 +4986,8 @@ function raceUpdates(g,m){
  let prefix=changed.map(y=>ground[y.p[0]]+' '+goals(y).join('-')).join(', ')
  x.events.push({type:'studio',s:0,m,who:hostOf(x),desc:prefix+'! '+(flags510.race&&g.week>=weeks35()-6?'As things stand, ':'')+changes.slice(0,g.week===(weeks35()-1)?8:2).join('. ')+'.'})
  }
- if(g.week===(weeks35()-1)&&g.games.filter(y=>divisionOf(y.p[0])===d).every(y=>y.done)){if(!x.raceEnd){x.raceEnd=raceSummary(rows,d,g.db);x.events.push({type:'studio',s:0,m,who:hostOf(x),desc:'All the results are in. '+x.raceEnd})}}
+
+
  }
  }
 }
@@ -5542,7 +5684,7 @@ function staffNotes55(u){
   const p=all.find(p=>p.id===v.id)
   return p&&!p.med?'<p><b>'+safe5(p.full||p.name)+'</b> &middot; '+safe5(v.body)+'</p>':''
  }).join('')
- return '<section class="notes55"><div class="ends"><h2>Coaching report</h2><small>'+saturdayDate(state.week,u.club)+'</small></div>'+(notes||'<p>A quiet week on the training ground. Nothing further to flag for selection.</p>')+'</section>'
+ return (u.report513?.key===book.order[u.club]?button('report513','Pre-season report')+follow513(u):'')+'<section class="notes55"><div class="ends"><h2>Coaching report</h2><small>'+saturdayDate(state.week,u.club)+'</small></div>'+(notes||'<p>A quiet week on the training ground. Nothing further to flag for selection.</p>')+'</section>'
 }
 
 
@@ -5889,6 +6031,7 @@ function enquiries593(g,list){
 }
 
 function market3(g){
+ if(closed513(g))return false
  let db=g.db,w=db.universe,day=windowWeek(db,g.week)
  let pool=[],listed593=[]
  db.clubs.forEach((list,c)=>{
@@ -5911,7 +6054,7 @@ function market3(g){
  for(let d of shuffle(range(0,92))){
  if(manager(g,d)||!coach3(d))continue
  let b=board3(d),a=coach3(d).a
- if(Math.random()>(g.week<=4?.25:.045)+(b.conf<40?.055:0)+a.ambition*.00032)continue
+ if(Math.random()>(g.week<=4?.25:.045)+(b.conf<40?.055:0)+a.ambition*.00032+(left513(g)<=10&&core3.some((n,k)=>roster(d).filter(p=>p.role===k&&!p.med).length<=n)?.08:0))continue
  let budget=db.funds[d]*(.96-a.finance*.003),at=core3.map((n,k)=>roster(d).filter(p=>p.role===k).sort((x,y)=>y.ability-x.ability)[n-1])
  let bestOffer
  for(let r of pool){
@@ -5976,6 +6119,7 @@ function backfill3(g,c){
  })
 }
 function foreign3(g){
+ if(closed513(g))return false
  let db=g.db,w=db.universe,ab=w.exports??=[]
  // An offer is optional. Overseas clubs don't debit an English club's account.
  for(let u of Object.values(g.users)){
@@ -6014,6 +6158,7 @@ function foreign3(g){
  }
 }
 function export3(g,u,p,item){
+ if(closed513(g))return false
  let c=u.club,db=g.db
  if(!p||hold5910(g,p)||p.loan56||p.med||p.last26||!saleCover31(c,p))return false
  clear56(p); db.funds[c]+=item.amount
@@ -6156,6 +6301,7 @@ function negotiate31(g,u,a){
  u.note31=p.name+(insult?' feels undervalued. ':' counters. ')+'&pound;'+counter.pay.toLocaleString('en-GB')+' a week for '+counter.years+' year'+(counter.years===1?'':'s')+'.'
 }
 function signFree31(g,c,p){
+ if(closed513(g))return false
  register39(g.db,p,c)
  let u=manager(g,c),list=roster(c)
  book.universe.free31=book.universe.free31.filter(r=>r.id!==p.id)
@@ -6168,6 +6314,7 @@ function signFree31(g,c,p){
  book.news.unshift(news);book.deals.unshift(news)
 }
 function scanFree31(g){
+ if(closed513(g))return false
  let w=book.universe
  if(!w.free31.length)return
  for(let c of shuffle(range(0,92))){
@@ -12292,6 +12439,7 @@ function briefing5(g,u,cup=false){
  question58(g,u,base)
  interview582(u,base,fixtureRow,seed);conference510(g,u,r,f,base,cup,seed);farewellQuestion511(g,f,base);familiar582(g,u,base,f.id)
  for(const k of ['first','second'])base[k]=phrase5(r,f,base[k],seed+k)
+ briefing513(g,u,base,cup)
  base.source=f.id
  base.voice511=true
  guard510('press opening',()=>Room511.speak(g,u,r,f,base.first,1))
@@ -14238,10 +14386,10 @@ function record58(p,db=book){
 function total58(p){const r=record58(p);return r.base+r.played}
 function cap58(p,short=false){
  const r=record58(p),v=r.base+r.played
- if(!v&&r.mode==='unknown')return short?'—':p.capped?'Capped · total unknown':'Caps unknown'
+ if(!v&&r.mode==='unknown'&&!p.olympic513)return short?'—':p.capped?'Capped · total unknown':'Caps unknown'
  if(short)return (r.mode==='est'?'≈':'')+v+(r.mode==='unknown'?'+':'')
- const label=v+' cap'+(v===1?'':'s')
- return (r.mode==='unknown'?label+' recorded':r.mode==='est'?label+' (est.)':v?label:'Uncapped')+(r.year===book.year&&r.season?' · '+r.season+' this season':'')
+ const label=v+' cap'+(v===1?'':'s')+(r.cupGoals513?' · '+count513(r.cupGoals513,'summer tournament goal'):'')
+ return (r.mode==='unknown'?label+' recorded':r.mode==='est'?label+' (est.)':v?label:'Uncapped')+(r.year===book.year&&r.season?' · '+r.season+' this season':'')+(p.olympic513?' · Olympic appearances '+p.olympic513:'')
 }
 function heat58(a){return a.heat>=6?'Under pressure':a.heat>=3?'Facing questions':a.form.endsWith('WWW')?'Flying high':!a.form?'New campaign':'Settled'}
 function review58(db,n,other,score,day,recover=false){
@@ -14623,7 +14771,7 @@ function submit56(form){
  send(agree?'agree56':'terms56',+a.player,{key:+a.key,n,pct,from:+a.from})
 }
 function loanPage56(u){
- const c=u.club,w=state.week,L=loans56(),tab=scout<0?0:scout,locked=u.ready||w>=weeks35()
+ const c=u.club,w=state.week,L=loans56(),tab=scout<0?0:scout,locked=u.ready||closed513(state)
  const offers=L.offers.filter(o=>o.to===c||o.from===c)
  const own=staff31(c),active=L.active.filter(x=>x.to===c||x.from===c)
  const open=offers.filter(o=>o.reply===c).map(o=>{
@@ -14890,7 +15038,7 @@ function extraNav(opponent=null){
  const group=(name,items)=>'<div class="group561"><div class="label561">'+name+'</div>'+items+'</div>'
  const home=opponent!=null?button('club','Opposition',opponent):button('','Back to club').replace('<button ','<button class="home562" ')
  return '<nav class="nav561" aria-label="Football menu">'+
- group('Club',home+button('fixtures541','Fixtures &amp; Results',c)+button('paper33','The Back Pages')+'<button onclick="openReserves()">Reserves</button>'+button('contracts31','Contracts')+button('money','Budget'))+
+ group('Club',home+button('fixtures541','Fixtures &amp; Results',c)+button('paper33','The Back Pages')+(state.me.report513?.key===book.order[c]?button('report513','Pre-season report'):'')+'<button onclick="openReserves()">Reserves</button>'+button('contracts31','Contracts')+button('money','Budget'))+
  group('Transfers',button('market','Transfers')+entrance56(c)+button('sell','Sell players')+button('find','Player search')+button('scouting41','Scout reports'+(desk41(c)?.unread?' • NEW':''))+button('free31','Free agents'))+
  group('Competitions',button('leagues','Divisions',divisionOf(c))+button('stats','League stats')+button('gold','Top scorers',divisionOf(c))+button('cups','Cups')+button('clubs40','Europe')+button('england','International'))+'</nav>'
 }
@@ -14960,7 +15108,7 @@ function seasonEnd(u){
  let f=book.finals
  if(!f)return ''
  let swap=f.swaps.find(x=>x.includes(u.club))
- return playoffPaper42()+front35()+warning31(u.club,true)+button('career26','Managerial record')+farewell26(u)+payment27(book.awards27[book.order[u.club]],true)+'<section><h2>Season complete / '+seasonName(book.year)+'</h2><p>'+raceSummary(chart(0),0,book)+'</p>'+[...book.cups,...book.europe].map(k=>'<p>'+k.title+' &middot; '+world[k.winner]+'</p>').join('')+(swap?'<p>'+(swap[0]===u.club?'Relegated':'Promoted')+' / You stay with '+clubs[u.club]+' in '+rules35(book.year+1).league.names[divisionOf(u.club)+(swap[0]===u.club?1:-1)]+'.</p>':'')+'<button class=go '+(u.nextSeason?'disabled':'')+' onclick="send(&quot;nextSeason&quot;)">'+(u.nextSeason?'Waiting for other managers':'Start '+seasonName(book.year+1))+'</button>'+moves(f.reports)+'</section>'
+ return links513()+playoffPaper42()+front35()+warning31(u.club,true)+button('career26','Managerial record')+farewell26(u)+payment27(book.awards27[book.order[u.club]],true)+'<section><h2>Season complete / '+seasonName(book.year)+'</h2><p>'+raceSummary(chart(0),0,book)+'</p>'+[...book.cups,...book.europe].map(k=>'<p>'+k.title+' &middot; '+world[k.winner]+'</p>').join('')+(swap?'<p>'+(swap[0]===u.club?'Relegated':'Promoted')+' / You stay with '+clubs[u.club]+' in '+rules35(book.year+1).league.names[divisionOf(u.club)+(swap[0]===u.club?1:-1)]+'.</p>':'')+'<button class=go '+(u.nextSeason?'disabled':'')+' onclick="send(&quot;nextSeason&quot;)">'+(u.nextSeason?'Waiting for other managers':'Start '+seasonName(book.year+1))+'</button>'+moves(f.reports)+'</section>'
 }
 function moves(reports,year=book.year){
  return reports.map((x,i)=>'<details><summary>'+rules35(year).league.names[i+1]+' &middot; '+x.up.join(', ')+' up</summary><p>Relegated / '+x.down.join(', ')+'</p>'+x.matches.map(s=>'<p>'+s+'</p>').join('')+'</details>').join('')
@@ -14973,7 +15121,7 @@ function liveBoard(rows){
 }
 function yearHeader(){
  if(typeof window==='undefined')return
- document.querySelector('header small').innerHTML=seasonName(book.year)+(book.demo35?' / RULES DEMO':'')+'<br>V 5.12'
+ document.querySelector('header small').innerHTML=seasonName(book.year)+(book.demo35?' / RULES DEMO':'')+'<br>V 5.13'
 }
 
 let upID=null,downID=null
@@ -15043,7 +15191,7 @@ function reservePanel(u){
 function bidPanel(u,p,s){
  let t=negotiations(book,u.club,p,s,state.week),funds=book.funds[u.club],owner=s<0?p.seller:world[s]
  let locked=t.until>windowWeek(book,state.week)
- let blocked=hold5910(state,p)|| (locked?'Talks closed. '+owner+' will not negotiate until '+((t.until-windowWeek(book,0))%weeks35()===0?'the new season':'week '+((t.until-windowWeek(book,0))%weeks35()+1))+'.':p.med?'Unavailable through injury.':u.ready||state.week===weeks35()?'Transfer desk closed.':s>=0&&!offer(state,s,p,u.club,0)?hold31(p,s)&&!manager(state,s)?owner+' insist he is not for sale at any price this season.':!willing3(p,s,u.club)?'The player is not interested in this move.':'Club or player unavailable this week.':'')
+ let blocked=closed513(state)?'Transfer deadline passed.':hold5910(state,p)|| (locked?'Talks closed. '+owner+' will not negotiate until '+((t.until-windowWeek(book,0))%weeks35()===0?'the new season':'week '+((t.until-windowWeek(book,0))%weeks35()+1))+'.':p.med?'Unavailable through injury.':u.ready||state.week===weeks35()?'Transfer desk closed.':s>=0&&!offer(state,s,p,u.club,0)?hold31(p,s)&&!manager(state,s)?owner+' insist he is not for sale at any price this season.':!willing3(p,s,u.club)?'The player is not interested in this move.':'Club or player unavailable this week.':'')
  let amount=Math.min(funds,t.last?t.floor||Math.max(t.last+1,Math.ceil(t.last*1.15)):fee(p))
  let note=t.reply?'<p class=bidreply>'+owner+' rejected '+cash(t.last)+'. '+t.reply+'</p>':''
  return '<section class=parley><div class=ends><h2>'+p.full+' / '+owner+'</h2>'+playerLink41(p,'Profile')+(!p.loan56&&!p.listed&&!p.generated&&!p.med&&!p.last26&&(s>=0||p.eClub!=null)?approach595(p):'')+'<button onclick="decision=null;draw()">Close</button></div><p>Value <b>'+cash(price(p))+'</b> &middot; Available <b>'+cash(funds)+'</b> &middot; '+(p.pay31?years31(p)+' &middot; ':'')+'New pay '+pounds31(signingPay581(p,u.club))+'/wk for '+Math.max(2,term31(p))+' yrs &middot; Refusals <b>'+t.count+'/4</b></p>'+(friend56(p,u.club)?'<p class=bidreply>He’d welcome a permanent return after his loan spell.</p>':'')+note+(blocked?'<b>'+blocked+'</b>':'<small>'+sellerTerms(p,s).clue+'</small><form onsubmit="placeBid(event)"><label>Offer in &pound; thousands <input id=amount type=number step=1 min=1 max='+funds+' required value='+amount+' oninput="showAmount()"></label><button type=button onclick="adjust(-25)">-25k</button><button type=button onclick="adjust(25)">+25k</button><button type=button onclick="adjust(100)">+100k</button><button class=go type=submit>Bid <span id=bidTotal>'+cash(amount)+'</span></button></form><small>Accepted offers complete immediately. Four refusals close talks for this week and next.</small>')+'</section>'
@@ -15292,6 +15440,7 @@ function headlines42(){
 }
 
 function specialScreen(){
+ if(special513())return true
  if(net&&state.shoot54){
  const z=state.shoot54
  if(z.s>=0&&state.games[z.i].p[z.s]!==state.me.club||z.s<0&&!net.host){app.innerHTML='<section><h2>Penalty shoot-out</h2>'+scoreboard(state.games[z.i],state.minute)+(z.s>=0?'Waiting for '+clubs[state.games[z.i].p[z.s]]+' to select takers…':pensScreen54().replace(/<button[\s\S]*?<\/button>/gi,''))+'</section>';return true}
@@ -15320,6 +15469,7 @@ function specialScreen(){
  }
 }
 function markTables(){
+ if(typeof document!=='undefined'&&document.querySelector('.annual513'))return
  if(typeof window==='undefined'||!state||!state.db||!document.querySelectorAll)return
  if(document.querySelector('#club31[open][data-live=true]')&&(state.half||state.pause!=null||state.minute==null))close31()
  for(let el of document.querySelectorAll('[data-club31]'))if(!el.closest('a,button')&&!el.querySelector('a'))el.innerHTML=link31(+el.dataset.club31,el.innerHTML)
@@ -15340,7 +15490,7 @@ function markTables(){
  rr[i].cells[0].style.borderLeft='3px solid '+col
  if(group[i+1]!==v)rr[i].style.boxShadow='inset 0 -2px '+col
  })
- table.insertAdjacentHTML('afterend','<small>'+(d?'Gold title / Blue up / Lilac play-offs':'Provisional / Gold CL / Blue UEFA / Lilac Cup Winners Cup')+(d===3?'':' / Red down')+'</small>'+(state.week>=(weeks35()-1)?'<p>'+raceSummary(rows,d,book)+'</p>':''))
+ table.insertAdjacentHTML('afterend','<small>'+(d?'Gold title / Blue up / Lilac play-offs':'Provisional / Gold CL / Blue UEFA / Lilac Cup Winners Cup')+(d===3?'':' / Red down')+'</small>'+(state.week>=(weeks35()-1)?'<p>'+raceSummary(rows,d,book,state.week>=weeks35())+'</p>':''))
  }
 }
 
@@ -15981,7 +16131,7 @@ function paper33(u){
  }
  let date=week?saturdayDate(week-1,c):season+' &middot; Season preview'
  if(press54(c))date=date54(Math.max(...book.press54.items.flatMap(a=>a.results.map(r=>r.day54||0))))+' · Cup edition'
- return '<div class=paperNav34>'+button('archive','Monthly awards &amp; archive')+'</div><div class=paper33 id=mast511 tabindex="-1"><div class=folio33><span>Football weekly &nbsp; / &nbsp; '+season+'</span><span>'+date+'</span></div><div class=mast33>The Back Pages</div>'+paper5()+playoffPaper42()+(book.calendar54?'':headlines42())+headlines41()+front35()+'<div class=band33><span>'+(week===weeks35()?'Final edition':week?'Issue '+String(week).padStart(2,'0'):'Kick-off special')+'</span><a href="#local33">Local news &darr;</a></div><div class=spread33><div class=national33>'+paper58(c,week,story)+groundsPress57(c,story)+(press54(c)||national)+fare511+'<div class=rubric33>Across the divisions</div>'+regional+'</div><aside id=local33><div class=rubric33>Local news &nbsp; / &nbsp; '+name+'</div><div class=localTitle33>'+localTitle+'</div>'+run511+localPaper58(c,week,story)+story(groundStory57(c),'Around the grounds')+(press54(c,true)||local)+paperAwards34(c)+'</aside></div><div class=rubric33>Late editions</div><div class=briefs33>'+extras.map(x=>story(x)).join('')+'</div><div class=foot34>Saturday at Three &middot; Reports from your save. Computer managers&rsquo; interviews are fictional.</div><button type=button class=top511 onclick="this.closest(&quot;.paper33&quot;).focus({preventScroll:true});this.closest(&quot;.paper33&quot;).scrollIntoView({block:&quot;start&quot;})">Jump to top &uarr;</button></div>'
+ return links513()+paperNote513(u)+'<div class=paperNav34>'+button('archive','Monthly awards &amp; archive')+'</div><div class=paper33 id=mast511 tabindex="-1"><div class=folio33><span>Football weekly &nbsp; / &nbsp; '+season+'</span><span>'+date+'</span></div><div class=mast33>The Back Pages</div>'+paper5()+playoffPaper42()+(book.calendar54?'':headlines42())+headlines41()+front35()+'<div class=band33><span>'+(week===weeks35()?'Final edition':week?'Issue '+String(week).padStart(2,'0'):'Kick-off special')+'</span><a href="#local33">Local news &darr;</a></div><div class=spread33><div class=national33>'+paper58(c,week,story)+groundsPress57(c,story)+(press54(c)||national)+fare511+'<div class=rubric33>Across the divisions</div>'+regional+'</div><aside id=local33><div class=rubric33>Local news &nbsp; / &nbsp; '+name+'</div><div class=localTitle33>'+localTitle+'</div>'+run511+localPaper58(c,week,story)+story(groundStory57(c),'Around the grounds')+(press54(c,true)||local)+paperAwards34(c)+'</aside></div><div class=rubric33>Late editions</div><div class=briefs33>'+extras.map(x=>story(x)).join('')+'</div><div class=foot34>Saturday at Three &middot; Reports from your save. Computer managers&rsquo; interviews are fictional.</div><button type=button class=top511 onclick="this.closest(&quot;.paper33&quot;).focus({preventScroll:true});this.closest(&quot;.paper33&quot;).scrollIntoView({block:&quot;start&quot;})">Jump to top &uarr;</button></div>'
 }
 
 // The cuttings remember the permanent club number, even after a promotion.
@@ -16161,12 +16311,12 @@ function playerLink41(p,label){
 }
 function offerLink41(p,u){
  const buy=saleLink595(p,u)
- if(!p||p.c===u.club||p.med||p.last26||p.generated||p.loan56||p.listed||p.free31||p.c==null&&p.eClub==null||u.ready||state.week>=weeks35())return buy
+ if(closed513(state)||!p||p.c===u.club||p.med||p.last26||p.generated||p.loan56||p.listed||p.free31||p.c==null&&p.eClub==null||u.ready||state.week>=weeks35())return buy
  return buy+approach595(p)
 }
 function saleLink595(p,u){
  if(hold5910(state,p)&&!p.loan56)return '<small>'+hold5910(state,p)+'</small>'
- if(!p||p.loan56||p.c===u.club||u.ready||state.week>=weeks35())return ''
+ if(!p||p.loan56||p.c===u.club||u.ready||closed513(state))return ''
  if(p.med||p.last26||p.reserve&&book.reserves[p.c].length<=11)return '<small>'+(p.reserve?'Now in reserves':p.med?'Unavailable':'Retiring')+'</small>'
  if(p.free31)return button('free31','Free agents',p.id)
  if(p.c==null)return '<button onclick="view=&quot;euro&quot;;search3=&quot;&quot;;offer40('+p.id+')">Approach</button>'
@@ -17100,7 +17250,7 @@ const offline=true,app=document.querySelector('#app')
 let id=localStorage.manager ||= Array.from(crypto.getRandomValues(new Uint8Array(16)),b=>b.toString(16).padStart(2,'0')).join('')
 let force3=false;let code=location.search.slice(1).toUpperCase(),plan=null,state,busy=false
 function home(){
- document.querySelector('header small').textContent='V 5.12'
+ document.querySelector('header small').textContent='V 5.13'
  app.innerHTML=setup3() + '<div class=hero><div>92 CLUBS &nbsp; / &nbsp; FOUR DIVISIONS<br><b>SATURDAY AT THREE</b></div></div><div class=grid><section><h2>Start a season</h2>Take a dugout. The computer manages every vacant club.<button class=go onclick="send(\'create\')">'+(offline?'PLAY SOLO':'CREATE ROOM')+'</button></section><section><h2>'+(offline?'Local game':'Join friends')+'</h2><div id="library594">'+library3()+'</div><div id="note594" role="status"></div></section></div>'+(offline?couchStart()+onlineMenu():'')
 }
 async function send(op,club,bid,who){
@@ -17124,7 +17274,7 @@ async function send(op,club,bid,who){
  finally{busy=false}
 }
 function result(x){return clubTag(x.p[0],true,x.p[0])+' <b>'+goals(x).join(' - ')+'</b> '+clubTag(x.p[1],true,x.p[0])}
-function draw(){if(state?.minute!=null||state?.me?.post||state?.cupReport)plan=null;try{renderGame()}finally{markTables()}} function renderGame(){book=state.db;bindLeague(book);yearHeader();banner();
+function draw(){if(state?.minute!=null||state?.me?.post||state?.cupReport)plan=null;try{renderGame()}finally{markTables();enhance513()}} function renderGame(){book=state.db;bindLeague(book);yearHeader();banner();
  let {me,users,history,week,minute,games}=state,live=minute!==null,end=week===weeks35()
  let rows=chart(me?.club??0)
  let left='',head='<p class=line><small>'+(net?'ONLINE':offline?(localPair?'CO-OP':'SOLO'):'ROOM &nbsp; <b>'+code+'</b>')+'</small> '+(end?'FULL TIME':saturdayDate(week,me?.club??0))+'</p>'
@@ -17482,7 +17632,7 @@ async function guest596(){
    net.shared=await unzip(un64(shared.body));net.base=r.baseId
   }
   if(!packet||!packet.state||!Array.isArray(packet.members))throw Error('Invalid match update')
-  const v={...net.shared,...packet.state}
+  const v={...net.shared,...packet.state};if(v.copy513)(net.read513??={})[v.copy513.year]=v.copy513
   game={db:v.db,start:v.minute==null?null:1,speed:packet.speed,interactive54:true,users:{[playerKey(net.index)]:v.me},key:playerKey(net.index),week:v.week}
   net.seq=Math.max(net.seq,packet.ack,net.ownCommand?.seq||0)
   net.sending=packet.ack<net.seq?net.seq:0
@@ -17502,7 +17652,7 @@ async function guest596(){
   }
  }
 }
-const allowed597=new Set('engine599 join pref3 clear3 use3 reset clear pick rotate swap23 auto23 name57 list56 terms56 agree56 pass56 free31 renew31 release31 commission41 cancel41 read41 forget41 captain spot accept decline ask train buy list strategy cupBack ready kick shape25 talk continue switch pause cancel sub press q2 q3 back break nextSeason stay job import pick54 auto54 order54 kick54 carry596'.split(' '))
+const allowed597=new Set('dismiss513 read513 engine599 join pref3 clear3 use3 reset clear pick rotate swap23 auto23 name57 list56 terms56 agree56 pass56 free31 renew31 release31 commission41 cancel41 read41 forget41 captain spot accept decline ask train buy list strategy cupBack ready kick shape25 talk continue switch pause cancel sub press q2 q3 back break nextSeason stay job import pick54 auto54 order54 kick54 carry596'.split(' '))
 function act596(p,a,now){
  const k=playerKey(p.seat),u=game.users[k];book=game.db;bindLeague(book)
  if(!a||typeof a.op!=='string'||!allowed597.has(a.op)||JSON.stringify(a).length>4096||JSON.stringify(a).match(/[<>]|__proto__|constructor/))throw Error('Invalid decision')
@@ -17520,6 +17670,10 @@ function act596(p,a,now){
   return
  }
  if(a.op==='carry596'){const m=game.db.universe.people[u.identity];if(m?.state==='announced')m.state='active';return}
+ if(a.op==='read513'){
+ if(Number.isInteger(a.club)&&game.editions513?.[a.club]) (net.requests513??={})[p.seat]=a.club
+ return
+ }
  play(game,k,a,now)
 }
 async function host596(r){
@@ -17570,7 +17724,7 @@ async function host596(r){
  for(const p of members.slice(1)){
   const me=game.users[playerKey(p.seat)]
   const {db,history,...v}=main
-  v.me=me;v.final=me?.post===1?game.final:null
+  v.me=me;const edition=net.requests513?.[p.seat];if(edition!=null){v.copy513=game.editions513?.[edition];delete net.requests513[p.seat]}v.final=me?.post===1?game.final:null
   const ack=net.ack[p.seat]||0,error=net.errors[p.seat]||''
   const {frame,anchor}=await frame597({ack,error,members,state:v,speed:game.speed},p.seat,rev,baseId)
   changes['frames/'+p.seat]=frame
@@ -21383,6 +21537,604 @@ function intake511(db,old,users){
   db.alumni26.push(a)
   db.news.unshift(a.name+(a.path==='Studio'?' joins the Saturday at Three studio.':' is looking for a first job in the lower divisions.'))
  }
+}
+
+// One registration period. Dates are UTC days, using the actual league calendar.
+function deadline513(y){
+ const march=Date.UTC(y+1,2,1)
+ return march/86400000+21+(11-new Date(march).getUTCDay())%7
+}
+function left513(g){
+ const b=g.db
+ return deadline513(b.year)-Math.max(b.days541?.[0]?.[g.week]??date5(b.year,g.week),g.living5?.day||0)
+}
+function closed513(g){return !!g.db.closed513||g.week>=weeks35()||left513(g)<0}
+function close513(g){
+ if(!closed513(g))return false
+ if(!g.db.closed513){
+  g.db.closed513=true;g.db.talks={};loans56().offers=[]
+  for(const u of Object.values(g.users)){u.bids=[];delete u.receipt;delete u.saleNote}
+  g.db.news.unshift('Transfer deadline passed. The market reopens on the first day of next season.')
+ }
+ return true
+}
+function init513(g){
+ const db=g.db
+ if(g.notes513?.year===db.year)return
+ g.notes513={year:db.year,start:g.week,targets:db.order.map((k,c)=>g.week?null:board3(c)?.target??null),managers:{},moves:[],last:db.universe.seq,clubs:{}}
+ g.editions513??={}
+ db.index513??=[]
+}
+function observe513(g){
+ const db=g.db,n=g.notes513
+ if(!n||n.year!==db.year)return
+ if(n.week!==g.week||n.stamp!==db.universe.seq){
+  n.stamp=db.universe.seq
+  for(let c=0;c<92;c++){
+   const m=coach3(c),a=n.managers[db.order[c]]??=[]
+   if(m&&m.id!==a.at(-1)?.[1])a.push([g.week,m.id,m.name])
+  }
+  n.week=g.week
+ }
+ for(const u of Object.values(g.users))if(!u.sacked)n.clubs[db.order[u.club]]=1
+ if(n.last!==db.universe.seq){
+  for(const z of db.universe.log)if(z.i>n.last&&z.y===db.year&&z.k==='signed')n.moves.push([z.w,z.c,z.pid,z.amount,z.from])
+  n.last=db.universe.seq
+ }
+}
+function briefing513(g,u,base,cup){
+ if(cup||!base.second||base.second.recall||base.second.target||base.second.international58||base.second.bound510||u.sacked)return
+ const left=left513(g),prior=g.db.index513?.find(a=>a.year===g.db.year-1)?.clubs.find(a=>a[0]===g.db.order[u.club])
+ let question,answers
+ if(left>=0&&left<=12&&u.deadline513!==g.db.year){
+  u.deadline513=g.db.year
+  question='The deadline is '+(left===0?'today':'on '+date54(deadline513(g.db.year)))+'. Are you looking for one last signing?'
+  answers=['I’d back the lads we’ve got to see the job through.','Only if somebody comes along who improves the side.','We could use a bit of cover. We’ll see what we can do.']
+ }else if(g.week===2&&prior){
+  question=clubs[u.club]+' finished '+ordinal513(prior[2])+' in '+rules35(g.db.year-1).league.names[prior[3]]+' last season. Does that change what you expect this year?'
+  answers=['Every side starts from scratch in August.','That’s the standard we have to measure ourselves against.','I’ll judge this team on what they do from here.']
+ }else return
+ base.second={question,options:answers.map((v,i)=>[v,0,0,['support','focus','challenge'][i]]),id:left<=12?'deadline513':'recall513',desk:'The Back Pages',old582:true,story513:true}
+}
+function count513(n,label){return n+' '+label+(n===1?'':'s')}
+
+// Reconstruct the trajectory from the saved rounds. No second table is saved each week.
+function journey513(g,d){
+ const db=g.db, rounds=d?db.rounds[d-1]:g.history, base=base35(d)
+ const t=range(base,size35(d)).map(c=>({c,w:0,d:0,l:0,f:0,a:0,pts:0,form:''}))
+ const tracks=Object.fromEntries(t.map(r=>[r.c,[]]))
+ for(const [j,round] of rounds.entries()){
+  for(const x of round)if(divisionOf(x.p[0])===d){
+   const s=x.score||goals(x)
+   for(let i=0;i<2;i++)credit(t[x.p[i]-base],s[i],s[1-i])
+  }
+  const a=t.slice().sort((a,b)=>b.pts-a.pts||b.f-b.a-a.f+a.a||b.f-a.f)
+  a.forEach((r,i)=>tracks[r.c].push({pos:i+1,points:r.pts,form:r.form.at(-1),day:db.days541?.[d]?.[j],gap:r.pts-a[1].pts}))
+ }
+ return tracks
+}
+function league513(g,rows){
+ const db=g.db
+ if(db.lastDay513)return
+ const flash=[]
+ rows.forEach((a,d)=>{
+  const fixtures=(d?db.rounds[d-1]:g.history).at(-1)?.filter(x=>divisionOf(x.p[0])===d)||[]
+  const scores=fixtures.map(x=>({p:x.p,score:[0,0]})),changes=[]
+  const events=fixtures.flatMap((x,j)=>(x.goals||x.events?.filter(e=>e.goal).map(e=>[e.s,e.player,e.scorerId,e.m])||[]).map(([side,name,id,m])=>({side,name,id,m,j}))).sort((x,y)=>x.m-y.m)
+  const table=()=>divisionRows(g,base35(d),weeks35()-1,scores)
+  let prior=table()
+  for(const e of events){
+   const x=scores[e.j];x.score[e.side]++
+   const after=table(),club=x.p[e.side]
+   for(const r of after){
+    const old=at513(prior,d,r.c),now=at513(after,d,r.c)
+    if(old===now||now!==at513(a,d,r.c))continue
+    const gain=now==='top'?'top of the table':now==='automatic'?'into the automatic places':now==='playoff'?'into the play-off places':now==='down'?'below the safety line':old==='down'?'out of the relegation places':'out of the promotion places'
+    const forTeam=club===r.c
+    changes.push({c:r.c,id:e.id,m:e.m,weight:e.m+(forTeam?6:0)+(now==='top'?10:0),text:'In the '+ordinal513(e.m)+' minute, '+(e.name?e.name+' scored for ':'a goal went in for ')+clubs[club]+' against '+clubs[x.p[1-e.side]]+'. That put '+clubs[r.c]+' '+gain+' on the live table.'})
+   }
+   prior=after
+  }
+  const good=changes.sort((a,b)=>b.weight-a.weight).filter((r,i,l)=>l.findIndex(q=>q.m===r.m&&q.id===r.id)===i).slice(0,2)
+  flash.push({name:divName(d),summary:raceSummary(a,d,db),good})
+ })
+ db.lastDay513={year:db.year,flash}
+}
+function stand513(a,d,c,db){
+ const i=a.findIndex(t=>t.c===c),r=a[i],n=auto35(d),drop=down35(d),po=db.po42?.brackets.find(x=>x.d===d)
+ const winner=po?.results[4]?.winner,up=!!d&&(i<n||winner===c),down=i>=a.length-drop
+ const tie=[1,...(d?[n,n+4]:[]),...(drop?[a.length-drop]:[])].find(k=>[k-1,k].includes(i)&&a[k-1].pts===a[k].pts)
+ const margin=tie?(a[tie-1].f-a[tie-1].a!==a[tie].f-a[tie].a?'goal difference':a[tie-1].f!==a[tie].f?'goals scored':''):null
+ const verdict=i===0?'Champions':down?'Relegated':up?winner===c?'Promoted at Wembley':'Promoted automatically':d&&i<n+4?'Beaten in the play-offs':d&&i===n+4?'Just outside the play-offs':drop&&i===a.length-drop-1?'Last safe place':''
+ return {i,r,up,down,verdict,margin,winner}
+}
+function press513(g,rows){
+ const b=g.db,n=g.notes513,titleRaces=[],playoffs=[],clubsOut=[],people=[],byId=new Map()
+ for(const p of b.clubs.concat(b.reserves).flat().concat(b.universe.free31||[],b.universe.exports||[]))byId.set(p.id,p)
+ const ids=new Map(b.order.map((key,c)=>[data35.clubs[key]?.name,c]))
+ for(const [id,ledger] of Object.entries(b.ledger39||{})){
+  const p=byId.get(+id),spells=new Map()
+  if(!p)continue
+  for(const [y,club,apps,goals] of ledger)if(y===b.year&&ids.has(club)&&apps>0){
+   const c=ids.get(club),s=spells.get(c)||[0,0];s[0]+=apps;s[1]+=goals;spells.set(c,s)
+  }
+  for(const [c,[apps,goals]] of spells){
+   const avg=spells.size===1&&p.apps===apps?p.ratings/apps:null
+   const val=(avg==null?0:(avg-6)*6)+Math.min(apps,40)*.3+goals*[1.8,1.4,.95,.65][p.role]
+   const move=n.moves.find(t=>t[2]===p.id&&t[1]===b.order[c])
+   const prior=Math.max(0,(p.careerApps36??Infinity)-(p.apps||0))
+   people.push({c,id:p.id,name:p.full||p.name,age:p.age,role:p.role,apps,goals,avg,move,val,prior})
+  }
+ }
+ const ranked=people.filter(p=>p.apps>=12).sort((a,b)=>b.val-a.val)
+ const line=p=>p.name+' ('+clubs[p.c]+') · '+roles[p.role]+' · '+p.apps+' games, '+count513(p.goals,'goal')+(p.avg?' · '+p.avg.toFixed(2)+' average':'')
+ const stats=p=>p.name+' made '+p.apps+' league appearances for '+clubs[p.c]+(p.goals?', scoring '+p.goals+(p.goals===1?' goal':' goals'):'')+'.'
+ rows.forEach((a,d)=>{
+  const tracks=journey513(g,d),nAuto=auto35(d),safe=a.length-down35(d)
+  const champ=a[0],path=tracks[champ.c],halfway=Math.floor(path.length/2)-1
+  const leader=a.find(r=>tracks[r.c][halfway].pos===1),mid=tracks[leader.c][halfway]
+  const behind=mid.points-path[halfway].points,champName=clubs[champ.c],second=clubs[a[1].c]
+  const lastChange=path.findLastIndex(r=>r.pos!==1)+1
+  const margin=champ.pts-a[1].pts,decider=stand513(a,d,champ.c,b).margin
+  const run=lastChange===path.length-1?'They took top spot on the final Saturday.':lastChange===0?'They led after every round.':lastChange>halfway?'They went top for good with '+count513(path.length-lastChange-1,'game')+' left.':'They never surrendered the lead in the second half of the season.'
+  const chase=leader===champ?champName+' led at halfway'+(mid.gap?' by '+count513(mid.gap,'point'):' on level points with the side in second')+'.':clubs[leader.c]+' led at halfway. '+champName+' were '+ordinal513(path[halfway].pos)+(behind?', '+count513(behind,'point')+' behind':', level on points')+'.'
+  titleRaces.push(divName(d)+' · '+chase+' '+run+' '+(margin?'The final margin over '+second+' was '+count513(margin,'point')+'.':decider?'Only '+decider+' separated them from '+second+'.':'They finished level on points with '+second+'.'))
+  const final=b.po42?.brackets.find(z=>z.d===d)?.results?.[4]
+  if(final?.winner!=null){
+   const side=final.p.indexOf(final.winner),rival=final.p[1-side],score=final.score
+   playoffs.push(divName(d)+' · '+clubs[final.winner]+' beat '+clubs[rival]+(score&&score[0]!==score[1]?' '+score[side]+'–'+score[1-side]:score?' on penalties after a '+score.join('–')+' draw':'')+' to win promotion.')
+  }
+  for(const [idx,r]of a.entries()){
+   const c=r.c,key=b.order[c],t=tracks[c],l=t.length,end=idx+1,name=clubs[c],exp=n.targets[c],gap=exp?exp-end:0
+   const {up,down,verdict,margin,winner}=stand513(a,d,c,b)
+   const top=d?nAuto+4:1,early=t[Math.min(7,l-1)],half=t[Math.floor(l/2)-1],spring=t[Math.floor(.75*l)-1],prev=t.at(-2)
+   const late=t.slice(Math.floor(l*.65),-1),pos=t.slice(5).map(u=>u.pos),best=Math.min(...pos),worst=Math.max(...pos)
+   const danger=late.filter(z=>z.pos>safe).length
+   const form=t.map(x=>x.form).join(''),run=re=>Math.max(0,...(form.match(re)||[]).map(x=>x.length))
+   const unbeaten=run(/[WD]+/g),winless=run(/[LD]+/g),wins=run(/W+/g)
+   const press=[],add=(weight,title,copy)=>press.push({weight,title,copy})
+   if(!down&&danger>=4)add(88+Number(prev.pos>safe)*12,'Out of the bottom places','They spent '+danger+' of the last '+late.length+' rounds before the final Saturday below the safety line. '+(prev.pos>safe?'They climbed out on the very last day.':'By the finish they had hauled themselves clear.'))
+   if(end>top&&spring.pos<=top&&end-spring.pos>=4)add(85,'The run-in that slipped away','Three quarters of the way through, they were '+ordinal513(spring.pos)+'. They fell '+(end-spring.pos)+' places over the remaining games.')
+   if(up&&gap>=7)add(96,'The outsiders are going up','Judged against an opening forecast of '+ordinal513(exp)+', promotion takes some explaining. They earned it '+(winner===c?'through the play-offs.':'over the full league programme.'))
+   if(d&&end>nAuto&&end<=top&&spring.pos>top+2)add(82,'A late dash for Wembley','They stood '+ordinal513(spring.pos)+' with a quarter of the season left and still made the play-offs.')
+   if(!idx)add(78+Math.min(15,r.pts-a[1].pts),r.pts-a[1].pts>=10?'Champions at a canter':'The title goes to '+name,'The margin over '+clubs[a[1].c]+' was '+(margin||(r.pts===a[1].pts?'as narrow as it could be':count513(r.pts-a[1].pts,'point')))+'.')
+   if(half.pos-end>=6)add(75,'A different side after halfway','From '+ordinal513(half.pos)+' at halfway they picked up '+(r.pts-half.points)+' points in the second half of the season.')
+   if(gap>=6||gap<=-6)add(59+Math.abs(gap),gap>0?'Better than the forecast':'Where did it go wrong?',Math.abs(gap)+' places '+(gap>0?'above':'below')+' the opening forecast is quite a turn of events.')
+   if(d&&end===top+1)add(70,'Left at the door','The last play-off place went to '+clubs[a[top-1].c]+' on '+a[top-1].pts+' points.')
+   if(down)add(71,'The drop confirmed','They will play a division lower next season.')
+   if(wins>=6)add(62+wins,'On a roll','At their best they strung together '+wins+' successive wins.')
+   if(unbeaten>=10)add(61+unbeaten,'A hard side to beat','Their longest unbeaten run stretched to '+unbeaten+' league matches.')
+   if(winless>=10)add(59+winless,'Waiting for a win','One barren spell lasted '+winless+' matches without a win.')
+   if(!press.length)add(30,'The long view','Their league record reads '+r.w+' wins, '+r.d+' draws and '+r.l+' defeats.')
+   press.sort((a,b)=>b.weight-a.weight)
+   const lead=press[0],star=ranked.find(p=>p.c===c),staff=n.managers[key]||[],stable=staff.length===1&&!n.start
+   const personal=!!n.clubs[key]
+   
+   const cp=t.slice(5).find(z=>z.pos===(worst-end>=end-best?worst:best))
+   const moment=cp?.day&&cp!==t.at(-1)&&Math.abs(cp.pos-end)>=4?' On '+date54(cp.day)+' they stood '+ordinal513(cp.pos)+'.':''
+   const earlyRun=t.slice(0,8).filter(v=>v.form==='W').length
+   const reflection=!exp?'':gap>=5?'The summer forecast has been made to look cautious.':gap<=-5?'The gap between the summer forecast and the final table will make uncomfortable reading.':gap===0?'August’s forecast proved spot on.':''
+   const youngSide=ranked.filter(p=>p.c===c&&p.age<=21&&p.apps>=18)
+   const debut=youngSide.length>=3?'There is a young side taking shape. '+names513(youngSide.slice(0,3).map(p=>p.name))+' all made at least 18 appearances before turning 22.':''
+   const localMove=ranked.find(p=>p.c===c&&p.move&&p.apps>=14&&p!==star)
+   const recruitment=localMove?localMove.name+' was among the arrivals. '+stats(localMove):''
+   const returnYear=b.index513?.find(q=>q.year===b.year-1)?.clubs.find(q=>q[0]===key)
+   const back=returnYear?'Last season’s '+ordinal513(returnYear[2])+' place came in '+rules35(b.year-1).league.names[returnYear[3]]+'. ':''
+   const playOff=d&&idx>=nAuto&&idx<top?b.po42.brackets[d-1].results.findLast(x=>x.p.includes(c)):null
+   const wembley=playOff?' The play-offs ended for '+name+' in the '+(playOff.leg===3?'final':'semi-finals')+' against '+clubs[playOff.p.find(i=>i!==c)]+'. '+(winner===c?'They are going up.':'Their opponents went through.'):''
+   
+   const timeline=personal?t.map(z=>z.pos):null
+   const match=(d?b.rounds[d-1]:g.history).at(-1).find(x=>x.p.includes(c)),sc=match.score||goals(match),other=match.p.find(i=>i!==c),home=match.p[0]===c
+   const intro=back+(exp?'Our August forecast put '+name+' '+ordinal513(exp)+' in '+divName(d)+'. ':'')+'With '+count513(earlyRun,'win')+' from their first eight they were '+ordinal513(early.pos)+' with '+early.points+' points.'+(cp&&cp!==half&&cp!==early&&t.indexOf(cp)>7&&t.indexOf(cp)<t.indexOf(half)?moment:'')+' By halfway they had '+half.points+' points and stood '+ordinal513(half.pos)+'.'+(t.indexOf(cp)>t.indexOf(half)?moment:'')
+   const stretch='Over the last eight games they took '+(r.pts-t[l-9].points)+' points from 24. '+(r.pts-t[l-9].points>=17?'That is the sort of finish any manager would take.':r.pts-t[l-9].points<=6?'The wins proved hard to come by when the run-in arrived.':'')
+   const change=staff.length>1?staff.at(-1)[2]+' took over from '+staff.at(-2)[2]+' during the campaign. ':stable?staff[0][2]+' saw the campaign through from the opening day. ':''
+   const mark=b.lastDay513.flash[d].good.find(z=>z.c===c)
+   const close='The last fixture brought a '+(home?'home game against ':'trip to ')+clubs[other]+'. It finished '+clubs[match.p[0]]+' '+sc.join('–')+' '+clubs[match.p[1]]+'. '+(mark?mark.text+' ':'')+name+' finished '+ordinal513(end)+' on '+r.pts+' points.'+(margin?' The sides either side of the line were separated by '+margin+'.':'')
+   const outlook=up?'How many of this side will keep their places a division higher?':down?'Can they make an immediate return?':d&&end===top+1?'Can they go one better next time?':!idx?'Now comes the business of defending the championship.':gap>=6?'The difficult part now will be matching that finish next season.':''
+   let body=[intro,change+lead.copy+' '+(press.find(f=>f!==lead&&f.title.match(/roll|Waiting|hard side/))?.copy||''),star?stats(star)+(star.age<=21?' Still only '+star.age+', a name worth remembering.':star.role<2&&star.avg?' A match average of '+star.avg.toFixed(2)+' deserves a mention alongside the scorers.':''):'',debut||recruitment,stretch+close+wembley,[reflection,outlook].filter(Boolean).join(' ')].filter(Boolean)
+   clubsOut.push({key,name,d,end,exp,verdict,personal,headline:lead.title,weight:lead.weight,body:personal?body:[lead.copy,close],timeline,brief:lead.copy,manager:stable?staff[0][2]:null,margin,up,down})
+  }
+ })
+ const order=[...clubsOut].sort((x,y)=>y.weight-x.weight||x.d-y.d),features=[]
+ const feature=(title,headline,paragraphs)=>{if(paragraphs.length)features.push({title,headline,paragraphs})}
+ const main=order[0],champ=clubsOut[0]
+ feature('The story of the season',main.headline.includes(main.name)?main.headline:main.name+' · '+main.headline,[main.brief,...(main.key===champ.key?[]:[champ.name+' took the '+divName(0)+' title. '+champ.brief]),...order.filter(a=>a.key!==main.key&&a.key!==champ.key&&a.d!==main.d).slice(0,2).map(a=>a.name+' · '+a.brief)])
+ feature('The title races','Who held their nerve?',titleRaces)
+ feature('The play-off finals','Up the Wembley steps',playoffs)
+ const young=ranked.filter(p=>p.age<=21&&p.apps>=15),underrated=ranked.find(p=>p.role<=1&&p.apps>=25&&p.avg>=6.5)
+ feature('The new generation','Names for next season',young.slice(0,3).map((p,j)=>{
+  const impact=p.prior<12?' His first sustained run in senior football.':''
+  if(j===0)return 'At just '+p.age+', '+p.name+' caught the eye at '+clubs[p.c]+'. '+(p.goals>=8?count513(p.goals,'goal')+' in '+p.apps+' league games tells its own story.':p.apps+' league appearances show how much they came to rely on him.')+impact
+  if(j===1)return clubs[p.c]+' turned to '+p.name+' '+p.apps+' times in the league. '+(p.goals?'The '+p.age+'-year-old chipped in with '+count513(p.goals,'goal')+'.':'He is still only '+p.age+'.')+impact
+  return 'One to follow in '+divName(divisionOf(p.c))+' this season was '+clubs[p.c]+'’s '+p.name+' ('+p.age+'). '+p.apps+' league games'+(p.goals?', '+count513(p.goals,'goal'):'')+'.'+impact
+ }))
+ const signings=ranked.filter(p=>p.move&&p.apps>=16&&p.move[0]<weeks35()*.65)
+ const value=p=>p.val/(1+p.move[3]/[2000,850,400,200][divisionOf(p.c)])
+ const bargain=signings.sort((a,b)=>value(b)-value(a))[0],quiet=signings.filter(p=>p.role===3&&p.apps>=20&&p.goals*5<p.apps&&p.move[3]>[1800,750,400,200][divisionOf(p.c)]).sort((a,b)=>b.move[3]-a.move[3])[0]
+ const money=p=>p.move[3]?cash(p.move[3]).replace('&pound;','£'):'a free transfer'
+ feature('The transfer verdict','What did the money buy?', [bargain&&stats(bargain)+' For '+money(bargain)+', that looks a shrewd piece of business.',quiet&&quiet!==bargain&&stats(quiet)+' The fee was '+money(quiet)+'. At that price they might have expected a few more goals.'].filter(Boolean))
+ const surprises=order.filter(a=>a.exp&&a.exp-a.end>=6)
+ const slips=order.filter(a=>a.exp&&a.end-a.exp>=7)
+ if(surprises.length||slips.length)feature('August’s predictions','Who proved us wrong?', [surprises[0],slips[0]].filter(Boolean).map(a=>a.name+' were tipped for '+ordinal513(a.exp)+' in '+divName(a.d)+'. They finished '+ordinal513(a.end)+(a.verdict?' ('+a.verdict.toLowerCase()+')':'')+'.'))
+ const cups=b.cups.concat(b.europe).filter(k=>world[k.winner]).map(k=>{
+  const last=k.rounds.at(-1)?.[0],vs=last?.games?.[0]?.p?.find(c=>c!==k.winner)
+  return (k.spec?.brand||k.title)+' · '+world[k.winner]+(world[vs]?' beat '+world[vs]+' in the final.':' won the cup.')
+ })
+ const upsets=[]
+ for(const k of b.cups)for(const r of k.rounds)for(const x of r){
+  const v=x.winner,o=x.p?.find(c=>c!==v)
+  if(!(v>=0&&v<92&&o>=0&&o<92)||divisionOf(v)-divisionOf(o)<2)continue
+  upsets.push({diff:divisionOf(v)-divisionOf(o),text:clubs[v]+' of '+divName(divisionOf(v))+' knocked '+clubs[o]+' out of the '+(k.spec?.brand||k.title)+'.'})
+ }
+ feature('The cup chronicles','On the honours board',cups.concat(upsets.sort((a,b)=>b.diff-a.diff).slice(0,2).map(x=>x.text)))
+ const climaxes=b.lastDay513.flash.flatMap(v=>v.good).sort((a,b)=>b.m-a.m)
+ const swing=climaxes[0]
+ const misses=ranked.filter(p=>p.role===3&&p.apps>=22&&p.goals*5<p.apps&&p!==quiet&&p!==bargain&&p.age>=22&&p.avg&&p.avg<6.3).sort((a,b)=>a.avg-b.avg)
+ const shy=misses[0]
+ if(shy)feature('A season to forget','A long wait for goals',[clubs[shy.c]+' gave '+shy.name+' '+shy.apps+' league appearances. '+(shy.goals?'The return was just '+count513(shy.goals,'goal')+'.':'He didn’t find the net once.')+' They will want a better return from their front line next year.'])
+ const yearAhead=order.filter(a=>a.up||a.verdict==='Just outside the play-offs').slice(0,2)
+ feature('The year ahead','Questions for August',yearAhead.map((a,j)=>a.up?j?'Will '+a.name+' need new faces to stay up?':'How will '+a.name+' fare in '+(a.d===1&&b.year>=1991?'the ':'')+rules35(b.year+1).league.names[a.d-1]+'?':'Can '+a.name+' find a way into the play-offs next time?'))
+ 
+ const boss=order.filter(a=>a.manager&&a.exp&&a.end<=6).sort((a,b)=>(b.exp-b.end)-(a.exp-a.end))[0]
+ const award=(label,p)=>p&&label+' · '+line(p)
+ feature('The Back Pages awards','Our writers’ choice',[award('Player of the season',ranked[0]),award('Young player',young[0]),award('Unsung hero',underrated),award('Signing of the season',bargain),swing&&swing.m>=80&&'Moment of the season · '+swing.text,boss&&'Manager · '+boss.manager+' led '+boss.name+' to '+ordinal513(boss.end)+' in '+divName(boss.d)+'.'].filter(Boolean))
+ feature('From the dugout','In their own words',Object.values(n.quotes||{}).map(([manager,club,week,quote])=>manager+' · '+club+' · Week '+week+' — “'+quote+'”'))
+ return {year:b.year,headline:features[0].headline,clubs:clubsOut,features,flash:b.lastDay513.flash,tables:rows.map((a,d)=>({name:divName(d),rows:a.map(r=>[clubs[r.c],r.w,r.d,r.l,r.f,r.a,r.pts])}))}
+}
+function publish513(g,rows){
+ init513(g)
+ const b=g.db
+ if(g.editions513[b.year]||!b.finals)return
+ observe513(g);league513(g,rows)
+ const e=press513(g,rows)
+ g.editions513[e.year]=e
+ b.index513.unshift({year:e.year,headline:e.headline,champ:e.clubs[0].key,clubs:e.clubs.filter(c=>c.personal||c.up||c.down||c.end===1).map(c=>[c.key,c.name,c.end,c.d,c.verdict])})
+}
+function before513(g){
+ publish513(g,tables(g))
+ return {editions:g.editions513,base:new Map(g.db.clubs.concat(g.db.reserves).flat().map(p=>[p.id,[p.ability,p.pace,p.shot]]))}
+}
+
+const calendar513=[[1992,"European Championship",610,626,["Sweden","Denmark","France","England","Netherlands","Germany","Scotland","CIS"]],
+[1993,"Copa América",615,704,["Ecuador","Uruguay","Venezuela","United States","Peru","Brazil","Paraguay","Chile","Colombia","Argentina","Mexico","Bolivia"]],
+[1994,"World Cup",617,717,["Romania","Switzerland","United States","Colombia","Brazil","Sweden","Russia","Cameroon","Germany","Spain","South Korea","Bolivia","Nigeria","Bulgaria","Argentina","Greece","Mexico","Republic of Ireland","Italy","Norway","Netherlands","Saudi Arabia","Belgium","Morocco"]],
+[1995,"Copa América",705,723,["Uruguay","Paraguay","Mexico","Venezuela","Brazil","Colombia","Ecuador","Peru","United States","Argentina","Bolivia","Chile"]],
+[1996,"European Championship",608,630,["England","Netherlands","Scotland","Switzerland","France","Spain","Bulgaria","Romania","Germany","Czech Republic","Italy","Russia","Portugal","Croatia","Denmark","Turkey"]],
+[1997,"Copa América",611,629,["Ecuador","Argentina","Paraguay","Chile","Bolivia","Peru","Uruguay","Venezuela","Brazil","Mexico","Colombia","Costa Rica"]],
+[1998,"World Cup",610,712,["Brazil","Norway","Morocco","Scotland","Italy","Chile","Austria","Cameroon","France","Denmark","South Africa","Saudi Arabia","Nigeria","Paraguay","Spain","Bulgaria","Netherlands","Mexico","Belgium","South Korea","Germany","Yugoslavia","Iran","United States","Romania","England","Colombia","Tunisia","Argentina","Croatia","Jamaica","Japan"]],
+[1999,"Copa América",629,718,["Paraguay","Peru","Bolivia","Japan","Brazil","Mexico","Chile","Venezuela","Colombia","Argentina","Uruguay","Ecuador"]],[2000,"European Championship",610,702,["Portugal","Romania","England","Germany","Italy","Turkey","Belgium","Sweden","Spain","Yugoslavia","Norway","Slovenia","Netherlands","France","Czech Republic","Denmark"]],
+[1992,"Olympic football",724,808,["Poland","Italy","United States","Kuwait","Ghana","Australia","Mexico","Denmark","Spain","Qatar","Egypt","Colombia","Sweden","Paraguay","South Korea","Morocco"]],
+[1996,"Olympic football",720,803,["Argentina","Portugal","United States","Tunisia","France","Spain","Australia","Saudi Arabia","Mexico","Ghana","South Korea","Italy","Brazil","Nigeria","Japan","Hungary"]]]
+calendar513.push([2001,'Copa América',711,729,["Colombia","Chile","Ecuador","Venezuela","Brazil","Mexico","Peru","Paraguay","Costa Rica","Honduras","Uruguay","Bolivia"]],[2002,'World Cup',531,630,["Denmark","Senegal","Uruguay","France","Spain","Paraguay","South Africa","Slovenia","Brazil","Turkey","Costa Rica","China","South Korea","United States","Portugal","Poland","Germany","Republic of Ireland","Cameroon","Saudi Arabia","Sweden","England","Argentina","Nigeria","Mexico","Italy","Croatia","Ecuador","Japan","Belgium","Russia","Tunisia"]])
+function summerCalendar513(y){
+ if(y<=2002)return calendar513.filter(z=>z[0]===y).sort((a,b)=>a[2]-b[2])
+ // In later alternate histories use a rotating field rather than importing future real results.
+ const out=[],pool=Object.keys(staff58)
+ if(y%2===0){
+  const euro=y%4===0,names=euro?[...new Set(calendar513.filter(a=>a[1]==='European Championship').flatMap(a=>a[4]).concat(['Wales','Republic of Ireland','Northern Ireland','Poland','Austria']))].filter(n=>!['CIS','Yugoslavia'].includes(n)):[...new Set(pool.concat(calendar513.at(-1)[4]))]
+  const seed=book.universe.seed
+  const score=n=>(staff58[n]?.[0]||73)+hash5(seed+n+y)%18
+  const teams=names.sort((a,b)=>score(b)-score(a)).slice(0,euro?16:32)
+  teams.sort((a,b)=>hash5(y+a)-hash5(y+b))
+  out.push([y,euro?'European Championship':'World Cup',610,710,teams])
+ }else if(y%4===3)out.push([y,'Copa América',620,710,calendar513.find(z=>z[0]===1997)[4]])
+ return out
+}
+function duty513(db,rosters){
+ const y=db.year,seed=db.universe.seed+'/'+y,fa=fa58(db),pool=new Map(),held={},reports=[],all=[]
+ const day=n=>Date.UTC(y,Math.floor(n/100)-1,n%100)/86400000
+ const add=p=>{if(p&&!p.generated&&!p.med&&!pool.has(p.id)&&p.country&&p.age<=42)pool.set(p.id,p)}
+ rosters.flat().forEach(add)
+ for(const p of overseasPool31(db).concat(db.universe.exports||[]))add(p)
+ for(const [,name,begin,end,teams] of summerCalendar513(y)){
+  const olympic=name==='Olympic football',salt=seed+name,opening=day(begin),last=day(end)
+  const matches=[],sides={},people=[],results=[]
+  for(const n of teams){
+   const level=staff58[n]?.[0]||74,squad=[]
+   const eligible=[...pool.values()].filter(p=>country58(p.country)===n&&(!held[p.id]||held[p.id].at(-1)[1]<opening)&&(!olympic||p.age<=23))
+   const weight=p=>p.ability+hash5(salt+'rank'+p.id)%8+Math.min(3,(fa.players[p.id]?.played||0)*.2)
+   for(const k of [0,1,2,3]){
+    const list=eligible.filter(p=>p.role===k&&p.ability>=level-(olympic?19:12)).sort((a,b)=>weight(b)-weight(a)).slice(0,[2,7,7,4][k])
+    for(const p of list){
+     const s={p,n,name,olympic,apps:0,goals:0,until:opening}
+     squad.push(s);people.push(s)
+    }
+   }
+   sides[n]={n,level,squad,pts:0,f:0,a:0}
+  }
+  const roundCount=3+Math.log2(teams.length===8?4:teams.length===12||teams.length===16?8:16)
+  const match=(a,b,round,ko=false)=>{
+   const date=Math.round(opening+(last-opening)*round/(roundCount-1)),key=salt+a.n+'/'+b.n+'/'+round
+   function line(t){
+    let strength=0,xi=[]
+    for(let role=0;role<4;role++){
+     const count=[1,4,4,2][role],group=t.squad.filter(v=>v.p.role===role)
+     const candidates=group.concat(Array.from({length:count},(_,j)=>({skill:t.level-(olympic?7:0)-j*2})))
+     const score=(v,i)=>(v.skill??v.p.ability)+hash5(key+'/'+t.n+'/'+role+'/'+i)%10
+     const order=candidates.map((v,i)=>[v,score(v,i)]).sort((a,b)=>b[1]-a[1])
+     for(const [v] of order.slice(0,count)){
+      strength+=v.skill??v.p.ability
+      if(v.p)xi.push(v)
+     }
+    }
+    for(const s of t.squad)s.until=date
+    for(const s of xi){
+     s.apps++
+     if(!olympic){
+      const p=s.p,r=fa.players[p.id]??=base58(p,db)
+      if(r.year!==y){r.year=y;r.season=0}
+      r.played++;r.calls++;r.season++;track58(r,[date,date54(date),t===a?b.n:a.n],db,true);p.caps=r.season
+     }
+    }
+    return {xi,strength:strength/11}
+   }
+   const u=line(a),v=line(b),diff=(u.strength-v.strength)*.035
+   const f=goals58(clip(1.24+diff,.3,3),key+'H'),g=goals58(clip(1.24-diff,.3,3),key+'A')
+   function creditGoals(t,num,id){
+    const weights=[0,1,3,7],full=30
+    for(let j=0;j<num;j++){
+     let roll=hash5(key+id+j)%full
+     for(const s of t.xi)if((roll-=weights[s.p.role])<0){s.goals++;break}
+    }
+   }
+   creditGoals(u,f,'h');creditGoals(v,g,'a')
+   a.f+=f;a.a+=g;b.f+=g;b.a+=f
+   const winner=f===g?ko?hash5(key)%2?a:b:null:f>g?a:b
+   if(!ko){if(!winner){a.pts++;b.pts++}else winner.pts+=y===1992||name==='Copa América'&&y<=1993?2:3}
+   matches.push([date,a.n,b.n,f,g,ko&&f===g?winner.n:null])
+   return winner
+  }
+  const compare=(a,b)=>b.pts-a.pts||b.f-b.a-a.f+a.a||b.f-a.f||hash5(salt+a.n)-hash5(salt+b.n)
+  const thirds=[]
+  for(let i=0;i<teams.length;i+=4){
+   const [a,b,c,d]=teams.slice(i,i+4).map(n=>sides[n])
+   match(a,b,0);match(c,d,0);match(a,c,1);match(b,d,1);match(a,d,2);match(b,c,2)
+   const z=[a,b,c,d].sort(compare)
+   results.push(z[0],z[1]);thirds.push(z[2])
+  }
+  results.push(...thirds.sort(compare).slice(0,2**Math.ceil(Math.log2(results.length))-results.length))
+  let next=results,round=3,champion,runner
+  while(next.length>1){
+   const winners=[]
+   for(let i=0;i<next.length/2;i++){
+    const a=next[i],b=next[next.length-1-i],win=match(a,b,round,true)
+    winners.push(win);champion=win.n;runner=win===a?b.n:a.n
+   }
+   next=winners;round++
+  }
+  matches.sort((a,b)=>a[0]-b[0])
+  reports.push({name,champion,runner,matches})
+  for(const s of people){
+   const p=s.p
+   ;(held[p.id]??=[]).push([opening,s.until+5])
+   if(olympic)p.olympic513=(p.olympic513||0)+s.apps
+   else if(s.goals){const r=fa.players[p.id];r.cupGoals513=(r.cupGoals513||0)+s.goals}
+   all.push({id:p.id,full:p.full||p.name,n:s.n,name,apps:s.apps,goals:s.goals,win:s.n===champion,from:opening,until:s.until,olympic})
+  }
+ }
+ return {held,cups:reports,all}
+}
+function friendly513(db,rosters,duty){
+ const seed=db.universe.seed+'-'+db.year+'-warmup-',opening=Math.min(...db.days541.map(a=>a[0]))
+ const friends=rosters.map(()=>[]),stats=rosters.map(()=>({})),used=new Set()
+ const pair=(a,b)=>Math.min(a,b)+'/'+Math.max(a,b)
+ for(let j=0;j<4;j++){
+  const day=opening-24+j*6
+  let pending=range(0,92).sort((a,b)=>hash5(seed+j+'/'+a)-hash5(seed+j+'/'+b))
+  const fixtures=[]
+  while(pending.length){
+   const a=pending.shift()
+   const score=b=>Number(used.has(pair(a,b)))*1e5+Math.abs(Math.abs(divisionOf(a)-divisionOf(b))-[1,0,2,1][j])*100+hash5(seed+j+pair(a,b))%98
+   pending.sort((b,c)=>score(b)-score(c))
+   const b=pending.shift()
+   used.add(pair(a,b));fixtures.push(hash5(seed+pair(a,b))%2?[a,b]:[b,a])
+  }
+  for(const [a,b]of fixtures){
+   const key=seed+j+'/'+a+'/'+b
+   function side(c){
+    const pool=rosters[c].filter(p=>!p.med&&!duty.held[p.id]?.some(([lo,hi])=>day>=lo&&day<=hi))
+    const merit=p=>p.ability+(hash5(key+'start'+p.id)%17)+(j<2&&db.reserves[c].includes(p)?9:0)-(stats[c][p.id]?.apps||0)*3
+    const xi=[],subs=[]
+    for(let k=0;k<4;k++){
+     const q=pool.filter(p=>p.role===k).sort((x,y)=>merit(y)-merit(x)),n=[1,4,4,2][k]
+     xi.push(...q.slice(0,n));subs.push(...q.slice(n,n+(k?2:0)))
+    }
+    for(const p of pool)if(xi.length<11&&!xi.includes(p)&&p.role)xi.push(p)
+    const field=xi.map(p=>({p,mins:90}))
+    for(const p of subs.filter(p=>!xi.includes(p))){
+     const off=field.find(v=>v.p.role===p.role&&v.mins===90)
+     if(off){off.mins=60;field.push({p,mins:30})}
+    }
+    return {c,field,strength:strength599({stats:xi})}
+   }
+   const h=side(a),v=side(b),edge=(h.strength-v.strength)*.038
+   const f=goals58(clip(1.52+edge,.38,3.4),key+'H'),g=goals58(clip(1.31-edge,.38,3.4),key+'A')
+   for(const own of [h,v]){
+    const home=own===h,opp=home?v:h,sc=home?f:g,against=home?g:f,scorers=[],assists=[]
+    function choose(k,weights,exclude){
+     const list=own.field.filter(o=>o!==exclude&&o.p.role),weight=o=>weights[o.p.role]*o.mins
+     let x=draw5(db.universe.seed,k,key)*list.reduce((n,o)=>n+weight(o),0)
+     return list.find(o=>(x-=weight(o))<0)
+    }
+    for(let k=0;k<sc;k++){
+     const o=choose(k,[0,1,3,8]);scorers.push(o)
+     if(hash5(key+'assist'+k)%5)assists.push(choose(k+20,[0,2,6,3],o))
+    }
+    friends[own.c].push({day,opp:opp.c,home,f:sc,a:against,scorers:scorers.map(o=>o?.p.name||'Own goal')})
+    for(const o of own.field){
+     const p=o.p,s=stats[own.c][p.id]??={apps:0,minutes:0,g:0,a:0,total:0,clean:0}
+     const goals=scorers.filter(x=>x===o).length,help=assists.filter(x=>x===o).length
+     const rating=6.1+(draw5(db.universe.seed,p.id,key+'performance')-.5)*2.7+clip(sc-against,-3,3)*.22+goals*.85+help*.46+(p.role<2&&!against?.6:0)+clip((opp.strength-own.strength)*.022,-.4,.4)
+     s.apps++;s.minutes+=o.mins;s.g+=goals;s.a+=help;s.total+=clip(rating,3,10)*o.mins;if(!against)s.clean++
+    }
+   }
+  }
+ }
+ return {friends,stats}
+}
+function summer513(g,old,carry){
+ const b=g.db
+ g.editions513=carry.editions;b.index513=old.index513||[]
+ init513(g)
+ if(b.summer513)return
+ for(const u of Object.values(g.users)){delete u.trainingReport;delete u.report513}
+ // The existing financial and squad checks only allow CPU clubs to take available free agents.
+ scanFree31(g)
+ const rosters=b.order.map((_,c)=>staff31(c)),duty=duty513(b,rosters),sim=friendly513(b,rosters,duty)
+ b.summer513={cups:duty.cups,friends:sim.friends}
+ for(const [c,list]of rosters.entries()){
+  for(const p of list){
+   const s=sim.stats[c][p.id]
+   if(p.h55){
+    const summer=duty.all.find(q=>q.id===p.id&&q.apps&&(q.goals>=3||q.win))
+    if(s?.minutes>=135)p.h55.form=clip((s.total/s.minutes-6.35)*.38,-.55,.55)
+    p.h55.m=clip(p.h55.m+p.h55.form*.7+(summer?.3:0),-2,2)
+   }
+  }
+  const u=manager(g,c)
+  if(u&&!u.sacked)u.report513=write513(c,list,sim,duty,carry.base)
+ }
+ observe513(g)
+}
+function write513(c,list,sim,duty,base){
+ const games=sim.friends[c],y=book.year,key=book.order[c],headline=[],watch=[]
+ const field=list.map(p=>{
+  const old=base.get(p.id),s=sim.stats[c][p.id]
+  return {id:p.id,name:p.full||p.name,age:p.age,role:p.role,reserve:book.reserves[c].includes(p),gain:old?p.ability-old[0]:0,pace:old?p.pace-old[1]:0,shot:old?p.shot-old[2]:0,avg:s?s.total/s.minutes:0,...s}
+ })
+ const intl=duty.all.filter(s=>list.some(p=>p.id===s.id)),played=field.filter(p=>p.minutes>=90&&p.apps>=2).sort((a,b)=>b.avg-a.avg)
+ const bright=played.filter(p=>p.avg>=6.85||p.g>=3||p.a>=3)
+ const chance=bright.find(p=>p.reserve||p.age<=20)
+ function note(p,title,body,kind){
+  if(headline.some(x=>x.id===p.id))return
+  const development=p.shot>=2?' His finishing has come on over the summer.':p.gain>=2?' He’s made good progress over the summer.':p.pace<=-3?' He has lost a little pace.':''
+  headline.push({id:p.id,title,name:p.name,role:roles[p.role],tag:(p.apps?p.minutes+' min · '+count513(p.g,'goal')+' · '+count513(p.a,'assist'):'Summer assessment'),body:body+development})
+  if(kind)watch.push([p.id,kind,p.apps||0])
+ }
+ if(chance)note(chance, chance.reserve?'From the reserves':'One to watch',chance.minutes<160?'Only a handful of chances to impress, but he took them. Worth a place on the bench.':chance.reserve?'He handled the step up well. Have another look at him before we go into the market.':'He has given the regulars something to think about. Consider him for the opening game.','plus')
+ for(const p of bright.filter(p=>p!==chance).slice(0,2)){
+  const assessment=p.role===0?'A good spell in goal.':p.role===1?'One of our steadier defenders.':p.a>=2?'His passing has helped make goals.':p.g>=2?'He’s been taking his chances well.':'One of our better performers.'
+  note(p,'In good form',assessment+' '+(p.minutes<150?'We haven’t seen a great deal of him yet. Let’s give him another outing.':p.age>=32?'On that showing there’s still plenty to come from him.':['He’d be in my side on Saturday.','He looks ready for the opening fixture.'][(p.id+y)%2]),'plus')
+ }
+ const cold=played.filter(p=>p.minutes>=170&&(p.avg<5.9||p.role===3&&!p.g&&p.avg<6.25)).at(-1)
+ if(cold)note(cold,'A quiet summer',(cold.role===3&&!cold.g?'He hasn’t found the net in '+cold.apps+' outings. ':'He’s struggled to find his rhythm. ')+(cold.age<=21?'A run from the bench may suit him best for now.':'Give him time. A couple of league games will tell us more.'),'minus')
+ for(const p of field.filter(p=>p.gain>=2||p.pace<=-3||p.shot>=2).sort((a,b)=>b.gain-a.gain).slice(0,3))note(p,'Training ground',p.gain>0?'A closer look in the first team could be worthwhile.':p.pace<=-3?'Keep an eye on how he copes with a quick opponent.':'Keep him in mind when we need a goal.')
+ const cover=core3.map((need,k)=>list.filter(p=>p.role===k&&!book.reserves[c].includes(p)&&!p.med).length-need)
+ const weak=cover.findIndex(n=>n<1)
+ const advice=weak<0?'We have cover in every department for a 4–4–2. No pressing need to bring anyone in on numbers alone.':'We’re short of first-team cover '+['in goal','at the back','in midfield','up front'][weak]+'. Check the reserves before looking for a loan.'
+ const w=games.filter(m=>m.f>m.a).length,l=games.filter(m=>m.f<m.a).length
+ return {key,year:y,club:clubs[c],manager:bosses[c],unread:true,headline,watch,intl,advice,summary:(w>=3?'An encouraging run of results. ':l>=3?'A difficult programme. The league gives us a fresh start. ':'A useful chance to look at the squad. ')+games.reduce((a,m)=>a+m.f,0)+' goals scored and '+games.reduce((a,m)=>a+m.a,0)+' conceded across four games.',games:games.map(m=>({...m,opponent:clubs[m.opp]}))}
+}
+function follow513(u){
+ if(![3,6,10].includes(state.week))return ''
+ const notes=[]
+ for(const [id,kind] of u.report513.watch){
+  const p=staff31(u.club).find(p=>p.id===id)
+  if(!p||p.apps<3||p.moved!=null)continue
+  const mean=p.ratings/p.apps,good=mean>=6.8||p.role===3&&p.goals>=p.apps*.5
+  const text=kind==='plus'?good?'has carried that summer form into the league.':mean<5.8?'has found league football tougher than the friendlies.':'':good?'has put a quiet pre-season behind him.':''
+  if(text)notes.push('<p>'+esc513(p.full||p.name)+' '+text+'</p>')
+ }
+ return notes.slice(0,1).join('')
+}
+function reportPage513(u,opening){
+ const r=u.report513
+ const btn=opening?'<button class=go onclick="send(&quot;dismiss513&quot;)">Continue to opening day</button>':button('','Back to club')
+ const games=r.games.map(m=>{
+  const s=m.f>m.a?'W':m.f<m.a?'L':'D'
+  return '<div class="game513"><b class="result513 '+s+'">'+s+'</b><div>'+esc513(m.opponent)+' ('+(m.home?'H':'A')+')<small>'+date54(m.day)+(m.scorers.length?' · '+esc513(m.scorers.join(', ')):'')+'</small></div><b>'+m.f+'–'+m.a+'</b></div>'
+ }).join('')
+ const notes=r.headline.map(p=>'<article><small>'+p.title+'</small><h3>'+esc513(p.name)+' · '+p.role+'</h3><div>'+p.tag+'</div><p>'+esc513(p.body)+'</p></article>').join('')
+ const duty=r.intl.map(s=>{
+  const missed=r.games.filter(a=>a.day<=s.until+5&&(a.day>=s.from)).length
+  const assessment=(s.win?'Returns with a winner’s medal. ':'')+(s.goals>=3?'In excellent touch in front of goal. ':s.apps===0?'Selected but didn’t get on the pitch. ':'')+(missed?'Missed '+missed+' of our friendlies on duty or recovering. '+(missed>=3?'Check his sharpness before Saturday.':''):'')
+  return '<article><small>'+esc513(s.name)+(s.olympic?' · Separate from senior caps':'')+'</small><h3>'+esc513(s.full)+' · '+esc513(s.n)+'</h3><div>'+count513(s.apps,'appearance')+' · '+count513(s.goals,'goal')+'</div><p>'+esc513(assessment)+'</p></article>'
+ }).join('')
+ const cups=(book.summer513?.cups||[]).map(t=>'<details><summary>'+esc513(t.name)+' · '+esc513(t.champion)+' win</summary>'+t.matches.map(([day,a,b,f,g,w])=>'<p>'+date54(day)+' · '+esc513(a)+' '+f+'–'+g+' '+esc513(b)+(w?' · '+esc513(w)+' on penalties':'')+'</p>').join('')+'</details>').join('')
+ return '<section class="coach513"><div class="ends"><small>Coaching staff &nbsp; / &nbsp; '+seasonName(r.year)+'</small>'+btn+'</div><h2>'+esc513(r.club)+' · Pre-season report</h2><p>Prepared for '+esc513(r.manager)+'</p><div class="grid513"><div>'+games+'</div><article><small>From the training ground</small><p>'+esc513(r.summary)+'</p><p>'+esc513(r.advice)+'</p></article></div><div class="grid513">'+notes+'</div>'+(duty?'<h2>International duty</h2><div class="grid513">'+duty+'</div>':'')+cups+'<p>'+(closed513(state)?'Transfer market closed · Deadline passed on ':'Transfer market open · Deadline ')+date54(deadline513(book.year))+'</p>'+btn+'</section>'
+}
+
+// Separate historic typography from the weekly edition. All archived prose is text.
+function esc513(t){return String(t??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')}
+function links513(){
+ const y=book.year
+ return '<div class="tools513">'+(book.index513?.[0]?.year===y?openButton513(y,'Read the season special'):book.lastDay513?button('flash513','Final Saturday'):'')+button('shelf513','Season archive')+'</div>'
+}
+function openButton513(y,label){return '<button onclick="read513('+Number(y)+')">'+esc513(label)+'</button>'}
+function read513(y){
+ if(net&&!net.host&&!net.read513?.[y])send('read513',y)
+ nav('annual513',y)
+}
+function mast513(sub,year){
+ return '<div class="mast513"><small>Saturday at Three &nbsp; / &nbsp; '+seasonName(year)+'</small><div>The Back Pages</div><b>'+esc513(sub)+'</b></div>'
+}
+function article513(title,headline,a){
+ return '<article><small>'+esc513(title)+'</small><h3>'+esc513(headline)+'</h3>'+a.map(t=>'<p>'+esc513(t)+'</p>').join('')+'</article>'
+}
+function flash513(e){
+ return '<div class="grid513">'+e.flash.map(z=>article513('The final Saturday',z.name,[z.summary,...z.good.map(t=>t.text)])).join('')+'</div>'
+}
+function shelf513(){
+ return mast513('Season archive',book.year)+(book.index513?.length?book.index513.map(a=>'<article class="shelf513"><div><small>'+seasonName(a.year)+' · Season special</small><h3>'+esc513(a.headline)+'</h3></div>'+openButton513(a.year,'Read edition')+'</article>').join(''):'<article><h3>The first edition</h3><p>Your first season special will appear here after the play-offs and remaining finals. Earlier careers keep their original results in the records section.</p></article>')+button('archive','Monthly awards &amp; records')
+}
+function graph513(c){
+ const a=c.timeline
+ if(!a?.length)return ''
+ const points=a.map((r,i)=>(8+i*394/(a.length-1))+','+(6+3.6*(r-1))).join(' ')
+ return '<figure><svg role="img" aria-label="League position by round" viewBox="0 0 410 96"><path d="M8 6H402 M8 46H402 M8 89H402" stroke="#c4b99e" fill="none"/><polyline fill="none" stroke="#962b24" stroke-width="3" points="'+points+'"/></svg><figcaption>League position &nbsp; · &nbsp; Best '+ordinal513(Math.min(...a))+' &nbsp; / &nbsp; Lowest '+ordinal513(Math.max(...a))+' &nbsp; / &nbsp; Final '+ordinal513(c.end)+'</figcaption></figure>'
+}
+function annual513(e){
+ const club=c=>'<article><small>'+esc513(c.name)+' &nbsp; / &nbsp; '+ordinal513(c.end)+' · '+esc513(e.tables[c.d].name)+' '+esc513(c.verdict)+'</small><h3>'+esc513(c.headline)+'</h3>'+graph513(c)+c.body.map(t=>'<p>'+esc513(t)+'</p>').join('')+'</article>'
+ return mast513('End of season special',e.year)+article513(e.features[0].title,e.features[0].headline,e.features[0].paragraphs)+
+ e.clubs.filter(c=>c.personal).map(club).join('')+
+ '<div class="grid513">'+e.features.slice(1).map(f=>article513(f.title,f.headline,f.paragraphs)).join('')+'</div>'+
+ '<h4>The final Saturday</h4>'+flash513(e)+'<h4>Around the divisions</h4>'+e.tables.map((t,d)=>'<details><summary>'+esc513(t.name)+' · Final table &amp; club reviews</summary><div class="scroll513"><table><thead><tr><th>Club</th><th>W</th><th>D</th><th>L</th><th>F</th><th>A</th><th>Pts</th></tr></thead><tbody>'+t.rows.map((v,i)=>'<tr><td>'+(i+1)+'. '+esc513(v[0])+'</td>'+v.slice(1).map(k=>'<td>'+k+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'+e.clubs.filter(c=>c.d===d).map(c=>'<details><summary>'+esc513(c.name)+(c.verdict?' · '+esc513(c.verdict):'')+'</summary>'+club(c)+'</details>').join('')+'</details>').join('')
+}
+function paperNote513(u){
+ const a=book.index513||[],w=state.week,bits=[]
+ const returnee=book.summer513
+ if(w<2&&returnee){
+  bits.push(...returnee.cups.map(z=>z.name+' · '+z.champion+' beat '+z.runner+' in the final.'))
+  const last=returnee.friends[u.club]
+  if(last)bits.push('Summer scores · '+clubs[u.club]+' '+last.map(v=>v.f+'–'+v.a+' v '+clubs[v.opp]).join(', ')+'.')
+ }
+ if(!closed513(state)&&left513(state)<=21)bits.push('Last orders for the run-in. Managers have until '+date54(deadline513(book.year))+' to bring in reinforcements.')
+ if(w===0||w===9||w===24){
+  const ago=[1,5,10][[0,9,24].indexOf(w)],then=a.find(t=>t.year===book.year-ago),r=then?.clubs.find(v=>v[0]===book.order[u.club])
+  if(r)bits.push('From our '+seasonName(then.year)+' edition · '+r[1]+' finished '+ordinal513(r[2])+' in '+rules35(then.year).league.names[r[3]]+'. '+(r[4]||'')+' · That year’s cover story was “'+then.headline+'”.')
+ }
+ return bits.length?'<div class="cut513">'+bits.map(x=>'<p>'+esc513(x)+'</p>').join('')+'</div>':''
+}
+function special513(){
+ if(!state?.me||state.minute!=null||state.cupReport||state.shoot54||state.me.post||state.me.breakWeek)return false
+ const u=state.me
+ if(!view&&!editing&&!u.ready&&u.report513?.key===book.order[u.club]&&u.report513.unread&&!u.sacked&&state.week===0){
+  app.innerHTML=reportPage513(u,true);return true
+ }
+ if(view==='report513'&&u.report513?.key===book.order[u.club]&&!u.sacked){app.innerHTML=reportPage513(u,false);return true}
+ if(!['annual513','flash513','shelf513'].includes(view))return false
+ const e=game?.editions513?.[scout]||net?.read513?.[scout]
+ const content=view==='shelf513'?shelf513():view==='flash513'&&book.lastDay513?mast513('The final Saturday',book.year)+flash513(book.lastDay513):e?annual513(e):'<p>Fetching the original edition…</p>'+openButton513(scout,'Retry')
+ app.innerHTML='<div class=tools513>'+button('','Back to club')+button('paper33','Weekly paper')+(view!=='shelf513'?button('shelf513','All seasons'):'')+'</div><div class=annual513>'+content+'</div><div class=tools513>'+button('','Back to club')+'</div>'
+ return true
+}
+function enhance513(){
+ if(typeof document==='undefined'||!state?.me||state.minute!=null||state.me.post||state.cupReport||!app?.querySelector||app.querySelector('.annual513,.coach513,.timebox513')||editing)return
+ const u=state.me,closed=closed513(state),market=['market','loans56','sell','find','free31','contracts31','england','team','profile373','side40'].includes(view)||app.querySelector('.parley,.tabs571')
+ const days=left513(state)
+ if((market||!view&&days<=14)&&!u.sacked){
+  const note=closed?'Market closed · Reopens on the first day of '+seasonName(book.year+1):'Transfer deadline · '+date54(deadline513(book.year))+(days<=14?' · '+(days===0?'Last day':days+' days left'):'')
+  app.insertAdjacentHTML('afterbegin','<div class="timebox513 '+(closed?'off513':'')+'">'+note+'</div>')
+ }
+ if(closed){
+  for(const el of app.querySelectorAll('button[onclick],form[onsubmit]')){
+   const cmd=el.getAttribute('onclick')||el.getAttribute('onsubmit')
+   if(/\b(?:buy|import|free31|list56|agree56|terms56|submit56|placeBid|accept|ask|list)\b/.test(cmd)&&!/nav\(/.test(cmd)){
+    for(const target of el.matches('button')?[el]:el.querySelectorAll('button,input[type=submit]')){target.disabled=true;target.title='Transfer market closed'}
+   }
+  }
+ }
+ if(!view&&!u.sacked&&book.lastDay513&&!app.querySelector('.tools513'))app.insertAdjacentHTML('afterbegin',links513())
 }
 
 boot()
